@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Photo Gallery | Mushaira &amp; Kavi Sammelan Dubai</title>
+<meta name="description" content="Explore photo highlights and archives from the Indian Republic Day Kavi Sammelan and Mushaira, Dubai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Global reset only. Every block below is scoped to its own #sec-* wrapper. */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--font-sans:'Inter',"Segoe UI",system-ui,sans-serif;--font-display:"Playfair Display",Georgia,serif;--font-nav:'Poppins','Inter',system-ui,sans-serif}
+body{font-family:var(--font-sans);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== sec-header ===== */
+#sec-header{--navy:#0f1f3d;--orange:#f26a1b;--green:#0b6b2f;--line:#d9dee8}
+#sec-header{font-family:var(--font-nav);background:#fff;color:#13244a;overflow:visible}
+#sec-header a{text-decoration:none;color:inherit}
+#sec-header .topbar{background:var(--navy);color:#fff;font-size:14px;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:10}
+#sec-header .topbar .l,#sec-header .topbar .r{display:flex;align-items:center;gap:22px}
+#sec-header .topbar .sep{width:1px;height:16px;background:#ffffff40}
+#sec-header .topbar svg{width:16px;height:16px;fill:#fff;vertical-align:middle;margin-right:8px}
+#sec-header .topbar .soc{display:flex;align-items:center;gap:16px}
+#sec-header .topbar .soc a{display:inline-flex;align-items:center;justify-content:center;transition:transform .2s,opacity .2s;line-height:1}
+#sec-header .topbar .soc a:hover{transform:translateY(-2px);opacity:.8}
+#sec-header .topbar .soc img{width:18px;height:18px;object-fit:contain;display:block}
+#sec-header .donate{background:var(--orange);color:#fff;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px;border-radius:22px;padding:8px 24px;transition:transform .2s,filter .2s}
+#sec-header .donate:hover{transform:translateY(-1px);filter:brightness(1.05)}
+#sec-header header{background:#fff;height:108px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:20;box-shadow:0 2px 10px #0000000d}
+#sec-header .logo{position:absolute;left:clamp(16px,8%,134px);top:0;background:#fff0;border-radius:0 0 90px 90px;padding:10px 48px 14px 0;height:132px;display:flex;align-items:center}
+#sec-header .logo img{width:162px;height:auto;display:block}
+#sec-header nav{margin-left:auto;display:flex;align-items:center;gap:34px;font-weight:600;font-size:16px;color:#1b2a4a}
+#sec-header nav a{position:relative;padding:8px 0;transition:color .2s}
+#sec-header nav a.active{color:var(--navy)}
+#sec-header nav a.active::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--orange);border-radius:2px}
+#sec-header nav .dd::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+#sec-header .menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:42px;height:42px;padding:10px 8px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer;z-index:105;transition:background .2s}
+#sec-header .menu-toggle:hover{background:#e2e8f0}
+#sec-header .menu-toggle .bar{width:100%;height:2.5px;background-color:var(--navy);border-radius:2px;transition:transform .3s ease,opacity .3s ease}
+#sec-header .menu-toggle.open .bar:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#sec-header .menu-toggle.open .bar:nth-child(2){opacity:0}
+#sec-header .menu-toggle.open .bar:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media (max-width:1300px){#sec-header nav{gap:20px;font-size:14.5px}}
+@media (max-width:1024px){#sec-header .topbar{padding:0 20px}
+#sec-header header{height:84px;padding:0 20px}
+#sec-header .logo{position:static;height:auto;padding:0}
+#sec-header .logo img{width:140px}
+#sec-header .menu-toggle{display:flex}
+#sec-header nav{
+    position:fixed;top:84px;left:0;right:0;bottom:0;
+    background:rgba(255,255,255,.98);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    flex-direction:column;align-items:stretch;padding:24px 20px 48px;gap:0;overflow-y:auto;
+    transform:translateX(100%);opacity:0;visibility:hidden;
+    transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .32s ease,visibility .32s;
+    z-index:99;box-shadow:0 20px 40px rgba(0,0,0,.15);
+  }
+#sec-header nav.open{transform:translateX(0);opacity:1;visibility:visible}
+#sec-header nav a{font-size:16.5px;font-weight:600;color:#13244a;padding:14px 6px;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;justify-content:space-between}
+#sec-header nav a.active{color:var(--orange)}
+#sec-header nav a.active::after{display:none}}
+@media (max-width:768px){#sec-header .topbar{height:auto;padding:8px 16px}
+#sec-header .topbar .l .hide{display:none}
+#sec-header .topbar .sep{display:none}
+#sec-header .topbar .l,#sec-header .topbar .r{gap:12px}
+#sec-header .donate{padding:6px 18px;font-size:13px}
+#sec-header header{height:72px;padding:0 16px}
+#sec-header nav{top:72px}
+#sec-header .logo img{width:130px}}
+@media (max-width:480px){#sec-header .topbar{flex-direction:column;gap:8px;text-align:center}
+#sec-header .topbar .l,#sec-header .topbar .r{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){#sec-header nav{transition:none}}
+/* dropdown */
+#sec-header .has-sub{position:relative;display:flex;align-items:center}
+#sec-header .has-sub>a.current{color:var(--orange)}
+#sec-header .sub-toggle{display:none}
+#sec-header .sub{list-style:none;position:absolute;left:-18px;top:calc(100% + 10px);min-width:250px;background:#fff;border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(15,31,61,.18),0 2px 6px rgba(15,31,61,.08);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:60}
+#sec-header .sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+#sec-header .sub::after{content:"";position:absolute;left:34px;top:-6px;width:12px;height:12px;background:#fff;transform:rotate(45deg)}
+#sec-header .has-sub:hover .sub,#sec-header .has-sub:focus-within .sub,#sec-header .has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+#sec-header .sub a{display:block;padding:11px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#1b2a4a;white-space:nowrap}
+#sec-header .sub a:hover,#sec-header .sub a[aria-current="page"]{background:#fff3e8;color:var(--orange)}
+#sec-header .sub.mega{left:50%;transform:translate(-50%,8px);width:min(540px,calc(100vw - 32px));display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px;padding:14px}
+#sec-header .sub.mega::after{left:50%;margin-left:-6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:translate(-50%,0)}
+#sec-header .sub.mega .sub-head{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:4px 10px 10px;margin-bottom:6px;border-bottom:1px solid #eef1f6;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#64708a}
+#sec-header .sub.mega .sub-head a{display:inline;padding:0;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:none;color:var(--orange)}
+#sec-header .sub.mega .sub-head a:hover{background:none;text-decoration:underline}
+#sec-header .sub.mega a{padding:8px 11px;font-size:14px}
+@media (max-width:1024px){
+#sec-header .has-sub{flex-wrap:wrap;align-items:stretch;border-bottom:1px solid #f1f5f9}
+#sec-header .has-sub>a{flex:1;border-bottom:0}
+#sec-header .has-sub>a.dd::after{display:none}
+#sec-header .sub-toggle{display:flex;align-items:center;justify-content:center;width:52px;border:0;background:none;cursor:pointer}
+#sec-header .sub-toggle::before{content:"";width:8px;height:8px;border-right:2px solid #13244a;border-bottom:2px solid #13244a;transform:rotate(45deg);transition:transform .2s}
+#sec-header .has-sub.open .sub-toggle::before{transform:rotate(-135deg)}
+#sec-header .sub{position:static;flex-basis:100%;min-width:0;box-shadow:none;background:#f8fafc;border-radius:10px;padding:0 6px;margin:0;opacity:1;visibility:visible;transform:none;max-height:0;overflow:hidden;transition:max-height .3s ease}
+#sec-header .sub::before,#sec-header .sub::after{display:none}
+#sec-header .has-sub.open .sub{max-height:260px;padding:6px;margin-bottom:8px}
+#sec-header .sub a{border-bottom:0;font-size:15.5px;padding:12px}
+#sec-header .sub.mega{left:auto;transform:none;width:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:2px 6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:none}
+#sec-header .has-sub.open .sub.mega{max-height:560px;padding:8px;margin-bottom:8px}
+#sec-header .sub.mega .sub-head{padding:6px 8px 8px}
+}
+
+/* ===== sec-page ===== */
+#sec-page{--navy:#0f1b3d;--orange:#f26a1b;--orange2:#e8690b;--green:#0f6a17;--muted:#4f586d;--line:#e4e6ec;--serif:var(--font-display);--sans:var(--font-sans);font-family:var(--sans);color:var(--navy);background:#fff}
+#sec-page :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+#sec-page .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+
+/* Page Hero */
+#sec-page .ph{position:relative;overflow:hidden;isolation:isolate;color:#fff;min-height:360px;padding:48px 0;display:flex;align-items:center;background:#080f2b url("gallery-cover.jpg") center 48%/cover no-repeat}
+#sec-page .ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(95deg,rgba(8,15,43,.84) 0%,rgba(12,24,60,.58) 46%,rgba(8,15,43,.14) 100%)}
+#sec-page .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#ff9933 33.3%,#fff 33.3% 66.6%,#138808 66.6%)}
+#sec-page .ph .wrap{width:100%}
+#sec-page .crumbs{font-size:14px;color:#d6dcf2}
+#sec-page .crumbs a{color:#fff;text-decoration:none}
+#sec-page .crumbs a:hover{text-decoration:underline}
+#sec-page .crumbs i{font-style:normal;margin:0 9px;opacity:.6}
+#sec-page .ph h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.2vw,60px);line-height:1.1;margin-top:14px;text-shadow:0 4px 20px rgba(4,9,26,.45)}
+#sec-page .lede{margin-top:16px;max-width:40em;font-size:18px;line-height:1.65;color:#e6eaf8;text-shadow:0 2px 12px rgba(4,9,26,.45)}
+
+/* Main Gallery Section */
+#sec-page .gal-sec{background:#f7f6f3;padding:64px 0 76px}
+#sec-page .gal-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:34px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+#sec-page .gal-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#sec-page .gal-btn{padding:9px 18px;border-radius:999px;border:1px solid #d5dae4;background:#fff;color:#2c354c;font:600 14px var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+#sec-page .gal-btn:hover{border-color:var(--navy);color:var(--navy)}
+#sec-page .gal-btn.active{background:#0e1b3d;color:#fff;border-color:#0e1b3d}
+#sec-page .gal-meta{font-size:13.5px;font-weight:600;color:var(--muted)}
+
+#sec-page .gal-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+#sec-page .gal-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease}
+#sec-page .gal-card:hover,#sec-page .gal-card:focus-visible{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,27,61,.11);border-color:#cfd6e4}
+#sec-page .gal-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e8eaef}
+#sec-page .gal-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+#sec-page .gal-card:hover .gal-thumb img{transform:scale(1.05)}
+#sec-page .gal-zoom{position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:rgba(14,27,61,.8);color:#fff;display:grid;place-items:center;opacity:0;transform:translateY(5px);transition:opacity .22s ease,transform .22s ease,background .2s}
+#sec-page .gal-card:hover .gal-zoom,#sec-page .gal-card:focus-visible .gal-zoom{opacity:1;transform:none}
+#sec-page .gal-zoom svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#sec-page .gal-cap{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#sec-page .gal-cap h3{font-size:14.5px;font-weight:600;color:var(--navy);line-height:1.35}
+#sec-page .gal-cap span{font-size:12px;font-weight:700;color:var(--orange2);background:#fff3e8;padding:4px 10px;border-radius:999px;white-space:nowrap}
+#sec-page .gal-arch-note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:40px 32px;text-align:center;max-width:640px;margin:12px auto 0;box-shadow:0 8px 26px rgba(15,27,61,.05)}
+#sec-page .gal-arch-note h3{font-family:var(--sans);font-size:24px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+#sec-page .gal-arch-note p{margin-top:10px;font-size:15.5px;line-height:1.7;color:var(--muted)}
+#sec-page .gal-arch-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+#sec-page .gal-arch-acts a,#sec-page .gal-arch-acts button{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:10px;font:600 14.5px var(--sans);text-decoration:none;cursor:pointer;border:0;transition:background .2s,transform .2s}
+#sec-page .gal-arch-acts a{background:#0e1b3d;color:#fff}
+#sec-page .gal-arch-acts a:hover{background:var(--orange);transform:translateY(-1px)}
+#sec-page .gal-arch-acts button{background:#f3f5f8;color:var(--navy);border:1px solid #d5dae4}
+#sec-page .gal-arch-acts button:hover{background:#e8ecf4}
+
+/* Lightbox Modal */
+#sec-page .gal-lb{position:fixed;inset:0;z-index:200;background:rgba(8,15,43,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .24s ease,visibility .24s ease}
+#sec-page .gal-lb.open{opacity:1;visibility:visible}
+#sec-page .gal-lb-box{position:relative;max-width:960px;width:100%;display:flex;flex-direction:column;align-items:center}
+#sec-page .gal-lb-img{max-height:76vh;max-width:100%;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.5);display:block;object-fit:contain;background:#0b132b}
+#sec-page .gal-lb-info{margin-top:16px;text-align:center;color:#fff}
+#sec-page .gal-lb-info h3{font-family:var(--sans);font-size:20px;font-weight:700}
+#sec-page .gal-lb-info p{margin-top:4px;font-size:13px;color:#c6d0e6}
+#sec-page .gal-lb-btn{position:fixed;border:0;cursor:pointer;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;transition:background .2s}
+#sec-page .gal-lb-btn:hover{background:var(--orange)}
+#sec-page .gal-lb-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#sec-page .gal-lb-close{top:22px;right:24px}
+#sec-page .gal-lb-prev{left:22px;top:50%;transform:translateY(-50%)}
+#sec-page .gal-lb-next{right:22px;top:50%;transform:translateY(-50%)}
+
+/* Archive Editions Section */
+#sec-page .arch-sec{background:#fff;padding:72px 0;border-top:1px solid #eceef2}
+#sec-page .arch-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+#sec-page .arch-kicker{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange2);margin-bottom:8px}
+#sec-page .arch-head h2{font-family:var(--sans);font-size:clamp(26px,3vw,34px);font-weight:800;color:var(--navy);letter-spacing:-.015em}
+#sec-page .arch-head h2::after{content:"";display:block;width:48px;height:3px;border-radius:2px;margin-top:12px;background:linear-gradient(90deg,#ff9933 50%,#138808 50%)}
+#sec-page .arch-head p{font-size:15.5px;color:var(--muted);max-width:34em;line-height:1.65}
+#sec-page .arch-grid{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+#sec-page .arch-grid a{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:#faf9f7;color:var(--navy);text-decoration:none;font-size:14px;font-weight:600;transition:background .2s,border-color .2s,color .2s}
+#sec-page .arch-grid a:hover{background:#0e1b3d;border-color:#0e1b3d;color:#fff}
+#sec-page .arch-grid a span.ar{opacity:.55;font-size:13px}
+
+@media (max-width:980px){
+  #sec-page .gal-grid{grid-template-columns:repeat(2,1fr)}
+  #sec-page .arch-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:640px){
+  #sec-page .ph{min-height:260px;padding:40px 0;background-position:78% 48%}
+  #sec-page .ph::before{background:linear-gradient(180deg,rgba(8,15,43,.84) 0%,rgba(8,15,43,.72) 100%)}
+  #sec-page .gal-sec,#sec-page .arch-sec{padding:48px 0}
+  #sec-page .gal-grid{grid-template-columns:1fr;gap:16px}
+  #sec-page .arch-grid{grid-template-columns:repeat(2,1fr)}
+  #sec-page .gal-lb-prev{left:12px;top:auto;bottom:20px;transform:none}
+  #sec-page .gal-lb-next{right:12px;top:auto;bottom:20px;transform:none}
+}
+@media (prefers-reduced-motion:reduce){#sec-page .gal-card,#sec-page .gal-thumb img,#sec-page .gal-zoom,#sec-page .gal-lb{transition:none}}
+
+/* ===== sec-footer ===== */
+#sec-footer{--bg:#222;--orange:#f26d0f;--orange2:#e85d04;--text:#e9e9e9;--sans:var(--font-sans)}
+#sec-footer{font-family:var(--sans);background:#fff}
+#sec-footer :focus-visible{outline:3px solid #ffb27a;outline-offset:3px}
+#sec-footer footer{position:relative;background:var(--bg);color:var(--text);border-top:2px solid #6b3a12}
+#sec-footer .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,3.5vw,44px)}
+#sec-footer .cols{display:grid;grid-template-columns:1.2fr 1.1fr .95fr .8fr;gap:clamp(24px,4vw,56px);padding-top:38px;padding-bottom:30px}
+#sec-footer h3{font-size:21px;font-weight:700;color:#fff;margin-bottom:16px}
+#sec-footer .about p{font-size:13.5px;line-height:1.85;color:#e2e2e2;max-width:26em}
+#sec-footer .pill{display:inline-block;background:linear-gradient(180deg,#ff7e1d,var(--orange2));color:#fff;font-weight:700;font-size:13px;text-decoration:none;padding:8px 18px;border-radius:8px;box-shadow:0 4px 10px rgba(232,93,4,.35);transition:transform .2s}
+#sec-footer .pill:hover{transform:translateY(-2px)}
+#sec-footer .about .pill{margin-top:14px}
+#sec-footer .events ul{list-style:none;display:grid;gap:14px}
+#sec-footer .events li{position:relative;padding-left:24px;font-size:14px;line-height:1.55}
+#sec-footer .events li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg)}
+#sec-footer .events a{color:var(--text);text-decoration:none}
+#sec-footer .events a:hover{color:#fff;text-decoration:underline}
+#sec-footer .contact ul{list-style:none;display:grid;gap:17px}
+#sec-footer .contact li{display:flex;align-items:center;gap:14px;font-size:14px}
+#sec-footer .contact svg{width:22px;height:22px;flex:none;fill:var(--orange)}
+#sec-footer .contact a{color:var(--text);text-decoration:none}
+#sec-footer .contact a:hover{text-decoration:underline}
+#sec-footer .news p{font-size:14px;margin-bottom:10px}
+#sec-footer .news form{display:grid;gap:12px;justify-items:end}
+#sec-footer .news input{width:100%;padding:13px 16px;border:0;border-radius:10px;font:15px var(--sans);background:#fff;color:#222}
+#sec-footer .news input::placeholder{color:#9aa0a6}
+#sec-footer .news button{border:0;cursor:pointer;font:700 15px var(--sans);color:#fff;padding:12px 30px;border-radius:999px;background:linear-gradient(180deg,#ff7e1d,var(--orange2));box-shadow:0 5px 12px rgba(232,93,4,.35)}
+#sec-footer .rule{border-top:1px solid #444}
+#sec-footer .social{display:flex;justify-content:flex-end;gap:14px;padding-top:12px}
+#sec-footer .social a{width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#1170d8,#0a58b5);display:grid;place-items:center;transition:transform .2s}
+#sec-footer .social a:hover{transform:translateY(-3px)}
+#sec-footer .social svg{width:21px;height:21px;fill:#fff}
+#sec-footer .bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 0 26px;font-size:13.5px}
+#sec-footer .bottom .heart{color:#ff3b1d}
+#sec-footer .links{list-style:none;display:flex;flex-wrap:wrap;margin-right:76px}
+#sec-footer .links li+li::before{content:"|";color:#888;margin:0 12px}
+#sec-footer .links a{color:#fff;text-decoration:none;font-weight:500}
+#sec-footer .links a:hover{color:#ffb27a}
+#sec-footer .top{position:absolute;right:clamp(14px,3vw,44px);bottom:52px;z-index:3;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:linear-gradient(180deg,#ff8a2b,var(--orange2));box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#sec-footer .top svg{width:22px;height:22px;stroke:#fff;stroke-width:3;fill:none}
+#sec-footer .flag{display:block;width:100%;height:clamp(90px,12vw,170px);margin-top:-6px}
+@media (max-width:980px){#sec-footer .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#sec-footer .cols{grid-template-columns:1fr}
+#sec-footer .social{justify-content:center}
+#sec-footer .bottom{flex-direction:column;align-items:flex-start}
+#sec-footer .links{margin-right:0}
+#sec-footer .links li+li::before{margin:0 8px}
+#sec-footer .top{bottom:auto;top:-27px}
+#sec-footer .news form{justify-items:stretch}
+#sec-footer .news button{justify-self:end}}
+@media (prefers-reduced-motion:reduce){#sec-footer .pill,#sec-footer .social a{transition:none}
+html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- ===================== SEC-HEADER ===================== -->
+<div id="sec-header">
+<div class="topbar" id="top">
+  <div class="l">
+    <span><svg viewBox="0 0 24 24"><path d="M3 5h18v2l-9 6-9-6V5zm0 4.5l9 6 9-6V19H3V9.5z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></span>
+    <i class="sep hide"></i>
+    <span class="hide"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.72 11.72 0 0 0 3.67.59 1 1 0 0 1 1 1v3.5a1 1 0 0 1-1 1A16 16 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.72 11.72 0 0 0 .59 3.67 1 1 0 0 1-.24 1.02l-2.23 2.1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></span>
+  </div>
+  <div class="r">
+    <span class="soc">
+      <a href="https://www.facebook.com/irdksm/" target="_blank" rel="noopener" aria-label="Facebook"><img src="Sponsors/Social/facebook-app-symbol.png" alt="Facebook" /></a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><img src="Sponsors/Social/twitter.png" alt="Twitter" /></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" target="_blank" rel="noopener" aria-label="YouTube"><img src="Sponsors/Social/youtube.png" alt="YouTube" /></a>
+    </span>
+  </div>
+</div>
+
+<header>
+  <a class="logo" href="index.html" aria-label="Mushaira home"><img src="Logo.png" alt="Mushaira – Kavisammelan Dubai"></a>
+
+  <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <div class="has-sub">
+      <a class="dd" href="about-us.html" aria-haspopup="true">About Us</a>
+      <button type="button" class="sub-toggle" aria-label="Show About Us pages" aria-expanded="false"></button>
+      <ul class="sub">
+        <li><a href="organizing-committee.html">Organizing Committee</a></li>
+        <li><a href="chairman-message.html">Chairman Message</a></li>
+        <li><a href="vision-mission.html">Vision &amp; Mission</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd" href="poets.html" aria-haspopup="true">List of Poets</a>
+      <button type="button" class="sub-toggle" aria-label="Show Poets by year" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Poets by Year (2003–2026)</span><a href="poets.html?year=all">All Editions &rarr;</a></li>
+        <li><a href="poets.html?year=2026">Poets 2026</a></li>
+        <li><a href="poets.html?year=2025">Poets 2025</a></li>
+        <li><a href="poets.html?year=2022">Poets 2022</a></li>
+        <li><a href="poets.html?year=2019">Poets 2019</a></li>
+        <li><a href="poets.html?year=2018">Poets 2018</a></li>
+        <li><a href="poets.html?year=2017">Poets 2017</a></li>
+        <li><a href="poets.html?year=2016">Poets 2016</a></li>
+        <li><a href="poets.html?year=2015">Poets 2015</a></li>
+        <li><a href="poets.html?year=2014">Poets 2014</a></li>
+        <li><a href="poets.html?year=2013">Poets 2013</a></li>
+        <li><a href="poets.html?year=2012">Poets 2012</a></li>
+        <li><a href="poets.html?year=2011">Poets 2011</a></li>
+        <li><a href="poets.html?year=2010">Poets 2010</a></li>
+        <li><a href="poets.html?year=2009">Poets 2009</a></li>
+        <li><a href="poets.html?year=2008">Poets 2008</a></li>
+        <li><a href="poets.html?year=2007">Poets 2007</a></li>
+        <li><a href="poets.html?year=2006">Poets 2006</a></li>
+        <li><a href="poets.html?year=2005">Poets 2005</a></li>
+        <li><a href="poets.html?year=2004">Poets 2004</a></li>
+        <li><a href="poets.html?year=2003">Poets 2003</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd active" href="gallery.html" aria-haspopup="true" aria-current="page">Gallery</a>
+      <button type="button" class="sub-toggle" aria-label="Show Gallery years" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Photo Gallery by Year</span><a href="gallery.html">All Photos &rarr;</a></li>
+        <li><a href="gallery.html?year=2021">Gallery 2021</a></li>
+        <li><a href="gallery.html?year=2018">Gallery 2018</a></li>
+        <li><a href="gallery.html?year=2017">Gallery 2017</a></li>
+        <li><a href="gallery.html?year=2016">Gallery 2016</a></li>
+        <li><a href="gallery.html?year=2015">Gallery 2015</a></li>
+        <li><a href="gallery.html?year=2014">Gallery 2014</a></li>
+        <li><a href="gallery.html?year=2013">Gallery 2013</a></li>
+        <li><a href="gallery.html?year=2012">Gallery 2012</a></li>
+        <li><a href="gallery.html?year=2011">Gallery 2011</a></li>
+        <li><a href="gallery.html?year=2010">Gallery 2010</a></li>
+        <li><a href="gallery.html?year=2009">Gallery 2009</a></li>
+        <li><a href="gallery.html?year=2008">Gallery 2008</a></li>
+        <li><a href="gallery.html?year=2007">Gallery 2007</a></li>
+        <li><a href="gallery.html?year=2006">Gallery 2006</a></li>
+        <li><a href="gallery.html?year=2005">Gallery 2005</a></li>
+        <li><a href="gallery.html?year=2004">Gallery 2004</a></li>
+        <li><a href="gallery.html?year=2003">Gallery 2003</a></li>
+      </ul>
+    </div>
+    <a href="our-sponsors.html">Our Sponsor</a>
+    <a href="memories.html">Memories</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact-us.html">Contact Us</a>
+  </nav>
+</header>
+</div>
+<script src="gallery-sync.js"></script>
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function() {
+    var isOpen = nav.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (window.innerWidth <= 1024) {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+  document.querySelectorAll('#sec-header .sub-toggle').forEach(function(b){
+    b.addEventListener('click',function(){var li=b.parentNode,o=li.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('#sec-header .has-sub.open').forEach(function(li){li.classList.remove('open')})}});
+})();
+</script>
+
+<!-- ===================== SEC-PAGE ===================== -->
+<div id="sec-page">
+<main>
+<div class="ph"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a><i>/</i><span aria-current="page">Photo Gallery</span></div>
+  <h1>Photo Gallery</h1>
+  <p class="lede">Captured highlights from over two decades of Indian Republic Day Kavi Sammelan &amp; Mushaira evenings in Dubai renowned poets, dignitaries, and packed auditoriums.</p>
+</div></div>
+
+<section class="gal-sec" aria-label="Featured photo gallery"><div class="wrap">
+  <div class="gal-bar">
+    <div class="gal-filters" id="galFilters" role="group" aria-label="Filter photos by edition year"></div>
+    <span class="gal-meta" id="galCount">Showing 15 photos</span>
+  </div>
+  <ul class="gal-grid" id="galGrid"></ul>
+  <div id="galArchNote"></div>
+</div></section>
+
+<div class="gal-lb" id="galLb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+  <button type="button" class="gal-lb-btn gal-lb-close" id="lbClose" aria-label="Close photo viewer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="gal-lb-btn gal-lb-prev" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button type="button" class="gal-lb-btn gal-lb-next" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="gal-lb-box">
+    <img class="gal-lb-img" id="lbImg" src="" alt="">
+    <div class="gal-lb-info">
+      <h3 id="lbTitle"></h3>
+      <p id="lbSub"></p>
+    </div>
+  </div>
+</div>
+
+<!-- <section class="arch-sec" aria-labelledby="arch-heading"><div class="wrap">
+  <div class="arch-head">
+    <div>
+      <p class="arch-kicker">Complete Archive</p>
+      <h2 id="arch-heading">Browse Past Editions (2003–2021)</h2>
+    </div>
+    <p>Explore historical photo albums from every archived edition of the Indian Republic Day Kavi Sammelan &amp; Mushaira in Dubai.</p>
+  </div>
+  <ul class="arch-grid">
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=21" target="_blank" rel="noopener"><span>Gallery 2021</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=20" target="_blank" rel="noopener"><span>Gallery 2018</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=19" target="_blank" rel="noopener"><span>Gallery 2017</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=18" target="_blank" rel="noopener"><span>Gallery 2016</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=17" target="_blank" rel="noopener"><span>Gallery 2015</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=16" target="_blank" rel="noopener"><span>Gallery 2014</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=15" target="_blank" rel="noopener"><span>Gallery 2013</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=14" target="_blank" rel="noopener"><span>Gallery 2012</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=13" target="_blank" rel="noopener"><span>Gallery 2011</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=11" target="_blank" rel="noopener"><span>Gallery 2010</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=10" target="_blank" rel="noopener"><span>Gallery 2009</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=9" target="_blank" rel="noopener"><span>Gallery 2008</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=8" target="_blank" rel="noopener"><span>Gallery 2007</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=7" target="_blank" rel="noopener"><span>Gallery 2006</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=6" target="_blank" rel="noopener"><span>Gallery 2005</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=5" target="_blank" rel="noopener"><span>Gallery 2004</span><span class="ar">&rarr;</span></a></li>
+    <li><a href="http://www.mushairakvsdubai.org/Gallery.aspx?gid=4" target="_blank" rel="noopener"><span>Gallery 2003</span><span class="ar">&rarr;</span></a></li>
+  </ul>
+</div></section> -->
+</main>
+</div>
+
+<script>
+(function(){
+  var BASE_THUMB='https://www.mushairakvsdubai.org/galimg/';
+  var BASE_ORG='https://www.mushairakvsdubai.org/galorg/';
+  var GALLERY_BY_YEAR={"2021":["WhatsApp Image 2021-03-31 at 15.46.48.jpeg","WhatsApp Image 2021-03-31 at 15.46.47.jpeg","WhatsApp Image 2021-03-31 at 15.46.47(2).jpeg","WhatsApp Image 2021-03-31 at 15.46.47(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.46.jpeg","WhatsApp Image 2021-03-31 at 15.46.46(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.45.jpeg","WhatsApp Image 2021-03-31 at 15.46.45(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.44.jpeg","WhatsApp Image 2021-03-31 at 15.46.44(2).jpeg","WhatsApp Image 2021-03-31 at 15.46.44(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.43.jpeg","WhatsApp Image 2021-03-31 at 15.46.43(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.42.jpeg","WhatsApp Image 2021-03-31 at 15.46.42(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.41.jpeg","WhatsApp Image 2021-03-31 at 15.46.41(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.40.jpeg","WhatsApp Image 2021-03-31 at 15.46.40(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.39.jpeg","WhatsApp Image 2021-03-31 at 15.46.39(1).jpeg","WhatsApp Image 2021-03-31 at 15.46.38.jpeg"],"2018":["DSC_0076.JPG","DSC_0075.JPG","DSC_0074.JPG","DSC_0073.JPG","DSC_0072.JPG","DSC_0071.JPG","DSC_0069.JPG","DSC_0067.JPG","DSC_0066.JPG","DSC_0064.JPG","DSC_0065.JPG","DSC_0063.JPG","DSC_0061.JPG","DSC_0059.JPG","DSC_0060.JPG","DSC_0058.JPG","DSC_0057.JPG","DSC_0056.JPG","DSC_0052.JPG","DSC_0049.JPG","DSC_0050.JPG","DSC_0048.JPG","DSC_0047.JPG","DSC_0046.JPG","DSC_0045.JPG","DSC_0044.JPG","DSC_0043.JPG","DSC_0042.JPG","DSC_0040.JPG","DSC_0041.JPG","DSC_0039.JPG","DSC_0038.JPG","DSC_0037.JPG","DSC_0036.JPG","DSC_0034.JPG","DSC_0033.JPG","DSC_0032.JPG","DSC_0031.JPG","DSC_0030.JPG","DSC_0029.JPG","DSC_0028.JPG","DSC_0027.JPG","DSC_0025.JPG","DSC_0024.JPG","DSC_0023.JPG","AS2T1733 5r.JPG","AS2T1726 5r.JPG","AS2T1731 5r.JPG","AS2T1724 5r.JPG","AS2T1723 5r.JPG","AS2T1719 5r.JPG","AS2T1713 5r.JPG","AS2T1710 5r.JPG","AS2T1705 5r.JPG","AS2T1703 5r.JPG","AS2T1700 5r.JPG","AS2T1698 5r.JPG","AS2T1691 5r.JPG","AS2T1689 5r.JPG","AS2T1687 5r.JPG","AS2T1686 5r.JPG","AS2T1677 5r.JPG","AS2T1675.JPG","AS2T1670 5r.JPG","AS2T1667 5r.JPG","AS2T1665 5r.JPG","AS2T1664 5r.JPG","AS2T1658 5r.JPG","AS2T1659 5r.JPG","AS2T1661 5r.JPG","AS2T1657 5r.JPG","AS2T1656 5r.JPG","AS2T0630 5r.JPG","AS2T0645 5r.JPG","AS2T0660 5r.JPG","AS2T0680 5r.JPG","AS2T0695 5r.JPG","AS2T0710 5r.JPG","AS2T0729 5r.JPG","AS2T0752 5r.JPG","AS2T1002 5r.JPG","AS2T1003 5r.JPG","AS2T1004 5r.JPG","AS2T1005 5r.JPG","AS2T1011 5r.JPG","AS2T1020 5r.JPG","AS2T1022 5r.JPG","AS2T1024 5r.JPG","AS2T1027 5r.JPG","AS2T1028 5r.JPG","AS2T1030 5r.JPG","AS2T1031 5r.JPG","AS2T1033 5r.JPG","AS2T1035 5r.JPG","AS2T1037 5r.JPG","AS2T1039 5r.JPG","AS2T1040 5r.JPG","AS2T1042 5r.JPG","AS2T1045 5r.JPG","AS2T1049 5r.JPG","AS2T1050 5r.JPG","AS2T1055 5r.JPG","AS2T1066 5r.JPG","AS2T1068 5r.JPG","AS2T1082 5r.JPG","AS2T1086 5r.JPG","AS2T1092 5r.JPG","AS2T1101 5r.JPG","AS2T1103 5r.JPG","AS2T1104 5r.JPG","AS2T1109 5r.JPG","AS2T1114 5r.JPG","AS2T1115 5r.JPG","AS2T1120 5r.JPG","AS2T1122 5r.JPG","AS2T1123 5r.JPG","AS2T1126 5r.JPG","AS2T1129 5r.JPG","AS2T1136 5r.JPG","AS2T1143 5r.JPG","AS2T1149 5r.JPG","AS2T1150 5r.JPG","AS2T1152 5r.JPG","AS2T1155 5r.JPG","AS2T1160 5r.JPG","AS2T1165 5r.JPG","AS2T1167 5r.JPG","AS2T1170 5r.JPG","AS2T1171 5r.JPG","AS2T1174 5r.JPG","AS2T1185 5r.JPG","AS2T1190 5r.JPG","AS2T1196 5r.JPG","AS2T1201 5r.JPG","AS2T1207 5r.JPG","AS2T1213 5r.JPG","AS2T1231 5r.JPG","AS2T1234 5r.JPG","AS2T1248 5r.JPG","AS2T1259 5r.JPG","AS2T1276 5r.JPG","AS2T1267 5r.JPG","AS2T1293 5r.JPG","AS2T1295 5r.JPG","AS2T1296 5r.JPG","AS2T1299 5r.JPG","AS2T1303 5r.JPG","AS2T1304 5r.JPG","AS2T1305 5r.JPG","AS2T1306 5r.JPG","AS2T1318 5r.JPG","AS2T1327 5r.JPG","AS2T1330 5r.JPG","AS2T1344 5r.JPG","AS2T1355 5r.JPG","AS2T1360 5r.JPG","AS2T1362 5r.JPG","AS2T1397 5r.JPG","AS2T1409 5r.JPG","AS2T1411 5r.JPG","AS2T1419 5r.JPG","AS2T1429 5r.JPG","AS2T1433 5r.JPG","AS2T1435 5r.JPG","AS2T1447 5r.JPG","AS2T1449 5r.JPG","AS2T1450 5r.JPG","AS2T1451 5r.JPG","AS2T1452 5r.JPG","AS2T1453 5r.JPG","AS2T1458 5r.JPG","AS2T1464 5r.JPG","AS2T1487 5r.JPG","AS2T1498 5r.JPG","AS2T1502 5r.JPG","AS2T1507 5r.JPG","AS2T1510 5r.JPG","AS2T1511 5r.JPG","AS2T1513 5r.JPG","AS2T1517 5r.JPG","AS2T1520 5r.JPG","AS2T1523 5r.JPG","AS2T1525 5r.JPG","AS2T1527 5r.JPG","AS2T1533 5r.JPG","AS2T1546 5r.JPG","AS2T1554 5r.JPG","AS2T1578 5r.JPG","AS2T1589 5r.JPG","AS2T1596 5r.JPG","AS2T1602 5r.JPG","AS2T1603 5r.JPG","AS2T1616 5r.JPG","AS2T1617 5r.JPG","AS2T1618 5r.JPG","AS2T1630 5r.JPG","AS2T1631 5r.JPG","AS2T1634 5r.JPG","AS2T1638 5r.JPG","AS2T1642 5r.JPG","AS2T1643 5r.JPG","AS2T1645 5r.JPG","AS2T1648 5r.JPG","AS2T1651 5r.JPG","AS2T1654 5r.JPG","AS2T1655 5r.JPG","AS2T1001 5r.JPG","AS2T1000 5r.JPG","AS2T0993 5r.JPG","AS2T0986 5r.JPG","AS2T0983 5r.JPG","AS2T0975 5r.JPG","AS2T0971 5r.JPG","AS2T0966 5r.JPG","AS2T0963 5r.JPG","AS2T0961 5r.JPG","AS2T0960 5r.JPG","AS2T0949 5r.JPG","AS2T0945 5r.JPG","AS2T0943 5r.JPG","AS2T0944 5r.JPG","AS2T0941 5r.JPG","AS2T0940 5r.JPG","AS2T0934 5r.JPG","AS2T0932 5r.JPG","AS2T0931 5r.JPG","AS2T0929 5r.JPG","AS2T0926 5r.JPG","AS2T0921 5r.JPG","AS2T0919 5r.JPG","AS2T0917 5r.JPG","AS2T0913 5r.JPG","AS2T0912 5r.JPG","AS2T0910 5r.JPG","AS2T0907 5r.JPG","AS2T0906 5r.JPG","AS2T0905 5r.JPG","AS2T0903 5r.JPG","AS2T0887 5r.JPG","AS2T0890 5r.JPG","AS2T0886 5r.JPG","AS2T0885 5r.JPG","AS2T0884 5r.JPG","AS2T0883 5r.JPG","AS2T0878 5r.JPG","AS2T0875 5r.JPG","AS2T0868 5r.JPG","AS2T0870 5r.JPG","AS2T0867 5r.JPG","AS2T0866 5r.JPG","AS2T0861 5r.JPG","AS2T0858 5r.JPG","AS2T0855 5r.JPG","AS2T0850 5r.JPG","AS2T0854 5r.JPG","AS2T0846 5r.JPG","AS2T0844 5r.JPG","AS2T0843 5r.JPG","AS2T0842 5r.JPG","AS2T0841 5r.JPG","AS2T0834 5r.JPG","AS2T0833 5r.JPG","AS2T0830 5r.JPG","AS2T0829 5r.JPG","AS2T0826 5r.JPG","AS2T0823 5r.JPG","AS2T0825 5r.JPG","AS2T0821 5r.JPG","AS2T0820  5r.JPG","AS2T0818 5r.JPG","AS2T0816 5r.JPG","AS2T0813 5r.JPG","AS2T0812 5r.JPG","AS2T0810 5r.JPG","AS2T0809 5r.JPG","AS2T0806 5r.JPG","AS2T0805 5r.JPG","AS2T0787 5r.JPG","AS2T0773 5r.JPG","AS2T0801 5r.JPG","AS2T0800 5r.JPG","AS2T0785 5r.JPG","AS2T0784 5r.JPG","AS2T0781 5r.JPG","AS2T0775 5r.JPG","AS2T0774 5r.JPG","AS2T0772 5r.JPG","AS2T0770 5r.JPG","AS2T0768 5r.JPG","AS2T0767 5r.JPG","AS2T0748 5r.JPG","AS2T0742 5r.JPG","AS2T0739 5r.JPG","AS2T0735 5r.JPG","AS2T0733 5r.JPG","AS2T0726 5r.JPG","AS2T0713 5r.JPG","AS2T0712 5r.JPG","AS2T0711 5r.JPG","AS2T0709 5r.JPG","AS2T0707 5r.JPG","AS2T0706 5r.JPG","AS2T0705 5r.JPG","AS2T0703 5r.JPG","AS2T0692 5r.JPG","AS2T0675 5r.JPG","AS2T0618 5r.JPG"],"2017":["IMG_3051 5r.jpg","IMG_3042 5r.jpg","IMG_3040 5r.jpg","IMG_3039 5r.jpg","IMG_3036 5r.jpg","IMG_3035 5r.jpg","IMG_3033 5r.jpg","IMG_3032 5r.jpg","IMG_3029 5r.jpg","IMG_3028 5r.jpg","IMG_3026 5r.jpg","IMG_3025 5r.jpg","IMG_3023 5r.jpg","IMG_3022 5r.jpg","IMG_3021 5r.jpg","IMG_3017 5r.jpg","IMG_3016 5r.jpg","IMG_3013 5r.jpg"],"2016":["(234).JPG","(233).JPG","(232).JPG","(231).JPG","(230).JPG","(229).JPG","(228).JPG","(227).JPG","(226).JPG","(225).JPG","(224).JPG","(223).JPG","(222).JPG","(221).JPG","(220).JPG","(217).JPG","(218).JPG","(216).JPG","(215).JPG","(214).JPG","(213).JPG","(212).JPG","(211).JPG","(210).JPG","(209).JPG","(208).JPG","(206).JPG","(207).JPG","(205).JPG","(204).JPG","(203).JPG","(202).JPG","(201).JPG","(200).JPG","(199).JPG","(198).JPG","(197).JPG","(196).JPG","(195).JPG","(194).JPG","(193).JPG","(192).JPG","(191).JPG","(190).JPG","(188).JPG","(186).JPG","(185).JPG","(182).JPG","(181).JPG","(180).JPG","(179).JPG","(178).JPG","(177).JPG","(176).JPG","(175).JPG","(174).JPG","(172).JPG","(171).JPG","(169).JPG","(170).JPG","(168).JPG","(167).JPG","(166).JPG","(164).JPG","(163).JPG","(165).JPG","(162).JPG","(160).JPG","(159).JPG","(158).JPG","(157).JPG","(156).JPG","(155).JPG","(154).JPG","(153).JPG","(152).JPG","(149).JPG","(150).JPG","(148).JPG","(147).JPG","(146).JPG","(145).JPG","(144).JPG","(142).JPG","(141).JPG","(140).JPG","(139).JPG","(138).JPG","(137).JPG","(133).JPG","(136).JPG","(135).JPG","(130).JPG","(129).JPG","(128).JPG","(126).JPG","(122).JPG","(121).jpg","(125).JPG","(119).jpg","(118).jpg","(117).jpg","(116).jpg","(115).JPG","(114).jpg","(113).JPG","(111).jpg","(112).jpg","(110).jpg","(109).jpg","(108).jpg","(107).jpg","(106).jpg","(105).JPG","(104).jpg","(103).jpg","(102).jpg","(101).jpg","(100).jpg","(99).jpg","(97).jpg","(96).jpg","(95).jpg","(94).jpg","(93).JPG","(92).jpg","(91).jpg","(90).jpg","(89).jpg","(88).jpg","(87).jpg","(86).jpg","(85).jpg","(84).JPG","(83).jpg","(82).JPG","(81).JPG","(80).JPG","(79).jpg","(78).JPG","(77).jpg","(76).JPG","(75).jpg","(74).jpg","(73).jpg","(72).JPG","(71).JPG","(70).jpg","(69).JPG","(68).jpg","(67).jpg","(44).JPG","(45).JPG","(46).jpg","(54).JPG","(55).JPG","(56).JPG","(57).jpg","(58).jpg","(59).JPG","(60).jpg","(61).JPG","(62).JPG","(63).jpg","(64).JPG","(65).JPG","(66).jpg","(41).jpg","(40).jpg","(39).jpg","(38).JPG","(37).JPG","(36).JPG","(35).jpg","(32).JPG","(33).jpg","(30).JPG","(29).jpg","(28).JPG","(26).JPG","(25).jpg","(24).jpg","(22).JPG","(21).jpg","(20).JPG","(18).JPG","(17).JPG","(16).jpg","(15).JPG","(14).jpg","(13).JPG","(12).JPG","(10).jpg","(9).jpg","(8).jpg","(7).JPG","(6).JPG","(5).JPG","(3).JPG","(2).jpg","(1).jpg","(43).jpg","(42).jpg"],"2015":["FRHN8703 5r.jpg","FRHN8702 5r.jpg","FRHN8699 5r.jpg","FRHN8697 5r.jpg","FRHN8694 5r.jpg","FRHN8691 5r.jpg","FRHN8688 5r.jpg","FRHN8685 5r.jpg","FRHN8684 5r.jpg","FRHN8679 5r.jpg","FRHN8675 5r.jpg","FRHN8658 5r.jpg","FRHN8655 5r.jpg","FRHN8654 5r.jpg","FRHN8653 5r.jpg","FRHN8652 5r.jpg","FRHN8639 5r.jpg","FRHN8636 5r.jpg","FRHN8634 5r.jpg","FRHN8633 5r.jpg","FRHN8632 5r.jpg","FRHN8619 5r.jpg","FRHN8630 5r.jpg","FRHN8570 5r.jpg","FRHN8567 5r.jpg","FRHN8563 5r.jpg","FRHN8562 5r.jpg","FRHN8561 5r.jpg","FRHN8560 5r.jpg","FRHN8558 5r.jpg","FRHN8553 5r.jpg","FRHN8551 5r.jpg","FRHN8440 5r.jpg","FRHN8611 5r.jpg","FRHN8603 5r.jpg","FRHN8574 5r.jpg","FRHN8573 5r.jpg","FRHN8545 5r.jpg","FRHN8542 5r.jpg","FRHN8541 5r.jpg","FRHN8532 5r.jpg","FRHN8512 5r.jpg","FRHN8511 5r.jpg","FRHN8508 5r.jpg","FRHN8506 5r.jpg","FRHN8503 5r.jpg","FRHN8489 5r.jpg","FRHN8484 5r.jpg","FRHN8481 5r.jpg","FRHN8470 5r.jpg","FRHN8464 5r.jpg","FRHN8463 5r.jpg","FRHN8458 5r.jpg","FRHN8442 5r.jpg","FRHN8437 5r.jpg","FRHN8436 5r.jpg","FRHN8435 5r.jpg","FRHN8434 5r.jpg","FRHN8433 5r.jpg","FRHN8432 5r.jpg","FRHN8431 5r.jpg","FRHN8414 5r.jpg","FRHN8395 5r.jpg","FRHN8389 5r.jpg","FRHN8382 5r.jpg","FRHN8372 5r                                                 .jpg","FRHN8370 5r.jpg","FRHN8357 5r.jpg","FRHN8347 5r.jpg","FRHN8335 5t.jpg","FRHN8315 5r.jpg","FRHN8302 5r.jpg","FRHN8285 5r.jpg","FRHN8279 5r.jpg","FRHN8276 5r.jpg","FRHN8256 5r.jpg","FRHN8249 5r.jpg","FRHN8247 5r.jpg","FRHN8245 5r.jpg","FRHN8244 5r.jpg","FRHN8242 5r.jpg","FRHN8241 5r.jpg","FRHN8240 5r.jpg","FRHN8231 5r.jpg","FRHN8229 5r.jpg","FRHN8225 5r.jpg","FRHN8218 5r.jpg","FRHN8213 5r.jpg","FRHN8211 5r.jpg","FRHN8209 5r.jpg","FRHN8207 5r.jpg","FRHN8205 5r.jpg","FRHN8204 5r.jpg","FRHN8203 5r.jpg","FRHN8202 5r.jpg","FRHN8201 5r.jpg","FRHN8199 5r.jpg","FRHN8180 5r.jpg","FRHN8169 5r.jpg","FRHN8166 5r.jpg","FRHN8158 5r.jpg","FRHN8157 5r.jpg","FRHN8152 5r.jpg","FRHN8151 5r.jpg","FRHN8147 5r.jpg","FRHN8143 5r.jpg","FRHN8139 5r.jpg","FRHN8129 5r.jpg","FRHN8123 5r.jpg","FRHN8119 5r.jpg","FRHN8118 5r.jpg","FRHN8110 5r.jpg","FRHN8107 5r.jpg","FRHN8105 5r.jpg","FRHN8103 5r.jpg","FRHN8095 5r.jpg","FRHN8094 5r.jpg","FRHN8082 5r.jpg","FRHN8080 5r.jpg","FRHN8075 5r.jpg","FRHN8066 5r.jpg","FRHN8065 5r.jpg","FRHN8062 5r.jpg","FRHN8061 5r.jpg","FRHN8060 5r.jpg","FRHN8057 5r.jpg","FRHN8051 5r.jpg","FRHN8048 5r.jpg","FRHN8047 5r.jpg","FRHN8045 5r.jpg","FRHN8041 5r.jpg","FRHN8040 5r.jpg","FRHN8037 5r.jpg","FRHN8032 5r.jpg","FRHN8021 5r.jpg","FRHN8020 5r.jpg","FRHN8012 5r.jpg","FRHN8009 5r.jpg","FRHN8003 5r.jpg","FRHN7998 5r.jpg","FRHN7994 5r.jpg","FRHN7990 5r.jpg","FRHN7987 5r.jpg","FRHN7983 5r.jpg","FRHN7980 5r.jpg","FRHN7976 5r.jpg","FRHN7973 5r.jpg","FRHN7970 5r.jpg","FRHN7969 5r.jpg","FRHN7968 5r.jpg","FRHN7966 5r.jpg","FRHN7963 5r.jpg","FRHN7961 5r.jpg","FRHN7958 5r.jpg","FRHN7954 5r.jpg","FRHN7950-5r.jpg","FRHN7949-5r.jpg","FRHN7946-5r.jpg","FRHN7945-5r.jpg","FRHN7944-5r.jpg","FRHN7942-5r.jpg","FRHN7941-5r.jpg","FRHN7939-5r.jpg","FRHN7935 5r.jpg","FRHN7932-5r.jpg","FRHN7924-5r.jpg","FRHN7912 5r.jpg","FRHN7911 5r.jpg","FRHN7910 5r.jpg","FRHN7908 5r.jpg","FRHN7906 5r.jpg","FRHN7905 5r.jpg","FRHN7903 5r.jpg","FRHN7902 5r.jpg","FRHN7897 5r.jpg","FRHN7896 5r.jpg","FRHN7892 5r.jpg","FRHN7890 5r.jpg","FRHN7888 5r.jpg","FRHN7885 5r.jpg","FRHN7881 5r.jpg","FRHN7879 5r.jpg","FRHN7877 5r.jpg","FRHN7875 5r.jpg","FRHN7874 5r.jpg","FRHN7873 5r.jpg","FRHN7871 5r.jpg","FRHN7870 5r.jpg","FRHN7869 5r.jpg","FRHN7865 5r.jpg","FRHN7858 5r.jpg","FRHN7856 5r.jpg","FRHN7854 5re.jpg","FRHN7852 5r.jpg","FRHN7849 5r.jpg","FRHN7847 5r.jpg","FRHN7846 5r.jpg","FRHN7845 5r.jpg","FRHN7844 5r.jpg","FRHN7843 5r.jpg","FRHN7831 5r.jpg","FRHN7617 5r.jpg","FRHN7610 5r.jpg","FRHN7840 5r.jpg","FRHN7836 5r.jpg","FRHN7833 5r.jpg","FRHN7623 5r.jpg","FRHN7628 5r.jpg","FRHN7626 5r.jpg","FRHN7603 5r.jpg","FRHN7560 5r.jpg","FRHN7558 5r.jpg","FRHN7549 5r.jpg"],"2014":["ZZ7B1020.JPG","ZZ7B1015.JPG","ZZ7B1010.JPG","ZZ7B1005.JPG","ZZ7B1003.JPG","ZZ7B1001.JPG","ZZ7B0999.JPG","ZZ7B0994.JPG","ZZ7B0992.JPG","ZZ7B0989.JPG","ZZ7B0987.JPG","ZZ7B0983.JPG","ZZ7B0981.JPG","ZZ7B0979.JPG","ZZ7B0971.JPG","ZZ7B0970.JPG","ZZ7B0969.JPG","ZZ7B0966.JPG","ZZ7B0964.JPG","ZZ7B0960.JPG","ZZ7B0959.JPG","ZZ7B0952.JPG","ZZ7B0947.JPG","ZZ7B0944.JPG","ZZ7B0942.JPG","ZZ7B0941.JPG","ZZ7B0938.JPG","ZZ7B0937.JPG","ZZ7B0934.JPG","ZZ7B0933.JPG","ZZ7B0931.JPG","ZZ7B0930.JPG","ZZ7B0929.JPG","ZZ7B0927.JPG","ZZ7B0925.JPG","ZZ7B0924.JPG","ZZ7B0917.JPG","ZZ7B0913.JPG","ZZ7B0910.JPG","ZZ7B0904.JPG","ZZ7B0900.JPG","ZZ7B0899.JPG","ZZ7B0897.JPG","ZZ7B0895.JPG","ZZ7B0894.JPG","ZZ7B0891.JPG","ZZ7B0889.JPG","ZZ7B0888.JPG","ZZ7B0886.JPG","ZZ7B0883.JPG","ZZ7B0880.JPG","ZZ7B0877.JPG","ZZ7B0876.JPG","ZZ7B0875.JPG","ZZ7B0874.JPG","ZZ7B0873.JPG","ZZ7B0872.JPG","ZZ7B0870.JPG","ZZ7B0867.JPG","ZZ7B0864.JPG","ZZ7B0861.JPG","ZZ7B0860.JPG","ZZ7B0859.JPG","ZZ7B0858.JPG","ZZ7B0855.JPG","ZZ7B0850.JPG","ZZ7B0849.JPG","ZZ7B0847.JPG","ZZ7B0843.JPG","ZZ7B0842.JPG","ZZ7B0839.JPG","ZZ7B0838.JPG","ZZ7B0835.JPG","ZZ7B0833.JPG","ZZ7B0832.JPG","ZZ7B0829.JPG","ZZ7B0828.JPG","ZZ7B0827.JPG","ZZ7B0826.JPG","ZZ7B0824.JPG","ZZ7B0822.JPG","ZZ7B0819.JPG","ZZ7B0817.JPG","ZZ7B0815.JPG","ZZ7B0811.JPG","ZZ7B0809.JPG","ZZ7B0808.JPG","ZZ7B0805.JPG","ZZ7B0804.JPG","ZZ7B0801.JPG","ZZ7B0776.JPG","ZZ7B0775.JPG","ZZ7B0773.JPG","ZZ7B0771.JPG","ZZ7B0767.JPG","ZZ7B0764.JPG","ZZ7B0760.JPG","ZZ7B0754.JPG","ZZ7B0749.JPG","ZZ7B0746.JPG","ZZ7B0745.JPG","ZZ7B0744.JPG","ZZ7B0742.JPG","ZZ7B0741.JPG","ZZ7B0740.JPG","ZZ7B0739.JPG","ZZ7B0738.JPG","ZZ7B0737.JPG","ZZ7B0736.JPG","ZZ7B0734.JPG","ZZ7B0733.JPG","ZZ7B0731.JPG","ZZ7B0729.JPG","ZZ7B0727.JPG","ZZ7B0726.JPG","ZZ7B0722.JPG","ZZ7B0721.JPG","ZZ7B0720.JPG","ZZ7B0715.JPG","ZZ7B0717.JPG","ZZ7B0713.JPG","ZZ7B0712.JPG","ZZ7B0709.JPG","ZZ7B0707.JPG","ZZ7B0706.JPG","ZZ7B0704.JPG","ZZ7B0703.JPG","ZZ7B0700.JPG","ZZ7B0699.JPG","ZZ7B0698.JPG","ZZ7B0697.JPG","ZZ7B0696.JPG","ZZ7B0695.JPG","ZZ7B0693.JPG","ZZ7B0692.JPG","ZZ7B0690.JPG","ZZ7B0688.JPG","ZZ7B0687.JPG","ZZ7B0686.JPG","ZZ7B0685.JPG","ZZ7B0684.JPG","ZZ7B0683.JPG","ZZ7B0682.JPG","ZZ7B0680.JPG","ZZ7B0679.JPG","ZZ7B0678.JPG","ZZ7B0676.JPG","ZZ7B0675.JPG","ZZ7B0672.JPG","ZZ7B0669.JPG","ZZ7B0668.JPG","ZZ7B0665.JPG","ZZ7B0657.JPG","ZZ7B0653.JPG","ZZ7B0628.JPG","ZZ7B0627.JPG","ZZ7B0620.JPG","ZZ7B0617.JPG","ZZ7B0615.JPG","ZZ7B0614.JPG","ZZ7B0613.JPG","ZZ7B0610.JPG","ZZ7B0609.JPG","ZZ7B0608.JPG","ZZ7B0607.JPG","ZZ7B0606.JPG","ZZ7B0605.JPG","ZZ7B0604.JPG","ZZ7B0603.JPG","ZZ7B0602.JPG","ZZ7B0601.JPG","ZZ7B0600.JPG","ZZ7B0599.JPG","ZZ7B0597.JPG","ZZ7B0596.JPG","ZZ7B0595.JPG","ZZ7B0594.JPG","ZZ7B0591.JPG","ZZ7B0590.JPG","ZZ7B0589.JPG","ZZ7B0588.JPG","ZZ7B0587.JPG","ZZ7B0584.JPG","ZZ7B0582.JPG","ZZ7B0578.JPG","ZZ7B0577.JPG","ZZ7B0575.JPG","ZZ7B0574.JPG","ZZ7B0572.JPG","ZZ7B0571.JPG","ZZ7B0570.JPG","ZZ7B0569.JPG","ZZ7B0566.JPG","ZZ7B0564.JPG","ZZ7B0562.JPG","ZZ7B0560.JPG","ZZ7B0557.JPG","ZZ7B0556.JPG","ZZ7B0555.JPG","ZZ7B0554.JPG","ZZ7B0553.JPG","ZZ7B0552.JPG","ZZ7B0551.JPG","ZZ7B0550.JPG","ZZ7B0549.JPG","ZZ7B0547.JPG","ZZ7B0544.JPG","ZZ7B0542.JPG","ZZ7B0541.JPG","ZZ7B0540.JPG","ZZ7B0539.JPG","ZZ7B0537.JPG","ZZ7B0535.JPG","ZZ7B0534.JPG","ZZ7B0533.JPG","ZZ7B0532.JPG","ZZ7B0531.JPG","ZZ7B0530.JPG","ZZ7B0529.JPG","ZZ7B0528.JPG","ZZ7B0527.JPG","ZZ7B0526.JPG","ZZ7B0525.JPG","ZZ7B0524.JPG","ZZ7B0523.JPG","ZZ7B0522.JPG","ZZ7B0520.JPG","ZZ7B0519.JPG","ZZ7B0517.JPG","ZZ7B0516.JPG","ZZ7B0514.JPG","ZZ7B0513.JPG","ZZ7B0512.JPG","ZZ7B0511.JPG","ZZ7B0510.JPG","ZZ7B0509.JPG","ZZ7B0508.JPG","ZZ7B0507.JPG","ZZ7B0506.JPG","ZZ7B0505.JPG","ZZ7B0503.JPG","ZZ7B0502.JPG","ZZ7B0501.JPG","ZZ7B0499.JPG","ZZ7B0498.JPG","ZZ7B0497.JPG","ZZ7B0496.JPG","ZZ7B0493.JPG","ZZ7B0491.JPG","ZZ7B0490.JPG","ZZ7B0488.JPG","ZZ7B0486.JPG","ZZ7B0484.JPG","ZZ7B0483.JPG","ZZ7B0482.JPG","ZZ7B0481.JPG","ZZ7B0478.JPG","ZZ7B0477.JPG","ZZ7B0476.JPG","ZZ7B0473.JPG","ZZ7B0472.JPG","ZZ7B0470.JPG","ZZ7B0467.JPG","ZZ7B0465.JPG","ZZ7B0464.JPG","ZZ7B0463.JPG","ZZ7B0462.JPG","ZZ7B0461.JPG","ZZ7B0459.JPG","ZZ7B0458.JPG","ZZ7B0457.JPG","ZZ7B0456.JPG","ZZ7B0455.JPG","ZZ7B0453.JPG","ZZ7B0451.JPG","ZZ7B0452.JPG","ZZ7B0450.JPG","ZZ7B0449.JPG","ZZ7B0448.JPG","108.JPGositi","107.JPGositi","106.JPGositi","105.JPGositi","104.JPGositi","103.JPGositi","102.JPGositi","101.JPGositi","100.JPGositi","98.JPG","97.JPG","96.JPG","95.JPG","94.JPG","93.JPG","92.JPG","91.JPG","90.JPG","89.JPG","86.JPG","85.JPG","84.JPG","83.JPG","82.JPG","81.JPG","80.JPG","79.JPG","78.JPG","77.JPG","76.JPG","75.JPG","74.JPG","73.JPG","72.JPG","61.JPG","60.JPG","59.JPG","58.JPG","57.JPG","56.JPG","55.JPG","54.JPG","53.JPG","52.JPG","51.JPG","50.JPG","49.JPG","48.JPG","47.JPG","46.JPG","45.JPG","44.JPG","43.JPG","42.JPG","41.JPG","40.JPG","39.JPG","38.JPG","37.JPG","36.JPG","35.JPG","34.JPG","33.JPG","32.JPG","31.JPG","30.JPG","29.JPG","28.JPG","27.JPG","26.JPG","25.JPG","24.JPG","23.JPG","22.JPG","21.JPG","20.JPG","19.JPG","18.JPG","17.JPG","16.JPG","15.JPG","14.JPG","13.JPG","12.JPG","11.JPG","10.JPG","9.JPGn","8.JPGn","7.JPGn","6.JPGn","5.JPGn","4.JPGn","3.JPGn","2.JPGn","1.JPGn"],"2013":["IMG_0778 5r.jpg","IMG_0777 5r.jpg","IMG_0776 5r.jpg","IMG_0775 5r.jpg","IMG_0773 5r.jpg","IMG_0772 5r.jpg","IMG_0771.JPG","IMG_0770 5r.jpg","IMG_0769 5r.jpg","IMG_0768 5r.jpg","IMG_0767 5r.jpg","IMG_0766 5r.jpg","IMG_0764 5r.jpg","IMG_0762 5r.jpg","IMG_0761 5r.jpg","IMG_0760 5r.jpg","IMG_0759 5r.jpg","IMG_0758 5r.jpg","IMG_0757 5r.jpg","IMG_0756 5r.jpg","IMG_0754 5r.jpg","IMG_0753 5r.jpg","IMG_0752 5r.jpg","IMG_0751 5r.jpg","IMG_0749 5r.jpg","IMG_0748 5r.jpg","IMG_0746 5r.jpg","IMG_0745 5r.jpg","IMG_0743 5r.jpg","IMG_0742 5r.jpg","IMG_0736 5r.jpg","IMG_0735 5r.jpg","IMG_0733 5r.jpg","IMG_0732 5r.jpg","IMG_0731 5r.jpg","IMG_0730 5r.jpg","IMG_0727 5r.jpg","IMG_0726 5r.jpg","IMG_0725 5r.jpg","IMG_0724 5r.jpg","IMG_0723 5r.jpg","IMG_0721 5r.jpg","IMG_0710 5r.jpg","IMG_0719.JPG","IMG_0718 5r.jpg","IMG_0716 5r.jpg","IMG_0715 5r.jpg","IMG_0714 5r.jpg","IMG_0713 5r.jpg","IMG_0712 5r.jpg","IMG_0711 5r.jpg","IMG_0708 5r.jpg","IMG_0707 5r.jpg","IMG_0706 5r.jpg","IMG_0705 5r.jpg","IMG_0704 5r.jpg","IMG_0703 5r.jpg","IMG_0701 5r.jpg","IMG_0699 5r.jpg","IMG_0692 5r.jpg","IMG_0690 5r.jpg","IMG_0689 5r.jpg","IMG_0688 5r.jpg","IMG_0687 5r.jpg","IMG_0680 5r.jpg","IMG_0678 5r.jpg","IMG_0676 5r.jpg","IMG_0675 5r.jpg","IMG_0674 5r.jpg","IMG_0673 5r.jpg","IMG_0672 5r.jpg","IMG_0671 5r.jpg","IMG_0669 5r.jpg","IMG_0668 5r.jpg","IMG_0666 5r.jpg","IMG_0665 5r.jpg","IMG_0663 5r.jpg","IMG_0656 5r.jpg","IMG_0653 5r.jpg","IMG_0652 5r.jpg","IMG_0650 5r.jpg","IMG_0648 5r.jpg","IMG_0647 5r.jpg","IMG_0646 5r.jpg","IMG_0643 5r.jpg","IMG_0637 5r.jpg","IMG_0636 5r.jpg","IMG_0635 5r.jpg","IMG_0630 5r.jpg","IMG_0626 5r.jpg","IMG_0623 5r.jpg","IMG_0621 5r.jpg","IMG_0620 5r.jpg","IMG_0619 5r.jpg","IMG_0618 5r.jpg","IMG_0617 5r.jpg","IMG_0616 5r.jpg","IMG_0615 5r.jpg","IMG_0614 5r.jpg","IMG_0613 5r.jpg","IMG_0611 5r.jpg","IMG_0609 5r.jpg","IMG_0608 5r.jpg","IMG_0607 5r.jpg","IMG_0604 5r.jpg","IMG_0601 5r.jpg","IMG_0600 5r.jpg","IMG_0599 5r.jpg","IMG_0598 5r.jpg","IMG_0597 5r.jpg","IMG_0596 5r.jpg","IMG_0593 5r.jpg","IMG_0592 5r.jpg","IMG_0591 5r.jpg","IMG_0590 5r.jpg","IMG_0588 5r.jpg","IMG_0586 5r.jpg","IMG_0585 5r.jpg","IMG_0583 5r.jpg","IMG_0582 5r.jpg","IMG_0581 5r.jpg","IMG_0580 5r.jpg","IMG_0579 5r.jpg","IMG_0578 5r.jpg","IMG_0577 5r.jpg","IMG_0576 5r.jpg","IMG_0574 5r.jpg","IMG_0573 5r.jpg","IMG_0572 5r.jpg","IMG_0571 5r.jpg","IMG_0570 5r.jpg","IMG_0569 5r.jpg","IMG_0568 5r.jpg","IMG_0567 5r.jpg","IMG_0566 5r.jpg","IMG_0565 5r.jpg","IMG_0564 5r.jpg","IMG_0563 5r.jpg","IMG_0562 5r.jpg","IMG_0560 5r.jpg","IMG_0559 5r.jpg","IMG_0547 5r.jpg","IMG_0546 5r.jpg","IMG_0544 5r.jpg","IMG_0543 5r.jpg","IMG_0541 5r.jpg","IMG_0538 5r.jpg","IMG_0537 5r.jpg","IMG_0535 5r.jpg","IMG_0533 5r.jpg","IMG_0526 5r.jpg","IMG_0525 5r.jpg","IMG_0521 5r.jpg","IMG_0519 5r.jpg","IMG_0515 5r.jpg","IMG_0514 5r.jpg","IMG_0513 5r.jpg","IMG_0512 5r.jpg","IMG_0511 5r.jpg","IMG_0509 5r.jpg","IMG_0506 5r.jpg","IMG_0495 5r.jpg","IMG_0494 5r.jpg","IMG_0492 5r.jpg","IMG_0488 5r.jpg","IMG_0486 5r.jpg","IMG_0470 5r.jpg","IMG_0468 5r.jpg","IMG_0467 5r.jpg","IMG_0464 5r.jpg","IMG_0457 5r.jpg","IMG_0455 5r.jpg","IMG_0450 5r.jpg","IMG_0447 5r.jpg","IMG_0446 5r.jpg","IMG_0443 5r.jpg","IMG_0439 5r.jpg","IMG_0430 5r.jpg","IMG_0426 5r.jpg","IMG_0422 5r.jpg","IMG_0421 5r.jpg","IMG_0420 5r.jpg","IMG_0418 5r.jpg","IMG_0415 5r.jpg","IMG_0411 5r.jpg","IMG_0404 5r.jpg","IMG_0403 5r.jpg","IMG_0402 5r.jpg","IMG_0398 5r.jpg","IMG_0396 5r.jpg","IMG_0394 5r.jpg","IMG_0392 5r.jpg","IMG_0387 5r.jpg","IMG_1133 5r.jpg","IMG_1132 5r.jpg","IMG_1130 5r.jpg","IMG_1129 5r.jpg","IMG_1128 5r.jpg","IMG_1123 5r.jpg","IMG_1104 5r.jpg","IMG_1095 5r.jpg","IMG_1089 5r.jpg","IMG_1088 5r.jpg","IMG_1087 5r.jpg","IMG_1086 5r.jpg","IMG_1083 5r.jpg","IMG_1079 5r.jpg","IMG_1078 5r.jpg","IMG_1077 5r.jpg","IMG_1076 5r.jpg","IMG_1074 5r.jpg","IMG_1069 5r.jpg","IMG_1068 5r.jpg","IMG_1067 5r.jpg","IMG_1066 5r.jpg","IMG_1065 5r.jpg","IMG_1063 5r.jpg","IMG_1062 5r.jpg","IMG_1061 5r.jpg","IMG_1058 5r.jpg","IMG_1050 5r.jpg","IMG_1048 5r.jpg","IMG_1047 5r.jpg","IMG_1045 5r.jpg","IMG_1041 5r.jpg","IMG_1040 5r.jpg","IMG_1039 5r.jpg","IMG_1038 5r.jpg","IMG_1037 5r.jpg","IMG_1035 5r.jpg","IMG_1032 5r.jpg","IMG_1029 5r.jpg","IMG_1028 5r.jpg","IMG_1027 5r.jpg","IMG_1024 5r.jpg","IMG_1023 5r.jpg","IMG_1022 5r.jpg","IMG_1021 5r.jpg","IMG_1020 5r.jpg","IMG_1019 5r.jpg","IMG_1016 5r.jpg","IMG_1009 5r.jpg","IMG_1008 5r.jpg","IMG_1007 5r.jpg","IMG_1006 5r.jpg","IMG_1004 5r.jpg","IMG_1002 5r.jpg","IMG_1001 5r.jpg","IMG_0999 5r.jpg","IMG_0998 5r.jpg","IMG_0997 5r.jpg","IMG_0995 5r.jpg","IMG_0993 5r.jpg","IMG_0992 5r.jpg","IMG_0991 5r.jpg","IMG_0990 5r.jpg","IMG_0989 5r.jpg","IMG_0984 5r.jpg","IMG_0973 5r.jpg","IMG_0958 5r.jpg","IMG_0953 5r.jpg","IMG_0951 5r.jpg","IMG_0949 5r.jpg","IMG_0946 5r.jpg","IMG_0941 5r.jpg","IMG_0939 5r.jpg","IMG_0938 5r.jpg","IMG_0937 5r.jpg","IMG_0934 5r.jpg","IMG_0933 5r.jpg","IMG_0932 5r.jpg","IMG_0930 5r.jpg","IMG_0929 5r.jpg","IMG_0928 5r.jpg","IMG_0927 5r.jpg","IMG_0926 5r.jpg","IMG_0923 5r.jpg","IMG_0922 5r.jpg","IMG_0921 5r.jpg","IMG_0916 5r.jpg","IMG_0915 5r.jpg","IMG_0914 5r.jpg","IMG_0913 5r.jpg","IMG_0910 5r.jpg","IMG_0906 5r.jpg","IMG_0905 5r.jpg","IMG_0903 5r.jpg","IMG_0899 5r.jpg","IMG_0896 5r.jpg","IMG_0890 5r.jpg","IMG_0889 5r.jpg","IMG_0882 5r.jpg","IMG_0881 5r.jpg","IMG_0880 5r.jpg","IMG_0878 5r.jpg","IMG_0877 5r.jpg","IMG_0876 5r.jpg","IMG_0873 5r.jpg","IMG_0872 5r.jpg","IMG_0859 5r.jpg","IMG_0857 5r.jpg","IMG_0853 5r.jpg","IMG_0852 5r.jpg","IMG_0851 5r.jpg","IMG_0849 5r.jpg","IMG_0847 5r.jpg","IMG_0846 5r.jpg","IMG_0844 5r.jpg","IMG_0841 5r.jpg","IMG_0840 5r.jpg","IMG_0839 5r.jpg","IMG_0834 5r.jpg","IMG_0831 5r.jpg","IMG_0830 5r.jpg","IMG_0829 5r.jpg","IMG_0828 5r.jpg","IMG_0827 5r.jpg","IMG_0825 5r.jpg","IMG_0824 5r.jpg","IMG_0823 5r.jpg","IMG_0822 5r.jpg","IMG_0821 5r.jpg","IMG_0819 5r.jpg","IMG_0815 5r.jpg","IMG_0814 5r.jpg","IMG_0811 5r.jpg","IMG_0810 5r.jpg","IMG_0809 5r.jpg","IMG_0806 5r.jpg","IMG_0800 5r.jpg","IMG_0798 5r.jpg","IMG_0797 5r.jpg","IMG_0796 5r.jpg","IMG_0794 5r.jpg","IMG_0793 5r.jpg","IMG_0792 5r.jpg","IMG_0791 5r.jpg","IMG_0789 5r.jpg","IMG_0788 5r.jpg","IMG_0787 5r.jpg","IMG_0785 5r.jpg","IMG_0784 5r.jpg","IMG_0783 5r.jpg","IMG_0782 5r.jpg","IMG_0781 5r.jpg","IMG_0780 5r.jpg"],"2012":["IMG_1559 5r.jpg","IMG_1558 5r.jpg","IMG_1557 5r.jpg","IMG_1556 5r.jpg","IMG_1555 5r.jpg","IMG_1553 5r.jpg","IMG_1552 5r.jpg","IMG_1551 5r.jpg","IMG_1550 5r.jpg","IMG_1549 5r.jpg","IMG_1545 5r.jpg","IMG_1540 5r.jpg","IMG_1539 5r.jpg","IMG_1538 5r.jpg","IMG_1536 5r.jpg","IMG_1535 5r.jpg","IMG_1534 5r.jpg","IMG_1533 5r.jpg","IMG_1532 5r.jpg","IMG_1531 5r.jpg","IMG_1530 5r.jpg","IMG_1529 5r.jpg","IMG_1528 5r.jpg","IMG_1526 5r.jpg","IMG_1525 5r.jpg","IMG_1524 5r.jpg","IMG_1523 5r.jpg","IMG_1522 5r.jpg","IMG_1520 5r.jpg","IMG_1519 5r.jpg","IMG_1518 5r.jpg","IMG_1517 5r.jpg","IMG_1515 5r.jpg","IMG_1514 5r.jpg","IMG_1511 5r.jpg","IMG_1510 5r.jpg","IMG_1508 5r.jpg","IMG_1507 5r.jpg","IMG_1505 5r.jpg","IMG_1503 5r.jpg","IMG_1501 5r.jpg","IMG_1500 5r.jpg","IMG_1499 5r.jpg","IMG_1496 5r.jpg","IMG_1494 5r.jpg","IMG_1493 5r.jpg","IMG_1492 5r.jpg","IMG_1491 5r.jpg","IMG_1490 5r.jpg","IMG_1489 5r.jpg","IMG_1487 5r.jpg","IMG_1486 5r.jpg","IMG_1485 5r.jpg","IMG_1484 5r.jpg","IMG_1483 5r.jpg","IMG_1482 5r.jpg","IMG_1481 5r.jpg","IMG_1480 5r.jpg","IMG_1479 5r.jpg","IMG_1478 5r.jpg","IMG_1477 5r.jpg","IMG_1476 5r.jpg","IMG_1475  5r.jpg","IMG_1474 5r.jpg","IMG_1473 5r.jpg","IMG_1472 5r.jpg","IMG_1471 5r.jpg","IMG_1470 5r.jpg","IMG_1469 5r.jpg","IMG_1468 5r.jpg","IMG_1467 5r.jpg","IMG_1466 5r.jpg","IMG_1465 5r.jpg","IMG_1464 5r.jpg","IMG_1463 5r.jpg","IMG_1462 5r.jpg","IMG_1461 5r.jpg","IMG_1460 5r.jpg","IMG_1459 5r.jpg","IMG_1458 5r.jpg","IMG_1457 5r.jpg","IMG_1456 5r.jpg","IMG_1455 5r.jpg","IMG_1454 5r.jpg","IMG_1453 5r.jpg","IMG_1452 5r.jpg","IMG_1451 5r.jpg","IMG_1450 5r.jpg","IMG_1449 5r.jpg","IMG_1448 5r.jpg","IMG_1446 5r.jpg","IMG_1445 5r.jpg","IMG_1444 5r.jpg","IMG_1443 5r.jpg","IMG_1442 5r.jpg","IMG_1441 5r.jpg","IMG_1440 5r.jpg","IMG_1439 5r.jpg","IMG_1438 5r.jpg","IMG_1437 5r.jpg","IMG_1435 5r.jpg","IMG_1434 5r.jpg","IMG_1432 5r.jpg","IMG_1431 5r.jpg","IMG_1430 5r.jpg","IMG_1429 5r.jpg","IMG_1428 5r.jpg","IMG_1426 5r.jpg","IMG_1424 5r.jpg","IMG_1423 5r.jpg","IMG_1421 5r.jpg","IMG_1420 5r.jpg","IMG_1418 5r.jpg","IMG_1414 5r.jpg","IMG_1410 5r.jpg","IMG_1407 5r.jpg","IMG_1406 5r.jpg","IMG_1405 5r.jpg","IMG_1404 5r.jpg","IMG_1399 5r.jpg","IMG_1397 5r.jpg","IMG_1394 5r.jpg","IMG_1391 5r.jpg","IMG_1388 5r.jpg","IMG_1385 5r.jpg","IMG_1384 5r.jpg","IMG_1383 5r.jpg","IMG_1381 5r.jpg","IMG_1380 5r.jpg","IMG_1378 5r.jpg","IMG_1377 5r.jpg","IMG_1376 5r.jpg","IMG_1375 5r.jpg","IMG_1374 5r.jpg","IMG_1370 5r.jpg","IMG_1369 5r.jpg","IMG_1364 5r.jpg","IMG_1363 5r.jpg","IMG_1362 5r.jpg","IMG_1358 5r.jpg","IMG_1357 5r.jpg","IMG_1355 5r.jpg","IMG_1353 5r.jpg","IMG_1350 5r.jpg","IMG_1349 5r.jpg","IMG_1348 5r.jpg","IMG_1343 5r.jpg","IMG_1341 5r.jpg","IMG_1340 5r.jpg","IMG_1338 5r.jpg","IMG_1334 5r.jpg","IMG_1331 5r.jpg","IMG_1330 5r.jpg","IMG_1328 5r.jpg","IMG_1327 5r.jpg","IMG_1324 5r.jpg","IMG_1323 5r.jpg","IMG_1322 5r.jpg","IMG_1321 5r.jpg","IMG_1320 5r.jpg","IMG_1319 5r.jpg","IMG_1317 5r.jpg","IMG_1315 5r.jpg","IMG_1311 5r.jpg","IMG_1309 5r.jpg","IMG_1308 5r.jpg","IMG_1302 5r.jpg","IMG_1298 5r.jpg","IMG_1297 5r.jpg","IMG_1296 5r.jpg","IMG_1291 5r.jpg","IMG_1288 5r.jpg","IMG_1286 5r.jpg","IMG_1283 5r.jpg","IMG_1278 5r.jpg","IMG_1277 5r.jpg","IMG_1274 5r.jpg","IMG_1273 5r.jpg","IMG_1261 5r.jpg","IMG_1260 5r.jpg","IMG_1254 5r.jpg","IMG_1239 5r.jpg","IMG_1237 5r.jpg","IMG_1234 5r.jpg","IMG_1230 5r.jpg"],"2011":["AMS_0650.JPG","AMS_0637.JPG","AMS_0622.JPG","AMS_0610.JPG","AMS_0608.JPG","AMS_0607.JPG","AMS_0601.JPG","AMS_0600.JPG","AMS_0592.JPG","AMS_0590.JPG","AMS_0589.JPG","AMS_0587.JPG","AMS_0584.JPG","AMS_0575.JPG","AMS_0563.JPG","AMS_0529.JPG","AMS_0524.JPG","AMS_0517.JPG","AMS_0516.JPG","AMS_0512.JPG","AMS_0511.JPG","AMS_0510.JPG","AMS_0508.JPG","AMS_0507.JPG","AMS_0503.JPG","AMS_0502.JPG","AMS_0498.JPG","AMS_0492.JPG","AMS_0478.JPG","AMS_0475.JPG","AMS_0473.JPG","AMS_0471.JPG","AMS_0468.JPG","AMS_0465.JPG","AMS_0459.JPG","AMS_0456.JPG","AMS_0455.JPG","AMS_0453.JPG","AMS_0452.JPG","AMS_0451.JPG","AMS_0450.JPG","AMS_0440.JPG","AMS_0439.JPG","AMS_0435.JPG","AMS_0426.JPG","AMS_0424.JPG","AMS_0423.JPG","AMS_0418.JPG","AMS_0416.JPG","AMS_0413.JPG","AMS_0411.JPG","AMS_0409.JPG","AMS_0408.JPG","AMS_0407.JPG","AMS_0406.JPG","AMS_0400.JPG","AMS_0396.JPG","AMS_0395.JPG","AMS_0393.JPG","AMS_0391.JPG","AMS_0388.JPG","AMS_0387.JPG","AMS_0386.JPG","AMS_0380.JPG","AMS_0378.JPG","AMS_0374.JPG","AMS_0373.JPG","AMS_0372.JPG","AMS_0371.JPG","AMS_0370.JPG","AMS_0369.JPG","AMS_0368.JPG","AMS_0365.JPG","AMS_0363.JPG","AMS_0360.JPG","AMS_0359.JPG","AMS_0343.JPG","AMS_0340.JPG","AMS_0337.JPG","AMS_0328.JPG","AMS_0325.JPG","AMS_0318.JPG","AMS_0312.JPG","AMS_0307.JPG","AMS_0295.JPG","AMS_0294.JPG","AMS_0293.JPG","AMS_0291.JPG","AMS_0290.JPG","AMS_0266.JPG","AMS_0263.JPG","AMS_0262.JPG","AMS_0250.JPG","AMS_0248.JPG","AMS_0245.JPG","AMS_0233.JPG","AMS_0229.JPG","AMS_0223.JPG","AMS_0221.JPG","AMS_0211.JPG","AMS_0207.JPG","AMS_0202.JPG","AMS_0200.JPG","AMS_0197.JPG","AMS_0175.JPG","AMS_0168.JPG","AMS_0165.JPG","AMS_0160.JPG","AMS_0157.JPG","AMS_0154.JPG","AMS_0150.JPG","AMS_0148.JPG","AMS_0145.JPG","AMS_0143.JPG","AMS_0139.JPG","AMS_0136.JPG","AMS_0134.JPG","AMS_0129.JPG","AMS_0127.JPG","AMS_0124.JPG","AMS_0123.JPG","AMS_0122.JPG","AMS_0120.JPG","AMS_0119.JPG","AMS_0118.JPG","AMS_0117.JPG","AMS_0116.JPG","AMS_0115.JPG","AMS_0112.JPG","AMS_0111.JPG","AMS_0093.JPG","AMS_0038.JPG","AMS_0033.JPG","AMS_0032.JPG","AMS_0031.JPG"],"2010":["QP1_0451.JPG","QP1_0446.JPG","QP1_0442.JPG","QP1_0436.JPG","QP1_0432.JPG","QSS_0051.JPG","QSS_0060.JPG","QSS_0063.JPG","QSS_0069.JPG","QSS_0073.JPG","QSS_0075.JPG","QSS_0076.JPG","QSS_0077.JPG","QSS_0078.JPG","QSS_0079.JPG","QSS_0092.JPG","QSS_0099.JPG","QSS_0107.JPG","QSS_0111.JPG","QSS_0123.JPG","QSS_0125.JPG","QSS_0128.JPG","QSS_0138.JPG","QSS_0144.JPG","QSS_0153.JPG","QSS_0157.JPG","QSS_0158.JPG","QSS_0164.JPG","QSS_0179.JPG","QSS_0185.JPG","QSS_0192.JPG","QSS_0217.JPG","QSS_0221.JPG","QSS_0223.JPG","QSS_0234.JPG","QSS_0260.JPG","QSS_0267.JPG","QSS_0284.JPG","QSS_0291.JPG"],"2009":["IMG_6518.JPG","IMG_6517.JPG","IMG_6516.JPG","IMG_6514.JPG","IMG_6511.JPG","IMG_6508.JPG","IMG_6507.JPG","IMG_6502.JPG","DSC_0687.JPG","DSC_0680.JPG","DSC_0676.JPG","DSC_0675.JPG","DSC_0671.JPG","DSC_0670.JPG","DSC_0669.JPG","DSC_0668.JPG","DSC_0667.JPG","DSC_0663.JPG","DSC_0661.JPG","DSC_0666.JPG","DSC_0659.JPG","DSC_0655.JPG","DSC_0654.JPG","DSC_0647.JPG","DSC_0646.JPG","DSC_0645.JPG","DSC_0641.JPG","DSC_0640.JPG","DSC_0639.JPG","DSC_0638.JPG","DSC_0637.JPG","DSC_0634.JPG","DSC_0628.JPG","DSC_0626.JPG","DSC_0625.JPG","DSC_0618.JPG","DSC_0608.JPG","DSC_0607.JPG","DSC_0606.JPG","DSC_0605.JPG","DSC_0602.JPG","DSC_0601.JPG","DSC_0600.JPG","DSC_0596.JPG","DSC_0595.JPG","DSC_0589.JPG","DSC_0587.JPG","DSC_0586.JPG","DSC_0585.JPG","DSC_0581.JPG","DSC_0570.JPG","DSC_0569.JPG","DSC_0568.JPG","DSC_0567.JPG","DSC_0566.JPG","DSC_0565.JPG","DSC_0564.JPG","DSC_0563.JPG","DSC_0561.JPG","DSC_0559.JPG","DSC_0558.JPG","DSC_0557.JPG","DSC_0556.JPG","DSC_0543.JPG","DSC_0542.JPG","DSC_0538.JPG","DSC_0537.JPG","DSC_0536.JPG","DSC_0535.JPG","DSC_0532.JPG","DSC_0530.JPG","DSC_0529.JPG","DSC_0528.JPG","DSC_0527.JPG","DSC_0526.JPG","DSC_0525.JPG","DSC_0523.JPG","DSC_0522.JPG","DSC_0521.JPG","DSC_0518.JPG","DSC_0511.JPG","DSC_0507.JPG","DSC_0506.JPG","DSC_0502.JPG","DSC_0501.JPG","DSC_0500.JPG","DSC_0499.JPG","DSC_0494.JPG","DSC_0493.JPG","DSC_0492.JPG","DSC_0491.JPG","DSC_0490.JPG","DSC_0489.JPG","DSC_0488.JPG","DSC_0479.JPG","DSC_0478.JPG","DSC_0472.JPG","DSC_0470.JPG","DSC_0465.JPG","DSC_0464.JPG","DSC_0463.JPG","DSC_0462.JPG","DSC_0460.JPG","DSC_0459.JPG","DSC_0424.JPG","DSC_0418.JPG","DSC_0417.JPG","DSC_0416.JPG","DSC_0414.JPG","DSC_0413.JPG","DSC_0409.JPG","DSC_0410.JPG","DSC_0408.JPG","DSC_0407.JPG","DSC_0406.JPG","DSC_0405.JPG","DSC_0404.JPG","DSC_0395.JPG","DSC_0390.JPG","DSC_0389.JPG","DSC_0388.JPG","DSC_0387.JPG","DSC_0386.JPG","DSC_0385.JPG","DSC_0383.JPG","DSC_0381.JPG","DSC_0380.JPG","DSC_0379.JPG","DSC_0378.JPG","DSC_0377.JPG","DSC_0376.JPG","DSC_0375.JPG","DSC_0374.JPG","DSC_0373.JPG","DSC_0369.JPG","DSC_0368.JPG","DSC_0365.JPG","DSC_0364.JPG","DSC_0362.JPG","DSC_0361.JPG","DSC_0353.JPG","DSC_0352.JPG","DSC_0338.JPG","DSC_0333.JPG","DSC_0331.JPG","DSC_0329.JPG","DSC_0325.JPG","DSC_0324.JPG","DSC_0323.JPG","DSC_0322.JPG","DSC_0225.JPG","DSC_0321.JPG","DSC_0320.JPG","DSC_0319.JPG","DSC_0318.JPG","DSC_0317.JPG","DSC_0316.JPG","DSC_0312.JPG","DSC_0311.JPG","DSC_0307.JPG","DSC_0306.JPG","DSC_0302.JPG","DSC_0301.JPG","DSC_0300.JPG","DSC_0298.JPG","DSC_0297.JPG","DSC_0295.JPG","DSC_0293.JPG","DSC_0289.JPG","DSC_0288.JPG","DSC_0286.JPG","DSC_0285.JPG","DSC_0273.JPG","DSC_0260.JPG","DSC_0259.JPG","DSC_0258.JPG","DSC_0251.JPG","DSC_0250.JPG","DSC_0242.JPG","DSC_0240.JPG","DSC_0226.JPG","DSC_0221.JPG","DSC_0220.JPG","DSC_0218.JPG","DSC_0217.JPG","DSC_0216.JPG","DSC_0215.JPG","DSC_0214.JPG","DSC_0213.JPG","DSC_0212.JPG","DSC_0207.JPG","DSC_0204.JPG","DSC_0202.JPG","DSC_0201.JPG","DSC_0199.JPG","DSC_0198.JPG","DSC_0197.JPG","DSC_0196.JPG","DSC_0195.JPG","DSC_0193.JPG","DSC_0192.JPG","DSC_0191.JPG","DSC_0190.JPG","DSC_0186.JPG","DSC_0183.JPG","DSC_0182.JPG","DSC_0180.JPG","DSC_0179.JPG","DSC_0178.JPG","DSC_0176.JPG","DSC_0175.JPG","DSC_0166.JPG","DSC_0163.JPG","DSC_0161.JPG","DSC_0152.JPG","DSC_0151.JPG","DSC_0144.JPG","DSC_0143.JPG","DSC_0142.JPG","DSC_0141.JPG","DSC_0140.JPG","DSC_0139.JPG","DSC_0137.JPG","DSC_0136.JPG","DSC_0134.JPG","DSC_0124.JPG","DSC_0123.JPG","DSC_0121.JPG","DSC_0117.JPG","DSC_0112.JPG","DSC_0107.JPG","DSC_0105.JPG","DSC_0104.JPG","DSC_0102.JPG","DSC_0101.JPG","DSC_0100.JPG","DSC_0099.JPG","DSC_0095.JPG","DSC_0090.JPG","DSC_0086.JPG","DSC_0082.JPG","DSC_0081.JPG","DSC_0078.JPG","DSC_0075.JPG","DSC_0074.JPG","DSC_0025.JPG","DSC_0023.JPG"],"2008":["IMG_9238.JPG","IMG_9237.JPG","IMG_6520.JPG","IMG_6619.JPG","IMG_6618.JPG","IMG_6599.JPG","IMG_6589.JPG","IMG_6587.JPG","IMG_6585.JPG","IMG_6577.JPG","IMG_6559.JPG","IMG_6547.JPG","IMG_6545.JPG","IMG_6544.JPG","IMG_6536.JPG","IMG_6535.JPG","IMG_6534.JPG","IMG_6526.JPG","IMG_6523.JPG","IMG_6522.JPG","IMG_6499.JPG","IMG_6492.JPG","IMG_6491.JPG","IMG_6490.JPG","IMG_6489.JPG","IMG_6488.JPG","IMG_6487.JPG","IMG_6486.JPG","IMG_6484.JPG","IMG_6483.JPG","IMG_6482.JPG","IMG_6481.JPG","IMG_6480.JPG","IMG_6479.JPG","IMG_6478.JPG","IMG_6477.JPG","IMG_6476.JPG","IMG_6475.JPG","IMG_6474.JPG","IMG_6463.JPG","IMG_6462.JPG","IMG_6460.JPG","IMG_6459.JPG","IMG_6457.JPG","IMG_6454.JPG","IMG_6453.JPG","IMG_6451.JPG","IMG_6501.JPG","IMG_6448.JPG","IMG_6446.JPG","IMG_6444.JPG","IMG_6436.JPG","IMG_6426.JPG","IMG_6425.JPG","IMG_6424.JPG","IMG_6423.JPG","IMG_6421.JPG","IMG_5663.JPG","IMG_5662.JPG","IMG_5647.JPG","IMG_5641.JPG","IMG_5639.JPG","IMG_5638.JPG","IMG_5637.JPG","IMG_5634.JPG","IMG_5632.JPG","IMG_5629.JPG","IMG_5625.JPG","IMG_5624.JPG","IMG_5623.JPG","IMG_5622.JPG","IMG_5621.JPG","IMG_5614.JPG","IMG_5612.JPG","IMG_5605.JPG","IMG_5604.JPG","IMG_5602.JPG","IMG_5598.JPG","IMG_5591.JPG","IMG_5583.JPG","IMG_5580.JPG","IMG_5577.JPG","IMG_5573.JPG","IMG_5565.JPG","IMG_5557.JPG","IMG_5550.JPG","IMG_5549.JPG","IMG_5548.JPG","IMG_5536.JPG","IMG_5535.JPG","IMG_5131.JPG","IMG_5127.JPG","IMG_5121.JPG"],"2007":["IMG_1750.JPG","IMG_1749.JPG","IMG_1748.JPG","IMG_1747.JPG","IMG_1746.JPG","IMG_1745.JPG","IMG_1744.JPG","IMG_1743.JPG","IMG_1742.JPG","IMG_1741.JPG","IMG_1740.JPG","IMG_1738.JPG","IMG_1737.JPG","IMG_1736.JPG","IMG_1735.JPG","IMG_1734.JPG","IMG_1733.JPG","IMG_1732.JPG","IMG_1731.JPG","IMG_1730.JPG","IMG_1728.JPG","IMG_1726.JPG","IMG_1724.JPG","IMG_1722.JPG","IMG_1721.JPG","IMG_1720.JPG","IMG_1718.JPG","IMG_1717.JPG","IMG_1716.JPG","IMG_1715.JPG","IMG_1714.JPG","IMG_1713.JPG","IMG_1712.JPG","IMG_1710.JPG","IMG_1708.JPG","IMG_1707.JPG","IMG_1706.JPG","IMG_1705.JPG","IMG_1704.JPG","IMG_1702.JPG","IMG_1701.JPG","IMG_1700.JPG","IMG_1698.JPG","IMG_1696.JPG","IMG_1695.JPG","IMG_1694.JPG","IMG_1693.JPG","IMG_1692.JPG","IMG_1691.JPG","IMG_1690.JPG","IMG_1686.JPG","IMG_1684.JPG","IMG_1681.JPG","IMG_1680.JPG","IMG_1679.JPG","IMG_1678.JPG","IMG_1677.JPG","IMG_1676.JPG","IMG_1674.JPG","IMG_1673.JPG","IMG_1672.JPG","IMG_1670.JPG","IMG_1669.JPG","IMG_1667.JPG","IMG_1666.JPG","IMG_1665.JPG","IMG_1664.JPG","IMG_1663.JPG","IMG_1662.JPG","IMG_1661.JPG","IMG_1660.JPG","IMG_1659.JPG","IMG_1657.JPG","IMG_1653.JPG","IMG_1645.JPG","IMG_1644.JPG","IMG_1642.JPG","IMG_1641.JPG","IMG_1639.JPG","IMG_8508.JPG","IMG_8507.JPG","IMG_8506.JPG","IMG_8505.JPG","IMG_8504.JPG","IMG_8503.JPG","IMG_8502.JPG","IMG_8501.JPG","IMG_8500.JPG","IMG_8498.JPG","IMG_8497.JPG","IMG_8495.JPG","IMG_8494.JPG","IMG_8492.JPG","IMG_8491.JPG","IMG_8489.JPG","IMG_8488.JPG","IMG_8487.JPG","IMG_8485.JPG","IMG_8483.JPG","IMG_8480.JPG","IMG_8479.JPG","IMG_8478.JPG","IMG_8477.JPG","IMG_8476.JPG","IMG_8475.JPG","IMG_8473.JPG","IMG_8471.JPG","IMG_8470.JPG","IMG_8468.JPG","IMG_8467.JPG","IMG_8466.JPG","IMG_8465.JPG","IMG_8463.JPG","IMG_8462.JPG","IMG_8461.JPG","IMG_8459.JPG","IMG_8457.JPG","IMG_8456.JPG","IMG_8455.JPG","IMG_8452.JPG","IMG_8450.JPG","IMG_8449.JPG","IMG_8447.JPG","IMG_8446.JPG","IMG_8445.JPG","IMG_8444.JPG","IMG_8443.JPG","IMG_8442.JPG","IMG_8440.JPG","IMG_8439.JPG","IMG_8438.JPG","IMG_8437.JPG","IMG_8436.JPG","IMG_8435.JPG","IMG_8433.JPG","IMG_8432.JPG","IMG_8429.JPG","IMG_8428.JPG","IMG_8427.JPG","IMG_8426.JPG","IMG_8425.JPG","IMG_8424.JPG","IMG_8422.JPG","IMG_8420.JPG","IMG_8419.JPG","IMG_8417.JPG","IMG_8415.JPG","IMG_8412.JPG","IMG_8409.JPG","IMG_8408.JPG","IMG_1638.JPG","IMG_1637.JPG","IMG_1636.JPG","IMG_1634.JPG","IMG_1632.JPG","IMG_1631.JPG","IMG_1629.JPG","IMG_1628.JPG","IMG_1627.JPG","IMG_1626.JPG","IMG_1624.JPG","IMG_1621.JPG","IMG_1622.JPG","IMG_1620.JPG","IMG_1619.JPG","IMG_1618.JPG","IMG_1615.JPG","IMG_1613.JPG","IMG_1612.JPG","IMG_1611.JPG","IMG_1610.JPG","IMG_1608.JPG","IMG_1607.JPG","IMG_1600.JPG","IMG_1599.JPG","IMG_1597.JPG","IMG_1596.JPG","IMG_1595.JPG","IMG_1594.JPG","IMG_1588.JPG","IMG_1586.JPG","IMG_1585.JPG","IMG_1583.JPG","IMG_1582.JPG","IMG_1581.JPG","IMG_1580.JPG","IMG_1579.JPG","IMG_1557.JPG","IMG_1576.JPG","IMG_1575.JPG","IMG_1574.JPG","IMG_1573.JPG","IMG_1571.JPG","IMG_1570.JPG","IMG_1567.JPG","IMG_1565.JPG","IMG_1564.JPG","IMG_1563.JPG","IMG_1562.JPG","IMG_1561.JPG","IMG_1559.JPG","IMG_1556.JPG","IMG_1555.JPG","IMG_1554.JPG","IMG_1553.JPG","IMG_1552.JPG","IMG_1551.JPG","IMG_1550.JPG","IMG_1549.JPG","IMG_1548.JPG","IMG_1546.JPG","IMG_1547.JPG","IMG_1545.JPG","IMG_1542.JPG","IMG_1541.JPG","IMG_1540.JPG","IMG_1537.JPG","IMG_1536.JPG","IMG_1535.JPG","IMG_1532.JPG","IMG_1531.JPG","IMG_1528.JPG","IMG_1526.JPG","IMG_1524.JPG","IMG_1522.JPG","IMG_1521.JPG","IMG_1520.JPG","IMG_1519.JPG","IMG_1517.JPG","IMG_1516.JPG","IMG_1514.JPG","IMG_1513.JPG","IMG_1512.JPG","IMG_1511.JPG","IMG_1510.JPG","IMG_1509.JPG","IMG_1508.JPG","IMG_1504.JPG","IMG_1503.JPG","IMG_1507.JPG","IMG_1502.JPG","IMG_1501.JPG","IMG_1500.JPG","IMG_1497.JPG","IMG_1494.JPG","IMG_1493.JPG","IMG_1492.JPG","IMG_1490.JPG","IMG_1489.JPG","IMG_1488.JPG","IMG_1487.JPG","IMG_1485.JPG","IMG_1482.JPG","IMG_1481.JPG","IMG_1480.JPG","IMG_1479.JPG","IMG_1478.JPG","IMG_1477.JPG","IMG_1475.JPG"],"2006":["IMG_0225.JPG","IMG_0224.JPG","IMG_0223.JPG","IMG_0222.JPG","IMG_0027.JPG","DSC_0027 (2).JPG","IMG_0026.JPG","IMG_0026 (2).JPG","IMG_0024.JPG","IMG_0012 (2).JPG","IMG_0011.JPG","IMG_0006.JPG","DSC_0174.JPG","DSC_0166.JPG","DSC_0159.JPG","DSC_0145.JPG","DSC_0141.JPG","DSC_0026 (3).JPG","DSC_0124.JPG","DSC_0123.JPG","DSC_0122.JPG","DSC_0121.JPG","DSC_0120.JPG","DSC_0117.JPG","DSC_0111.JPG","DSC_0106.JPG","DSC_0104.JPG","DSC_0099.JPG","DSC_0088.JPG","DSC_0087.JPG","DSC_0085.JPG","DSC_0082.JPG","DSC_0081.JPG","DSC_0080.JPG","DSC_0079.JPG","DSC_0077.JPG","DSC_0076.JPG","DSC_0075.JPG","DSC_0074.JPG","DSC_0073.JPG","DSC_0072.JPG","DSC_0070.JPG","DSC_0069.JPG","DSC_0066 (2).JPG","DSC_0062.JPG","DSC_0062 (2).JPG","DSC_0061 (3).JPG","DSC_0058 (3).JPG","DSC_0058 (2).JPG","DSC_0057 (3).JPG","DSC_0057 (2).JPG","DSC_0056 (3).JPG","DSC_0056 (2).JPG","DSC_0055.JPG","DSC_0055 (3).JPG","DSC_0055 (2).JPG","DSC_0054.JPG","DSC_0054 (2).JPG","DSC_0053 (2).JPG","DSC_0052.JPG","DSC_0052 (2).JPG","DSC_0051.JPG","DSC_0051 (2).JPG","DSC_0050.JPG","DSC_0045.JPG","DSC_0044.JPG","DSC_0042.JPG","DSC_0042 (3).JPG","DSC_0041.JPG","DSC_0041 (3).JPG","DSC_0041 (2).JPG","DSC_0039 (2).JPG","DSC_0035.JPG","DSC_0035 (2).JPG","DSC_0033 (3).JPG","DSC_0031 (3).JPG","DSC_0030.JPG","DSC_0029.JPG","DSC_0028.JPG","DSC_0028 (3).JPG","DSC_0028 (2).JPG","DSC_0027.JPG","DSC_0027 (3).JPG","DSC_0026.JPG","DSC_0025 (2).JPG","DSC_0024.JPG","DSC_0023.JPG","DSC_0022 (3).JPG","DSC_0021.JPG","DSC_0021 (2).JPG","DSC_0020.JPG","DSC_0019 (2).JPG","DSC_0018.JPG","DSC_0017 (2).JPG","DSC_0013 (2).JPG","DSC_0012 (3).JPG","DSC_0011 (3).JPG","DSC_0011 (2).JPG","DSC_0010 (2).JPG","DSC_0009 (2).JPG","DSC_0008.JPG","DSC_0007.JPG","DSC_0006.JPG","DSC_0006 (2).JPG","DSC_0005.JPG","DSC_0005 (2).JPG","DSC_0004.JPG","DSC_0004 (2).JPG","DSC_0003.JPG","DSC_0003 (3).JPG","DSC_0001.JPG","DSC_0001 (3).JPG","DSC_0001 (2).JPG"],"2005":["IMG_9763.JPG","IMG_9762.JPG","IMG_9760.JPG","IMG_9759.JPG","IMG_9756.JPG","IMG_9755.JPG","IMG_9754.JPG","IMG_9752.JPG","IMG_9744.JPG","IMG_9742.JPG","IMG_9737.JPG","IMG_9735.JPG","IMG_9733.JPG","IMG_9731.JPG","IMG_9729.JPG","IMG_9727.JPG","IMG_9726.JPG","IMG_9718.JPG","IMG_9716.JPG","IMG_9715.JPG","IMG_9711.JPG","IMG_9708.JPG","IMG_9707.JPG","IMG_9704.JPG","IMG_9703.JPG","IMG_9702.JPG","IMG_9700.JPG","IMG_9698.JPG","IMG_9694.JPG","IMG_9693.JPG","IMG_9692.JPG","IMG_9691.JPG","IMG_9690.JPG","IMG_9689.JPG","IMG_9688.JPG","IMG_9686.JPG","IMG_9685.JPG","IMG_9684.JPG","IMG_9681.JPG","IMG_9680.JPG","IMG_9678.JPG","IMG_9677.JPG","IMG_9676.JPG","IMG_9675.JPG","IMG_9674.JPG","IMG_9673.JPG","IMG_9672.JPG","IMG_9671.JPG","IMG_9670.JPG","IMG_9669.JPG","IMG_9668.JPG","IMG_9666.JPG","IMG_9660.JPG","IMG_9659.JPG","IMG_9656.JPG","IMG_9655.JPG","IMG_9654.JPG","IMG_9648.JPG","IMG_9647.JPG","IMG_9646.JPG","IMG_9643.JPG","IMG_9642.JPG","IMG_9636.JPG","IMG_9635.JPG","IMG_9634.JPG","IMG_9633.JPG","IMG_9628.JPG","IMG_9626.JPG","IMG_9620.JPG","IMG_9613.JPG","IMG_9611.JPG","IMG_9606.JPG","IMG_9604.JPG"],"2004":[],"2003":[]};
+
+  var ARCHIVE_GIDS={
+    "2021":21,"2018":20,"2017":19,"2016":18,"2015":17,"2014":16,"2013":15,
+    "2012":14,"2011":13,"2010":11,"2009":10,"2008":9,"2007":8,"2006":7,"2005":6,"2004":5,"2003":4
+  };
+  var years=['all',2021,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003];
+
+  var PHOTOS=[];
+  years.slice(1).forEach(function(y){
+    var list=GALLERY_BY_YEAR[String(y)]||[];
+    list.forEach(function(file,i){
+      var enc=encodeURIComponent(file);
+      PHOTOS.push([
+        BASE_THUMB+enc,
+        'Gallery '+y+' – Photo '+(i+1),
+        y,
+        BASE_ORG+enc
+      ]);
+    });
+  });
+
+  var BATCH_SIZE=24;
+  var shownCount=BATCH_SIZE;
+  var filtersEl=document.getElementById('galFilters');
+  var gridEl=document.getElementById('galGrid');
+  var countEl=document.getElementById('galCount');
+  var archNoteEl=document.getElementById('galArchNote');
+  var zoomIco='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
+
+  var params=new URLSearchParams(window.location.search);
+  var initialKey=params.get('album')||params.get('year');
+  var activeFilter=initialKey?String(initialKey):'all';
+  var visibleList=[];
+  var ALBUMS=years.slice(1).map(function(y){
+    return {slug:String(y),menu_name:'Gallery '+y,year:y,title:'Photo Gallery '+y,description:'',archive_gid:ARCHIVE_GIDS[String(y)]||null};
+  });
+  var ALBUM_MAP={};
+  function rebuildAlbumMap(){
+    ALBUM_MAP={};
+    ALBUMS.forEach(function(a){
+      ALBUM_MAP[String(a.slug)]=a;
+      if(a.year!=null)ALBUM_MAP[String(a.year)]=a;
+    });
+  }
+  rebuildAlbumMap();
+  /* Convert static fallback PHOTOS to include album slug & menu_name */
+  PHOTOS=PHOTOS.map(function(p){
+    return [p[0],p[1],String(p[2]),p[3],'Gallery '+p[2]];
+  });
+
+  var heroH1=document.querySelector('#sec-page .ph h1');
+  var heroLede=document.querySelector('#sec-page .ph .lede');
+  var heroCrumb=document.querySelector('#sec-page .ph .crumbs');
+  var DEFAULT_H1=heroH1?heroH1.textContent:'Photo Gallery';
+  var DEFAULT_LEDE=heroLede?heroLede.textContent:'';
+
+  function updatePageHeading(){
+    if(!heroH1||!heroLede)return;
+    if(activeFilter==='all'){
+      heroH1.textContent=DEFAULT_H1;
+      heroLede.textContent=DEFAULT_LEDE;
+      if(heroCrumb)heroCrumb.innerHTML='<a href="index.html">Home</a><i>/</i><span aria-current="page">Photo Gallery</span>';
+    }else{
+      var meta=ALBUM_MAP[activeFilter];
+      var label=meta?meta.menu_name:activeFilter;
+      heroH1.textContent=(meta&&meta.title)?meta.title:label;
+      heroLede.textContent=(meta&&meta.description)?meta.description:DEFAULT_LEDE;
+      if(heroCrumb){
+        heroCrumb.innerHTML='<a href="index.html">Home</a><i>/</i><a href="gallery.html">Photo Gallery</a><i>/</i><span aria-current="page"></span>';
+        heroCrumb.querySelector('span').textContent=label;
+      }
+    }
+    if(window.MushairaGallerySync&&window.MushairaGallerySync.syncHeaderMenu&&ALBUMS.length){
+      window.MushairaGallerySync.syncHeaderMenu(ALBUMS);
+    }
+  }
+
+  function buildFilters(){
+    filtersEl.innerHTML='';
+    var items=[{slug:'all',menu_name:'All Albums'}].concat(ALBUMS);
+    items.forEach(function(item){
+      var key=String(item.slug);
+      var btn=document.createElement('button');
+      btn.type='button';
+      btn.className='gal-btn'+(key===activeFilter?' active':'');
+      btn.textContent=item.menu_name;
+      btn.setAttribute('aria-pressed',key===activeFilter?'true':'false');
+      btn.addEventListener('click',function(){
+        activeFilter=key;
+        shownCount=BATCH_SIZE;
+        if(window.history&&window.history.replaceState){
+          window.history.replaceState(null,'',key==='all'?'gallery.html':'gallery.html?album='+encodeURIComponent(key));
+        }
+        render();
+      });
+      filtersEl.appendChild(btn);
+    });
+  }
+
+  function appendCards(startIdx,endIdx){
+    var frag=document.createDocumentFragment();
+    for(var idx=startIdx;idx<endIdx;idx++){
+      (function(i){
+        var p=visibleList[i];
+        var li=document.createElement('li');
+        li.className='gal-card';
+        li.setAttribute('tabindex','0');
+        li.setAttribute('role','button');
+        li.setAttribute('aria-label','View photo: '+p[1]);
+        li.innerHTML=
+          '<div class="gal-thumb">'+
+            '<img src="'+p[0]+'" alt="'+p[1]+'" loading="lazy" decoding="async">'+
+            '<span class="gal-zoom" aria-hidden="true">'+zoomIco+'</span>'+
+          '</div>';
+        var img=li.querySelector('img');
+        img.addEventListener('error',function(){
+          if(p[3]&&this.src!==p[3]){this.src=p[3];}
+        });
+        li.addEventListener('click',function(){openLb(i)});
+        li.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(i)}});
+        frag.appendChild(li);
+      })(idx);
+    }
+    gridEl.appendChild(frag);
+  }
+
+  function updateLoadMore(){
+    var rendered=Math.min(shownCount,visibleList.length);
+    if(rendered<visibleList.length){
+      countEl.textContent='Showing '+rendered+' of '+visibleList.length+' photos';
+      var remaining=visibleList.length-rendered;
+      var nextBatch=Math.min(BATCH_SIZE,remaining);
+      archNoteEl.innerHTML=
+        '<div class="gal-arch-acts" style="margin-top:28px">'+
+          '<button type="button" id="galLoadMore">Load '+nextBatch+' More Photos ('+remaining+' left)</button>'+
+          '<button type="button" id="galLoadAll">Show All '+visibleList.length+' Photos</button>'+
+        '</div>';
+      document.getElementById('galLoadMore').addEventListener('click',function(){
+        var prev=Math.min(shownCount,visibleList.length);
+        shownCount=Math.min(shownCount+BATCH_SIZE,visibleList.length);
+        appendCards(prev,shownCount);
+        updateLoadMore();
+      });
+      document.getElementById('galLoadAll').addEventListener('click',function(){
+        var prev=Math.min(shownCount,visibleList.length);
+        shownCount=visibleList.length;
+        appendCards(prev,shownCount);
+        updateLoadMore();
+      });
+    }else{
+      countEl.textContent='Showing '+visibleList.length+(visibleList.length===1?' photo':' photos');
+      archNoteEl.innerHTML='';
+    }
+  }
+
+  function render(){
+    updatePageHeading();
+    buildFilters();
+    gridEl.innerHTML='';
+    archNoteEl.innerHTML='';
+    visibleList=PHOTOS.filter(function(p){return activeFilter==='all'||String(p[2])===activeFilter});
+    if(visibleList.length){
+      var initial=Math.min(shownCount,visibleList.length);
+      appendCards(0,initial);
+      updateLoadMore();
+    }else{
+      var meta=ALBUM_MAP[activeFilter];
+      var label=meta?meta.menu_name:activeFilter;
+      var gid=(meta&&meta.archive_gid)||ARCHIVE_GIDS[activeFilter];
+      countEl.textContent=label;
+      archNoteEl.innerHTML=
+        '<div class="gal-arch-note">'+
+          '<h3>'+(meta&&meta.title?meta.title:label)+'</h3>'+
+          '<p>No photos are currently uploaded in '+label+'.</p>'+
+          '<div class="gal-arch-acts">'+
+            (gid?'<a href="https://www.mushairakvsdubai.org/Gallery.aspx?gid='+gid+'" target="_blank" rel="noopener">Open '+label+' Archive &rarr;</a>':'')+
+            '<button type="button" id="galShowAll">View All Photos</button>'+
+          '</div>'+
+        '</div>';
+      document.getElementById('galShowAll').addEventListener('click',function(){
+        activeFilter='all';
+        shownCount=BATCH_SIZE;
+        if(window.history&&window.history.replaceState){window.history.replaceState(null,'','gallery.html');}
+        render();
+      });
+    }
+  }
+
+  var lb=document.getElementById('galLb');
+  var lbImg=document.getElementById('lbImg');
+  var lbTitle=document.getElementById('lbTitle');
+  var lbSub=document.getElementById('lbSub');
+  var cur=0;
+
+  function showLb(i){
+    cur=(i+visibleList.length)%visibleList.length;
+    var p=visibleList[cur];
+    var fullSrc=p[3]||p[0];
+    lbImg.onerror=function(){if(this.src!==p[0]){this.src=p[0];}};
+    lbImg.src=fullSrc;
+    lbImg.alt=p[1];
+    if(lbTitle)lbTitle.textContent=p[1];
+    if(lbSub)lbSub.textContent=(p[4]||p[2])+' · Photo '+(cur+1)+' of '+visibleList.length;
+  }
+  function openLb(i){
+    showLb(i);
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  document.getElementById('lbPrev').addEventListener('click',function(){showLb(cur-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){showLb(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')closeLb();
+    if(e.key==='ArrowLeft')showLb(cur-1);
+    if(e.key==='ArrowRight')showLb(cur+1);
+  });
+
+  function loadLiveGallery(){
+    if(!window.MushairaGallerySync||!window.MushairaGallerySync.fetchGallery){
+      if(activeFilter!=='all'&&!ALBUM_MAP[activeFilter]){activeFilter='all';}
+      else if(activeFilter!=='all'&&ALBUM_MAP[activeFilter]){activeFilter=String(ALBUM_MAP[activeFilter].slug);}
+      render();
+      return;
+    }
+    window.MushairaGallerySync.fetchGallery()
+      .then(function(data){
+        var list=data&&(data.albums||data.years);
+        if(Array.isArray(list)){
+          ALBUMS=list;
+          rebuildAlbumMap();
+          PHOTOS=(data.photos||[]).map(function(p){
+            var slug=String(p.album_slug||p.year||'');
+            var label=p.album_name||(p.year?'Gallery '+p.year:slug);
+            return [p.thumb||p.full, p.title||label, slug, p.full||p.thumb, label];
+          });
+          if(activeFilter!=='all'){
+            if(ALBUM_MAP[activeFilter]){
+              activeFilter=String(ALBUM_MAP[activeFilter].slug);
+            }else{
+              activeFilter='all';
+            }
+          }
+          shownCount=BATCH_SIZE;
+          render();
+          window.MushairaGallerySync.syncHeaderMenu(ALBUMS);
+        }else{
+          render();
+        }
+      })
+      .catch(function(){
+        if(activeFilter!=='all'&&!ALBUM_MAP[activeFilter]){activeFilter='all';}
+        render();
+      });
+  }
+
+  loadLiveGallery();
+})();
+</script>
+
+<!-- ===================== SEC-FOOTER ===================== -->
+<div id="sec-footer">
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <section class="about" aria-labelledby="f-about">
+        <h3 id="f-about">About Us</h3>
+        <p>India has been a great nation since ages. The reason for this is our rich culture and ethics. India is the Country which has welcomed and honoured civilizations irrespective of caste, religion and creed. Our nation is the best example of “UNITY IN DIVERSITY” for the entire world and human kind. This inherited characteristic results in acceptance of Indians in all the nations throughout the globe.</p>
+        <a class="pill" href="about-us.html">Read More</a>
+      </section>
+
+      <section class="events" aria-labelledby="f-events">
+        <h3 id="f-events">Recent Events</h3>
+        <ul>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=3">Indian Republic Day Kavi Sammelan and Mushaira 2026</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=2">ETV Urdu across 92 countries on Saturday, 2nd of March at 7:55 p.m (UAE) and 9:55 p.m (India)</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=1">DUBAI – To celebrate the Indian Republic Day…</a></li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="f-contact">
+        <h3 id="f-contact">Contact Details</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.500 2.200v.2L12 12.600l7.500-5.200v-.2zM4 9.800V17h16V9.800l-8 5.500z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg><span>Dubai, UAE</span></li>
+        </ul>
+      </section>
+
+      <section class="news" aria-labelledby="f-news">
+        <h3 id="f-news">Newsletter</h3>
+        <p>Stay connected with our latest news.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'">
+          <input type="email" placeholder="Your Email Address" aria-label="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="rule"><div class="wrap">
+    <div class="social">
+      <a href="https://www.facebook.com/irdksm/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.500 21v-7.500h2.600l.4-3h-3V8.600c0-.9.300-1.500 1.500-1.500h1.600V4.400c-.3 0-1.200-.1-2.300-.1-2.300 0-3.800 1.400-3.800 3.900v2.300H8V13.500h2.500V21z"/></svg></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900a3.100 3.100 0 1 1 0-6.200 3.100 3.100 0 0 1 0 6.200zM17.200 6a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM12 3c-2.400 0-2.700 0-3.700.1-1 0-1.600.2-2.200.4a4.400 4.400 0 0 0-1.600 1 4.400 4.400 0 0 0-1 1.600c-.2.600-.4 1.200-.4 2.200C3 9.300 3 9.600 3 12s0 2.700.1 3.700c0 1 .2 1.600.4 2.200.2.600.5 1.100 1 1.600s1 .8 1.600 1c.6.200 1.200.4 2.200.4 1 .1 1.300.1 3.700.1s2.700 0 3.700-.1c1 0 1.600-.2 2.200-.4a4.400 4.400 0 0 0 1.600-1 4.400 4.400 0 0 0 1-1.600c.2-.6.400-1.200.4-2.200.1-1 .1-1.300.1-3.700s0-2.700-.1-3.700c0-1-.2-1.600-.4-2.200a4.400 4.400 0 0 0-1-1.600 4.400 4.400 0 0 0-1.600-1c-.6-.2-1.200-.4-2.200-.4C14.700 3 14.400 3 12 3zm0 1.600c2.400 0 2.600 0 3.600.1.900 0 1.400.2 1.700.3.400.2.700.4 1 .7.300.3.500.6.700 1 .1.300.3.800.3 1.700.1 1 .1 1.200.1 3.600s0 2.600-.1 3.600c0 .9-.2 1.400-.3 1.700-.2.400-.4.700-.7 1-.3.300-.6.500-1 .7-.3.100-.8.300-1.700.3-1 .1-1.200.1-3.600.1s-2.600 0-3.600-.1c-.9 0-1.400-.2-1.700-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.700-.1-1-.1-1.200-.1-3.600s0-2.600.1-3.600c0-.9.2-1.400.3-1.700.2-.4.400-.7.700-1 .3-.3.600-.5 1-.7.3-.1.800-.3 1.700-.3 1-.1 1.200-.1 3.600-.1z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5.200 9h3v10h-3zM6.700 4.300a1.800 1.800 0 1 1 0 3.600 1.800 1.800 0 0 1 0-3.600zM10.200 9h2.900v1.400c.4-.8 1.400-1.600 3-1.600 3.100 0 3.700 2 3.700 4.700V19h-3v-5c0-1.200 0-2.700-1.700-2.700s-1.900 1.300-1.900 2.600V19h-3z"/></svg></a>
+    </div>
+
+    <div class="bottom">
+      <span>© Copyright <span id="yr">2026</span>. Mushairah Kavisammelan in Dubai. Developed with <span style="color: #e25555;">♥</span> by <a href="https://infobahn.ae/" target="_blank" rel="noopener noreferrer">Infobahn </a>.</span>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="our-sponsors.html">Sponsor</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+    </div>
+  </div></div>
+
+  <button class="top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <svg class="flag" viewBox="0 -45 1440 215" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="ftr-sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ff9933"/><stop offset="1" stop-color="#d9700f"/></linearGradient>
+      <linearGradient id="ftr-wh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient>
+      <linearGradient id="ftr-gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c9b12"/><stop offset=".5" stop-color="#138808"/><stop offset="1" stop-color="#0b5a05"/></linearGradient>
+    </defs>
+    <g fill="none" stroke-linecap="butt">
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-sf)" stroke-width="30"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-wh)" stroke-width="30" transform="translate(0,28)"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-gr)" stroke-width="30" transform="translate(0,56)"/>
+    </g>
+    <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30 L1470 260 L-30 260Z" fill="#fff" transform="translate(0,70)"/>
+  </svg>
+</footer>
+</div>
+<script>
+(function(){
+document.getElementById('yr').textContent=new Date().getFullYear()
+})();
+</script>
+</body>
+</html>

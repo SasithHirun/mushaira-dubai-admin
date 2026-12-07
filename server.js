@@ -80,19 +80,36 @@ app.use('/api/poets', poetsRoutes);
 app.use('/api/blogs', blogsRoutes);
 app.use('/api/public', publicRoutes);
 
-// Static Admin Portal UI
-const PUBLIC_DIR = path.join(__dirname, 'public');
-app.use(express.static(PUBLIC_DIR));
+// Static Admin Portal UI mounted at /admin
+const ADMIN_DIR = path.join(__dirname, 'public');
+const SITE_DIR = path.join(__dirname, 'site');
 
 app.get('/login', (req, res) => {
-  res.sendFile(path.join(PUBLIC_DIR, 'login.html'));
+  res.redirect(302, '/admin/login');
 });
+
+app.get(['/admin/login', '/admin/login.html'], (req, res) => {
+  res.sendFile(path.join(ADMIN_DIR, 'login.html'));
+});
+
+app.get(['/admin', '/admin/'], (req, res) => {
+  res.sendFile(path.join(ADMIN_DIR, 'index.html'));
+});
+
+app.use('/admin', express.static(ADMIN_DIR, { redirect: false }));
+
+app.get('/admin/*', (req, res) => {
+  res.sendFile(path.join(ADMIN_DIR, 'index.html'));
+});
+
+// Public Website mounted at /
+app.use(express.static(SITE_DIR));
 
 app.get('*', (req, res) => {
   if (req.path.startsWith('/api/')) {
     return res.status(404).json({ error: 'API endpoint not found.' });
   }
-  return res.sendFile(path.join(PUBLIC_DIR, 'index.html'));
+  return res.sendFile(path.join(SITE_DIR, 'index.html'));
 });
 
 // Centralized Error Handler
@@ -144,8 +161,10 @@ async function start() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`\nMushaira Dubai Admin Portal listening on 0.0.0.0:${PORT}`);
-    console.log(`Login page:   /login`);
+    console.log(`\nMushaira Dubai Website & Admin Portal listening on 0.0.0.0:${PORT}`);
+    console.log(`Website:      /`);
+    console.log(`Admin Portal: /admin`);
+    console.log(`Admin Login:  /admin/login`);
     console.log(`Health check: /api/health`);
     console.log(`Public API:   /api/public/gallery\n`);
   });

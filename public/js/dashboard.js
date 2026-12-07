@@ -54,7 +54,7 @@
     const opts = { credentials: 'same-origin', ...options };
     const res = await fetch(url, opts);
     if (res.status === 401) {
-      window.location.replace('/login');
+      window.location.replace('/admin/login');
       throw new Error('Session expired');
     }
     const data = await res.json().catch(() => ({}));
@@ -1104,7 +1104,7 @@
     try {
       await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
     } catch (_) {}
-    window.location.replace('/login');
+    window.location.replace('/admin/login');
   });
 
   // Lightbox Controls & Keyboard

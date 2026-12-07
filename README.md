@@ -1,94 +1,82 @@
-# Mushaira Dubai Admin Portal — Railway + MySQL Edition
+# Mushaira Dubai — Unified Public Website & Admin Portal (Railway + MySQL)
 
-Production-ready **Node.js + Express + MySQL** Content Management Portal for **Indian Republic Day Kavi Sammelan & Mushaira, Dubai** (Photo Gallery Albums, Poets & Editions, and Blogs), pre-configured for **Railway** with automatic database bootstrap, initial archive seeding, and persistent Railway Volume uploads.
+Complete all-in-one **Public Website + Admin Dashboard + REST API + MySQL** project for **Indian Republic Day Kavi Sammelan & Mushaira, Dubai**, ready to deploy on **Railway** in a single service.
+
+## Live URLs After Deployment
+
+Once Railway gives you your domain (e.g. `https://your-app.up.railway.app`):
+
+- **Public Website:** `https://your-app.up.railway.app/`
+- **Admin Login:** `https://your-app.up.railway.app/admin/login`
+- **Admin Dashboard:** `https://your-app.up.railway.app/admin`
+- **Health Check:** `https://your-app.up.railway.app/api/health`
+
+The public website (`site/`) is automatically connected to the Admin Portal API on the same domain — **no manual API URL editing or second host required!**
 
 ---
 
-## What Happens Automatically on First Deploy
+## Automatic First-Boot Setup
 
-When this service boots on Railway:
-1. Connects automatically using Railway's `MYSQL_URL` (or `MYSQLHOST`/`MYSQLPORT`/`MYSQLUSER`/`MYSQLPASSWORD`/`MYSQLDATABASE`).
-2. Creates all 6 MySQL tables (`admins`, `gallery_years`, `gallery_images`, `poet_editions`, `poets`, `blogs`) if they do not exist.
+When deployed on Railway, `server.js` automatically:
+1. Connects to Railway MySQL via `MYSQL_URL` (or `MYSQLHOST`/`MYSQLPORT`/`MYSQLUSER`/`MYSQLPASSWORD`/`MYSQLDATABASE`).
+2. Creates all 6 tables (`admins`, `gallery_years`, `gallery_images`, `poet_editions`, `poets`, `blogs`).
 3. Creates your default admin account from `ADMIN_EMAIL` and `ADMIN_PASSWORD`.
-4. Automatically imports all initial content into empty tables:
+4. Imports all initial data into empty tables:
    - **17 Gallery Albums** (2003–2021, 2,627 archive photos)
    - **20 Poet Editions** (2003–2026, 252 poets)
-   - **6 Blog Articles** + copies the 6 cover images into your persistent upload volume
-5. Automatically stores all new uploaded photos inside your attached **Railway Volume** (`RAILWAY_VOLUME_MOUNT_PATH/uploads`), so images survive every redeploy.
+   - **6 Blog Articles** + copies the 6 cover images into your persistent Railway Volume
+5. Saves all uploaded photos inside `<RAILWAY_VOLUME_MOUNT_PATH>/uploads` so uploads persist permanently across redeploys.
 
 ---
 
-## Step-by-Step Deployment on Railway
+## 5-Step Railway Deployment Guide
 
-### Step 1 — Push this folder to GitHub
-1. Create a **private GitHub repository** (e.g. `mushaira-dubai-admin`).
-2. Open a terminal inside this folder (`mushaira-railway`) and run:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial Railway-ready Admin Portal"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/mushaira-dubai-admin.git
-   git push -u origin main
-   ```
+### Step 1 — Push this folder (`mushaira-railway`) to GitHub
+Create a **Private** repo on [github.com/new](https://github.com/new) (e.g. `mushaira-dubai`), then run:
 
-### Step 2 — Create Project & MySQL Database on Railway
+```powershell
+cd "D:\Infobahn projects\New folder (4)\mushaira-railway"
+git init
+git add .
+git commit -m "Unified Mushaira Dubai Website & Admin Portal for Railway"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/mushaira-dubai.git
+git push -u origin main
+```
+
+### Step 2 — Deploy Repo & Add MySQL on Railway
 1. Sign in to [railway.com](https://railway.com) with GitHub.
-2. Click **New Project** → **Deploy from GitHub repo** → select `mushaira-dubai-admin`.
-3. Inside the same project canvas, click **+ Create** → **Database** → **Add MySQL**.
+2. Click **+ New Project** → **Deploy from GitHub repo** → choose `mushaira-dubai`.
+3. Click **+ Create** → **Database** → **Add MySQL** inside the same project.
 
-### Step 3 — Set Environment Variables (on your Node.js Service)
-Open your **Node.js service** → **Variables** tab → add these variables:
+### Step 3 — Add Environment Variables
+Click your Node.js service → **Variables** → **Raw Editor** → paste:
 
-| Variable | Value |
-|---|---|
-| `MYSQL_URL` | `${{MySQL.MYSQL_URL}}` *(Railway variable reference to your MySQL service)* |
-| `NODE_ENV` | `production` |
-| `JWT_SECRET` | *(Any long random secret string, 32+ characters)* |
-| `ADMIN_NAME` | `Administrator` |
-| `ADMIN_EMAIL` | `admin@mushairakvsdubai.org` *(or your preferred email)* |
-| `ADMIN_PASSWORD` | *(Choose a strong password for first login)* |
-| `CORS_ORIGIN` | `*` *(or your live website domain, e.g. `https://mushairakvsdubai.org,https://www.mushairakvsdubai.org`)* |
+```env
+MYSQL_URL=${{MySQL.MYSQL_URL}}
+NODE_ENV=production
+JWT_SECRET=change-this-to-a-long-random-32-char-secret-key
+ADMIN_NAME=Administrator
+ADMIN_EMAIL=admin@mushairakvsdubai.org
+ADMIN_PASSWORD=YourStrongPassword@2026
+CORS_ORIGIN=*
+AUTO_INIT_DB=true
+AUTO_SEED_DB=true
+```
 
-> **Tip:** `AUTO_INIT_DB=true` and `AUTO_SEED_DB=true` are enabled by default. On subsequent deploys, existing rows are never overwritten.
-
-### Step 4 — Attach a Persistent Volume (Important for Uploaded Photos!)
-1. Click your **Node.js service** → **Settings** (or right-click canvas → **Add Volume**).
-2. Attach a **Volume** to the Node.js service with Mount Path:
+### Step 4 — Attach Persistent Volume (For Uploaded Images)
+1. Open your Node.js service → **Settings** → **Volumes** → **+ Add Volume**.
+2. Set Mount Path to:
    ```
    /data
    ```
-3. Railway sets `RAILWAY_VOLUME_MOUNT_PATH=/data` automatically, and this app saves all uploaded photos in `/data/uploads`.
+3. Redeploy so Railway mounts `/data` (`RAILWAY_VOLUME_MOUNT_PATH`).
 
-### Step 5 — Generate Your Public URL
-1. Click your **Node.js service** → **Settings** → **Networking** → **Generate Domain**.
-2. Railway will give you a live HTTPS URL like:
-   ```
-   https://mushaira-dubai-admin-production.up.railway.app
-   ```
-3. Verify:
-   - Health check: `https://YOUR-RAILWAY-URL/api/health` → should show `"status": "ok", "database": "connected", "bootstrap": "ready"`
-   - Admin login: `https://YOUR-RAILWAY-URL/login`
+### Step 5 — Generate Public Domain & Test
+1. Open your Node.js service → **Settings** → **Networking** → **Generate Domain**.
+2. Visit:
+   - `https://YOUR-RAILWAY-URL/` → Live Public Website
+   - `https://YOUR-RAILWAY-URL/admin/login` → Admin Dashboard Login
+   - `https://YOUR-RAILWAY-URL/api/health` → Verify `"database": "connected"`
 
----
-
-## Connecting Your Public Website (`v2/`) to Railway
-
-In your public website's `gallery-sync.js` (line 3), replace `http://localhost:4000` with your live Railway HTTPS URL:
-
-```js
-var API_BASE = (win.MUSHAIRA_GALLERY_API || 'https://YOUR-RAILWAY-URL.up.railway.app').replace(/\/+$/, '');
-```
-
-Then deploy your `v2/` static website folder to **Netlify**, **Hostinger**, or any web host — all Photo Albums, Poets, and Blogs managed in your Railway Admin Portal will sync live automatically!
-
----
-
-## Local Development (Optional)
-1. Copy `.env.example` to `.env` and set your local MySQL credentials.
-2. Run:
-   ```bash
-   npm install
-   npm start
-   ```
-3. Visit `http://localhost:4000/login`.
+You can also connect your custom domain (e.g. `mushairakvsdubai.org`) directly under **Settings → Networking → Custom Domain**!

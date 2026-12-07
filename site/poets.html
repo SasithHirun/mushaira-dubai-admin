@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>List of Poets | Mushaira &amp; Kavi Sammelan Dubai</title>
+<meta name="description" content="Explore the complete archive of eminent Urdu and Hindi poets who have performed at the Indian Republic Day Kavi Sammelan and Mushaira, Dubai from 2003 to 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Global reset only. Every block below is scoped to its own #sec-* wrapper. */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--font-sans:'Inter',"Segoe UI",system-ui,sans-serif;--font-display:"Playfair Display",Georgia,serif;--font-nav:'Poppins','Inter',system-ui,sans-serif}
+body{font-family:var(--font-sans);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== sec-header ===== */
+#sec-header{--navy:#0f1f3d;--orange:#f26a1b;--green:#0b6b2f;--line:#d9dee8}
+#sec-header{font-family:var(--font-nav);background:#fff;color:#13244a;overflow:visible}
+#sec-header a{text-decoration:none;color:inherit}
+#sec-header .topbar{background:var(--navy);color:#fff;font-size:14px;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:10}
+#sec-header .topbar .l,#sec-header .topbar .r{display:flex;align-items:center;gap:22px}
+#sec-header .topbar .sep{width:1px;height:16px;background:#ffffff40}
+#sec-header .topbar svg{width:16px;height:16px;fill:#fff;vertical-align:middle;margin-right:8px}
+#sec-header .topbar .soc{display:flex;align-items:center;gap:16px}
+#sec-header .topbar .soc a{display:inline-flex;align-items:center;justify-content:center;transition:transform .2s,opacity .2s;line-height:1}
+#sec-header .topbar .soc a:hover{transform:translateY(-2px);opacity:.8}
+#sec-header .topbar .soc img{width:18px;height:18px;object-fit:contain;display:block}
+#sec-header .donate{background:var(--orange);color:#fff;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px;border-radius:22px;padding:8px 24px;transition:transform .2s,filter .2s}
+#sec-header .donate:hover{transform:translateY(-1px);filter:brightness(1.05)}
+#sec-header header{background:#fff;height:108px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:20;box-shadow:0 2px 10px #0000000d}
+#sec-header .logo{position:absolute;left:clamp(16px,8%,134px);top:0;background:#fff0;border-radius:0 0 90px 90px;padding:10px 48px 14px 0;height:132px;display:flex;align-items:center}
+#sec-header .logo img{width:162px;height:auto;display:block}
+#sec-header nav{margin-left:auto;display:flex;align-items:center;gap:34px;font-weight:600;font-size:16px;color:#1b2a4a}
+#sec-header nav a{position:relative;padding:8px 0;transition:color .2s}
+#sec-header nav a.active{color:var(--navy)}
+#sec-header nav a.active::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--orange);border-radius:2px}
+#sec-header nav .dd::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+#sec-header .menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:42px;height:42px;padding:10px 8px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer;z-index:105;transition:background .2s}
+#sec-header .menu-toggle:hover{background:#e2e8f0}
+#sec-header .menu-toggle .bar{width:100%;height:2.5px;background-color:var(--navy);border-radius:2px;transition:transform .3s ease,opacity .3s ease}
+#sec-header .menu-toggle.open .bar:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#sec-header .menu-toggle.open .bar:nth-child(2){opacity:0}
+#sec-header .menu-toggle.open .bar:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media (max-width:1300px){#sec-header nav{gap:20px;font-size:14.5px}}
+@media (max-width:1024px){#sec-header .topbar{padding:0 20px}
+#sec-header header{height:84px;padding:0 20px}
+#sec-header .logo{position:static;height:auto;padding:0}
+#sec-header .logo img{width:140px}
+#sec-header .menu-toggle{display:flex}
+#sec-header nav{
+    position:fixed;top:84px;left:0;right:0;bottom:0;
+    background:rgba(255,255,255,.98);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    flex-direction:column;align-items:stretch;padding:24px 20px 48px;gap:0;overflow-y:auto;
+    transform:translateX(100%);opacity:0;visibility:hidden;
+    transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .32s ease,visibility .32s;
+    z-index:99;box-shadow:0 20px 40px rgba(0,0,0,.15);
+  }
+#sec-header nav.open{transform:translateX(0);opacity:1;visibility:visible}
+#sec-header nav a{font-size:16.5px;font-weight:600;color:#13244a;padding:14px 6px;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;justify-content:space-between}
+#sec-header nav a.active{color:var(--orange)}
+#sec-header nav a.active::after{display:none}}
+@media (max-width:768px){#sec-header .topbar{height:auto;padding:8px 16px}
+#sec-header .topbar .l .hide{display:none}
+#sec-header .topbar .sep{display:none}
+#sec-header .topbar .l,#sec-header .topbar .r{gap:12px}
+#sec-header .donate{padding:6px 18px;font-size:13px}
+#sec-header header{height:72px;padding:0 16px}
+#sec-header nav{top:72px}
+#sec-header .logo img{width:130px}}
+@media (max-width:480px){#sec-header .topbar{flex-direction:column;gap:8px;text-align:center}
+#sec-header .topbar .l,#sec-header .topbar .r{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){#sec-header nav{transition:none}}
+/* dropdown */
+#sec-header .has-sub{position:relative;display:flex;align-items:center}
+#sec-header .has-sub>a.current{color:var(--orange)}
+#sec-header .sub-toggle{display:none}
+#sec-header .sub{list-style:none;position:absolute;left:-18px;top:calc(100% + 10px);min-width:250px;background:#fff;border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(15,31,61,.18),0 2px 6px rgba(15,31,61,.08);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:60}
+#sec-header .sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+#sec-header .sub::after{content:"";position:absolute;left:34px;top:-6px;width:12px;height:12px;background:#fff;transform:rotate(45deg)}
+#sec-header .has-sub:hover .sub,#sec-header .has-sub:focus-within .sub,#sec-header .has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+#sec-header .sub a{display:block;padding:11px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#1b2a4a;white-space:nowrap}
+#sec-header .sub a:hover,#sec-header .sub a[aria-current="page"]{background:#fff3e8;color:var(--orange)}
+#sec-header .sub.mega{left:50%;transform:translate(-50%,8px);width:min(540px,calc(100vw - 32px));display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px;padding:14px}
+#sec-header .sub.mega::after{left:50%;margin-left:-6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:translate(-50%,0)}
+#sec-header .sub.mega .sub-head{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:4px 10px 10px;margin-bottom:6px;border-bottom:1px solid #eef1f6;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#64708a}
+#sec-header .sub.mega .sub-head a{display:inline;padding:0;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:none;color:var(--orange)}
+#sec-header .sub.mega .sub-head a:hover{background:none;text-decoration:underline}
+#sec-header .sub.mega a{padding:8px 11px;font-size:14px}
+@media (max-width:1024px){
+#sec-header .has-sub{flex-wrap:wrap;align-items:stretch;border-bottom:1px solid #f1f5f9}
+#sec-header .has-sub>a{flex:1;border-bottom:0}
+#sec-header .has-sub>a.dd::after{display:none}
+#sec-header .sub-toggle{display:flex;align-items:center;justify-content:center;width:52px;border:0;background:none;cursor:pointer}
+#sec-header .sub-toggle::before{content:"";width:8px;height:8px;border-right:2px solid #13244a;border-bottom:2px solid #13244a;transform:rotate(45deg);transition:transform .2s}
+#sec-header .has-sub.open .sub-toggle::before{transform:rotate(-135deg)}
+#sec-header .sub{position:static;flex-basis:100%;min-width:0;box-shadow:none;background:#f8fafc;border-radius:10px;padding:0 6px;margin:0;opacity:1;visibility:visible;transform:none;max-height:0;overflow:hidden;transition:max-height .3s ease}
+#sec-header .sub::before,#sec-header .sub::after{display:none}
+#sec-header .has-sub.open .sub{max-height:260px;padding:6px;margin-bottom:8px}
+#sec-header .sub a{border-bottom:0;font-size:15.5px;padding:12px}
+#sec-header .sub.mega{left:auto;transform:none;width:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:2px 6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:none}
+#sec-header .has-sub.open .sub.mega{max-height:560px;padding:8px;margin-bottom:8px}
+#sec-header .sub.mega .sub-head{padding:6px 8px 8px}
+}
+
+/* ===== sec-page ===== */
+#sec-page{--navy:#0f1b3d;--orange:#f26a1b;--orange2:#e8690b;--green:#0f6a17;--muted:#4f586d;--line:#e4e6ec;--serif:var(--font-display);--sans:var(--font-sans);font-family:var(--sans);color:var(--navy);background:#fff}
+#sec-page :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+#sec-page .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+
+/* Page Hero */
+#sec-page .ph{position:relative;overflow:hidden;isolation:isolate;color:#fff;min-height:360px;padding:48px 0;display:flex;align-items:center;background:#080f2b url("poets-cover.jpg") center 48%/cover no-repeat}
+#sec-page .ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(95deg,rgba(8,15,43,.84) 0%,rgba(12,24,60,.58) 46%,rgba(8,15,43,.14) 100%)}
+#sec-page .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#ff9933 33.3%,#fff 33.3% 66.6%,#138808 66.6%)}
+#sec-page .ph .wrap{width:100%}
+#sec-page .crumbs{font-size:14px;color:#d6dcf2}
+#sec-page .crumbs a{color:#fff;text-decoration:none}
+#sec-page .crumbs a:hover{text-decoration:underline}
+#sec-page .crumbs i{font-style:normal;margin:0 9px;opacity:.6}
+#sec-page .ph h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.2vw,58px);line-height:1.1;margin-top:14px;text-shadow:0 4px 20px rgba(4,9,26,.45)}
+#sec-page .lede{margin-top:14px;max-width:40em;font-size:17.5px;line-height:1.65;color:#e6eaf8;text-shadow:0 2px 12px rgba(4,9,26,.45)}
+#sec-page .ph-stats{display:flex;gap:32px;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);max-width:42em}
+#sec-page .ph-stats div b{display:block;font-size:24px;font-weight:800;color:#fff;line-height:1.15}
+#sec-page .ph-stats div span{font-size:12.5px;color:#b8c4df;letter-spacing:.04em}
+
+/* Year & Search Toolbar */
+#sec-page .pt-bar{background:#fff;border-bottom:1px solid var(--line);padding:20px 0}
+#sec-page .pt-bar-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#sec-page .pt-search{position:relative;flex:1;max-width:360px;min-width:220px}
+#sec-page .pt-search input{width:100%;padding:11px 14px 11px 40px;border:1px solid #d5dae4;border-radius:10px;background:#fafbfd;font:14.5px var(--sans);color:var(--navy);transition:border-color .2s,box-shadow .2s,background .2s}
+#sec-page .pt-search input:focus{outline:none;background:#fff;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,106,27,.14)}
+#sec-page .pt-search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:#7b869e;fill:none;stroke-width:2;pointer-events:none}
+#sec-page .pt-meta{font-size:13.5px;font-weight:600;color:var(--muted)}
+
+#sec-page .pt-years{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}
+#sec-page .pt-yr{padding:7px 14px;border-radius:999px;border:1px solid #dce0e8;background:#fff;color:#2c354c;font:600 13.5px var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+#sec-page .pt-yr:hover{border-color:var(--navy);color:var(--navy)}
+#sec-page .pt-yr.active{background:#0e1b3d;color:#fff;border-color:#0e1b3d}
+#sec-page .pt-yr.all-btn.active{background:var(--orange);border-color:var(--orange)}
+
+/* Poets Directory Section */
+#sec-page .pt-sec{background:#f7f6f3;padding:56px 0 76px;min-height:460px}
+#sec-page .pt-group{margin-bottom:48px}
+#sec-page .pt-group:last-child{margin-bottom:0}
+#sec-page .pt-ghead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+#sec-page .pt-ghead h2{font-family:var(--sans);font-size:clamp(22px,2.6vw,30px);font-weight:800;color:var(--navy);letter-spacing:-.015em}
+#sec-page .pt-ghead h2 span{color:var(--orange2)}
+#sec-page .pt-ghead small{font-size:13.5px;font-weight:600;color:var(--muted)}
+
+#sec-page .pt-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+#sec-page .pt-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 12px 16px;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(15,27,61,.05);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+#sec-page .pt-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#ff9933 50%,#138808 50%);opacity:0;transition:opacity .25s ease;z-index:2}
+#sec-page .pt-card:hover,#sec-page .pt-card:focus-visible{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,27,61,.11);border-color:#cfd6e4}
+#sec-page .pt-card:hover::before,#sec-page .pt-card:focus-visible::before{opacity:1}
+
+#sec-page .pt-photo{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:linear-gradient(145deg,#e9eef6,#d7dfec);display:grid;place-items:center}#sec-page .pt-photo .pt-ini{font-size:28px;font-weight:800;color:#7e8ca8;letter-spacing:.04em}
+#sec-page .pt-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+#sec-page .pt-card:hover .pt-photo img{transform:scale(1.05)}
+#sec-page .pt-zoom{position:absolute;right:8px;bottom:8px;width:32px;height:32px;border-radius:50%;background:rgba(14,27,61,.8);color:#fff;display:grid;place-items:center;opacity:0;transform:translateY(4px);transition:opacity .2s ease,transform .2s ease}
+#sec-page .pt-card:hover .pt-zoom,#sec-page .pt-card:focus-visible .pt-zoom{opacity:1;transform:none}
+#sec-page .pt-zoom svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+
+#sec-page .pt-info{padding:14px 6px 2px;display:flex;flex-direction:column;gap:5px;text-align:center}
+#sec-page .pt-info h3{font-size:15.5px;font-weight:700;color:var(--navy);line-height:1.3}
+#sec-page .pt-info span{font-size:12px;font-weight:600;color:var(--orange2);letter-spacing:.06em;text-transform:uppercase}
+
+#sec-page .pt-empty{background:#fff;border:1px solid var(--line);border-radius:14px;padding:44px 28px;text-align:center;max-width:600px;margin:0 auto}
+#sec-page .pt-empty h3{font-size:21px;font-weight:700;color:var(--navy)}
+#sec-page .pt-empty p{margin-top:8px;font-size:15px;color:var(--muted);line-height:1.65}
+#sec-page .pt-empty button{margin-top:18px;padding:10px 22px;border-radius:9px;border:0;background:#0e1b3d;color:#fff;font:600 14px var(--sans);cursor:pointer}
+#sec-page .pt-empty button:hover{background:var(--orange)}
+
+/* Lightbox Modal */
+#sec-page .pt-lb{position:fixed;inset:0;z-index:200;background:rgba(8,15,43,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .24s ease,visibility .24s ease}
+#sec-page .pt-lb.open{opacity:1;visibility:visible}
+#sec-page .pt-lb-box{position:relative;max-width:540px;width:100%;background:#fff;border-radius:18px;padding:16px 16px 24px;box-shadow:0 28px 70px rgba(0,0,0,.48)}
+#sec-page .pt-lb-img-wrap{width:100%;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#eef2f7;display:grid;place-items:center}
+#sec-page .pt-lb-img-wrap img{width:100%;height:100%;object-fit:contain;background:#0e1b3d;display:block}
+#sec-page .pt-lb-cap{margin-top:18px;text-align:center;padding:0 12px}
+#sec-page .pt-lb-cap h3{font-size:22px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+#sec-page .pt-lb-cap p{margin-top:4px;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--orange2)}
+#sec-page .pt-lb-cap small{display:inline-block;margin-top:10px;padding:5px 14px;border-radius:999px;background:#f4f5f8;color:#4f586d;font-size:12.5px;font-weight:600}
+#sec-page .pt-lb-btn{position:absolute;border:0;cursor:pointer;border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+#sec-page .pt-lb-close{top:24px;right:24px;width:38px;height:38px;background:rgba(14,27,61,.85);color:#fff;z-index:2}
+#sec-page .pt-lb-close:hover{background:var(--orange)}
+#sec-page .pt-lb-nav{top:50%;transform:translateY(-50%);width:44px;height:44px;background:rgba(255,255,255,.94);color:var(--navy);box-shadow:0 8px 24px rgba(0,0,0,.28)}
+#sec-page .pt-lb-nav:hover{background:var(--orange);color:#fff}
+#sec-page .pt-lb-prev{left:-60px}
+#sec-page .pt-lb-next{right:-60px}
+#sec-page .pt-lb-btn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+@media (max-width:1040px){#sec-page .pt-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:740px){
+  #sec-page .ph{min-height:260px;padding:40px 0;background-position:76% 48%}
+  #sec-page .ph::before{background:linear-gradient(180deg,rgba(8,15,43,.84) 0%,rgba(8,15,43,.72) 100%)}
+  #sec-page .pt-sec{padding:40px 0 56px}
+  #sec-page .pt-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  #sec-page .pt-card{padding:8px 8px 12px}
+  #sec-page .pt-info h3{font-size:14px}
+  #sec-page .pt-lb-prev{left:12px;top:auto;bottom:-58px;transform:none}
+  #sec-page .pt-lb-next{right:12px;top:auto;bottom:-58px;transform:none}
+}
+@media (prefers-reduced-motion:reduce){#sec-page .pt-card,#sec-page .pt-photo img,#sec-page .pt-zoom,#sec-page .pt-lb{transition:none}}
+
+/* ===== sec-footer ===== */
+#sec-footer{--bg:#222;--orange:#f26d0f;--orange2:#e85d04;--text:#e9e9e9;--sans:var(--font-sans)}
+#sec-footer{font-family:var(--sans);background:#fff}
+#sec-footer :focus-visible{outline:3px solid #ffb27a;outline-offset:3px}
+#sec-footer footer{position:relative;background:var(--bg);color:var(--text);border-top:2px solid #6b3a12}
+#sec-footer .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,3.5vw,44px)}
+#sec-footer .cols{display:grid;grid-template-columns:1.2fr 1.1fr .95fr .8fr;gap:clamp(24px,4vw,56px);padding-top:38px;padding-bottom:30px}
+#sec-footer h3{font-size:21px;font-weight:700;color:#fff;margin-bottom:16px}
+#sec-footer .about p{font-size:13.5px;line-height:1.85;color:#e2e2e2;max-width:26em}
+#sec-footer .pill{display:inline-block;background:linear-gradient(180deg,#ff7e1d,var(--orange2));color:#fff;font-weight:700;font-size:13px;text-decoration:none;padding:8px 18px;border-radius:8px;box-shadow:0 4px 10px rgba(232,93,4,.35);transition:transform .2s}
+#sec-footer .pill:hover{transform:translateY(-2px)}
+#sec-footer .about .pill{margin-top:14px}
+#sec-footer .events ul{list-style:none;display:grid;gap:14px}
+#sec-footer .events li{position:relative;padding-left:24px;font-size:14px;line-height:1.55}
+#sec-footer .events li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg)}
+#sec-footer .events a{color:var(--text);text-decoration:none}
+#sec-footer .events a:hover{color:#fff;text-decoration:underline}
+#sec-footer .contact ul{list-style:none;display:grid;gap:17px}
+#sec-footer .contact li{display:flex;align-items:center;gap:14px;font-size:14px}
+#sec-footer .contact svg{width:22px;height:22px;flex:none;fill:var(--orange)}
+#sec-footer .contact a{color:var(--text);text-decoration:none}
+#sec-footer .contact a:hover{text-decoration:underline}
+#sec-footer .news p{font-size:14px;margin-bottom:10px}
+#sec-footer .news form{display:grid;gap:12px;justify-items:end}
+#sec-footer .news input{width:100%;padding:13px 16px;border:0;border-radius:10px;font:15px var(--sans);background:#fff;color:#222}
+#sec-footer .news input::placeholder{color:#9aa0a6}
+#sec-footer .news button{border:0;cursor:pointer;font:700 15px var(--sans);color:#fff;padding:12px 30px;border-radius:999px;background:linear-gradient(180deg,#ff7e1d,var(--orange2));box-shadow:0 5px 12px rgba(232,93,4,.35)}
+#sec-footer .rule{border-top:1px solid #444}
+#sec-footer .social{display:flex;justify-content:flex-end;gap:14px;padding-top:12px}
+#sec-footer .social a{width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#1170d8,#0a58b5);display:grid;place-items:center;transition:transform .2s}
+#sec-footer .social a:hover{transform:translateY(-3px)}
+#sec-footer .social svg{width:21px;height:21px;fill:#fff}
+#sec-footer .bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 0 26px;font-size:13.5px}
+#sec-footer .bottom .heart{color:#ff3b1d}
+#sec-footer .links{list-style:none;display:flex;flex-wrap:wrap;margin-right:76px}
+#sec-footer .links li+li::before{content:"|";color:#888;margin:0 12px}
+#sec-footer .links a{color:#fff;text-decoration:none;font-weight:500}
+#sec-footer .links a:hover{color:#ffb27a}
+#sec-footer .top{position:absolute;right:clamp(14px,3vw,44px);bottom:52px;z-index:3;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:linear-gradient(180deg,#ff8a2b,var(--orange2));box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#sec-footer .top svg{width:22px;height:22px;stroke:#fff;stroke-width:3;fill:none}
+#sec-footer .flag{display:block;width:100%;height:clamp(90px,12vw,170px);margin-top:-6px}
+@media (max-width:980px){#sec-footer .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#sec-footer .cols{grid-template-columns:1fr}
+#sec-footer .social{justify-content:center}
+#sec-footer .bottom{flex-direction:column;align-items:flex-start}
+#sec-footer .links{margin-right:0}
+#sec-footer .links li+li::before{margin:0 8px}
+#sec-footer .top{bottom:auto;top:-27px}
+#sec-footer .news form{justify-items:stretch}
+#sec-footer .news button{justify-self:end}}
+@media (prefers-reduced-motion:reduce){#sec-footer .pill,#sec-footer .social a{transition:none}
+html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- ===================== SEC-HEADER ===================== -->
+<div id="sec-header">
+<div class="topbar" id="top">
+  <div class="l">
+    <span><svg viewBox="0 0 24 24"><path d="M3 5h18v2l-9 6-9-6V5zm0 4.5l9 6 9-6V19H3V9.5z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></span>
+    <i class="sep hide"></i>
+    <span class="hide"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.72 11.72 0 0 0 3.67.59 1 1 0 0 1 1 1v3.5a1 1 0 0 1-1 1A16 16 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.72 11.72 0 0 0 .59 3.67 1 1 0 0 1-.24 1.02l-2.23 2.1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></span>
+  </div>
+  <div class="r">
+    <span class="soc">
+      <a href="https://www.facebook.com/irdksm/" target="_blank" rel="noopener" aria-label="Facebook"><img src="Sponsors/Social/facebook-app-symbol.png" alt="Facebook" /></a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><img src="Sponsors/Social/twitter.png" alt="Twitter" /></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" target="_blank" rel="noopener" aria-label="YouTube"><img src="Sponsors/Social/youtube.png" alt="YouTube" /></a>
+    </span>
+  </div>
+</div>
+
+<header>
+  <a class="logo" href="index.html" aria-label="Mushaira home"><img src="Logo.png" alt="Mushaira – Kavisammelan Dubai"></a>
+
+  <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <div class="has-sub">
+      <a class="dd" href="about-us.html" aria-haspopup="true">About Us</a>
+      <button type="button" class="sub-toggle" aria-label="Show About Us pages" aria-expanded="false"></button>
+      <ul class="sub">
+        <li><a href="organizing-committee.html">Organizing Committee</a></li>
+        <li><a href="chairman-message.html">Chairman Message</a></li>
+        <li><a href="vision-mission.html">Vision &amp; Mission</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd active" href="poets.html" aria-haspopup="true" aria-current="page">List of Poets</a>
+      <button type="button" class="sub-toggle" aria-label="Show Poets by year" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Poets by Year (2003–2026)</span><a href="poets.html?year=all">All Editions &rarr;</a></li>
+        <li><a href="poets.html?year=2026">Poets 2026</a></li>
+        <li><a href="poets.html?year=2025">Poets 2025</a></li>
+        <li><a href="poets.html?year=2022">Poets 2022</a></li>
+        <li><a href="poets.html?year=2019">Poets 2019</a></li>
+        <li><a href="poets.html?year=2018">Poets 2018</a></li>
+        <li><a href="poets.html?year=2017">Poets 2017</a></li>
+        <li><a href="poets.html?year=2016">Poets 2016</a></li>
+        <li><a href="poets.html?year=2015">Poets 2015</a></li>
+        <li><a href="poets.html?year=2014">Poets 2014</a></li>
+        <li><a href="poets.html?year=2013">Poets 2013</a></li>
+        <li><a href="poets.html?year=2012">Poets 2012</a></li>
+        <li><a href="poets.html?year=2011">Poets 2011</a></li>
+        <li><a href="poets.html?year=2010">Poets 2010</a></li>
+        <li><a href="poets.html?year=2009">Poets 2009</a></li>
+        <li><a href="poets.html?year=2008">Poets 2008</a></li>
+        <li><a href="poets.html?year=2007">Poets 2007</a></li>
+        <li><a href="poets.html?year=2006">Poets 2006</a></li>
+        <li><a href="poets.html?year=2005">Poets 2005</a></li>
+        <li><a href="poets.html?year=2004">Poets 2004</a></li>
+        <li><a href="poets.html?year=2003">Poets 2003</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd" href="gallery.html" aria-haspopup="true">Gallery</a>
+      <button type="button" class="sub-toggle" aria-label="Show Gallery years" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Photo Gallery by Year</span><a href="gallery.html">All Photos &rarr;</a></li>
+        <li><a href="gallery.html?year=2021">Gallery 2021</a></li>
+        <li><a href="gallery.html?year=2018">Gallery 2018</a></li>
+        <li><a href="gallery.html?year=2017">Gallery 2017</a></li>
+        <li><a href="gallery.html?year=2016">Gallery 2016</a></li>
+        <li><a href="gallery.html?year=2015">Gallery 2015</a></li>
+        <li><a href="gallery.html?year=2014">Gallery 2014</a></li>
+        <li><a href="gallery.html?year=2013">Gallery 2013</a></li>
+        <li><a href="gallery.html?year=2012">Gallery 2012</a></li>
+        <li><a href="gallery.html?year=2011">Gallery 2011</a></li>
+        <li><a href="gallery.html?year=2010">Gallery 2010</a></li>
+        <li><a href="gallery.html?year=2009">Gallery 2009</a></li>
+        <li><a href="gallery.html?year=2008">Gallery 2008</a></li>
+        <li><a href="gallery.html?year=2007">Gallery 2007</a></li>
+        <li><a href="gallery.html?year=2006">Gallery 2006</a></li>
+        <li><a href="gallery.html?year=2005">Gallery 2005</a></li>
+        <li><a href="gallery.html?year=2004">Gallery 2004</a></li>
+        <li><a href="gallery.html?year=2003">Gallery 2003</a></li>
+      </ul>
+    </div>
+    <a href="our-sponsors.html">Our Sponsor</a>
+    <a href="memories.html">Memories</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact-us.html">Contact Us</a>
+  </nav>
+</header>
+</div>
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function() {
+    var isOpen = nav.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (window.innerWidth <= 1024) {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+  document.querySelectorAll('#sec-header .sub-toggle').forEach(function(b){
+    b.addEventListener('click',function(){var li=b.parentNode,o=li.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('#sec-header .has-sub.open').forEach(function(li){li.classList.remove('open')})}});
+})();
+</script>
+
+<!-- ===================== SEC-PAGE ===================== -->
+<div id="sec-page">
+<main>
+<div class="ph"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a><i>/</i><span id="ptCrumb" aria-current="page">List of Poets</span></div>
+  <h1 id="ptTitle">List of Poets</h1>
+  <p class="lede">Complete directory of celebrated Urdu Shayars and Hindi Kavis who have graced the Indian Republic Day Kavi Sammelan &amp; Mushaira stage in Dubai since 2001.</p>
+  <div class="ph-stats">
+    <div><b>20</b><span>Archived Editions (2003–2026)</span></div>
+    <div><b>252</b><span>Total Stage Appearances</span></div>
+    <div><b>180+</b><span>Eminent Poets</span></div>
+  </div>
+</div></div>
+
+<div class="pt-bar">
+  <div class="wrap">
+    <div class="pt-bar-top">
+      <div class="pt-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="ptSearch" placeholder="Search any poet across 2003–2026..." aria-label="Search poets by name across all years">
+      </div>
+      <span class="pt-meta" id="ptMeta">Showing 2026 Edition</span>
+    </div>
+    <div class="pt-years" id="ptYears" role="group" aria-label="Filter poets by edition year"></div>
+  </div>
+</div>
+
+<section class="pt-sec" aria-label="Poets directory"><div class="wrap" id="ptHost"></div></section>
+
+<div class="pt-lb" id="ptLb" role="dialog" aria-modal="true" aria-labelledby="lbName" aria-hidden="true">
+  <div class="pt-lb-box">
+    <button type="button" class="pt-lb-btn pt-lb-close" id="lbClose" aria-label="Close portrait"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="pt-lb-btn pt-lb-nav pt-lb-prev" id="lbPrev" aria-label="Previous poet"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="pt-lb-btn pt-lb-nav pt-lb-next" id="lbNext" aria-label="Next poet"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="pt-lb-img-wrap"><img id="lbImg" src="" alt=""></div>
+    <div class="pt-lb-cap">
+      <h3 id="lbName"></h3>
+      <p id="lbYear"></p>
+      <small id="lbAlso"></small>
+    </div>
+  </div>
+</div>
+</main>
+</div>
+
+<script>
+(function(){
+  /* Complete 20-edition poets dataset extracted from mushairakvsdubai.org/PoetsList.aspx (2003–2026) */
+  var EDITIONS = [{"year":2026,"catid":21,"poets":[{"n":"Manzar Bhopali","u":"https://www.mushairakvsdubai.org/galorg/181120250954471Manzar%20Bhopali.jpg","l":"images/poet1.jpg"},{"n":"Dr. Rama Singh","u":"https://www.mushairakvsdubai.org/galorg/181120250955461Dr%20Rama%20Singh.jpg","l":"images/poet2.jpg"},{"n":"Azm Shakri","u":"https://www.mushairakvsdubai.org/galorg/181120250959361Azm%20Shakri.jpg","l":"images/poet3.jpg"},{"n":"Prof. Nayyer Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/181120251002571Pro%20Nayyer%20Jalalpuri.jpg","l":"images/poet4.jpg"},{"n":"Nagmanoor","u":"https://www.mushairakvsdubai.org/galorg/181120251004261Nag%20manoor.jpg","l":"images/poet5.jpg"},{"n":"Atul Ajnabi","u":"https://www.mushairakvsdubai.org/galorg/181120251006161Atul%20Ajnabi.jpg","l":"images/poet6.jpg"},{"n":"Himanshi Babra","u":"https://www.mushairakvsdubai.org/galorg/181120251007481Himanshi%20Babra.jpg","l":"images/poet7.jpg"},{"n":"Ayushi Rakhecha","u":"https://www.mushairakvsdubai.org/galorg/181120251009521Ayushi%20Rakhecha.jpg","l":"images/poet8.jpg"},{"n":"Saif Baber","u":"https://www.mushairakvsdubai.org/galorg/181120251012331Saif%20Baber.jpg","l":"images/poet9.jpg"},{"n":"Radhika Mittal","u":"https://www.mushairakvsdubai.org/galorg/181120251014421Radhika%20Mittal.jpg","l":"images/poet10.jpg"},{"n":"Dr. Dilshad Gorakhpur","u":"https://www.mushairakvsdubai.org/galorg/181120251016421Dr%20Dilshad%20Gorakhpur.jpg","l":"images/poet11.jpg"}]},{"year":2025,"catid":20,"poets":[{"n":"Dr. Uday Pratap Singh","u":"https://www.mushairakvsdubai.org/galorg/271120231158151uday.jpg"},{"n":"Anjum Rehbar","u":"https://www.mushairakvsdubai.org/galorg/281120231211151anjum.jpg"},{"n":"Tahir Faraz","u":"https://www.mushairakvsdubai.org/galorg/281120231218331faraz.jpg"},{"n":"Naeem Akhtar Khadimi","u":"https://www.mushairakvsdubai.org/galorg/261220231227451naeem-akhtar-khadimi.png"},{"n":"Dr. Nayyer Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/281120231223301jalapuri.jpg"},{"n":"Dr. Majid Deobandi","u":"https://www.mushairakvsdubai.org/galorg/281120231227071majid.jpg"},{"n":"Damdar Banarsi","u":"https://www.mushairakvsdubai.org/galorg/281120231230031damdar.jpg"},{"n":"Afzal Khan","u":"https://www.mushairakvsdubai.org/galorg/281120231232081afzal.png"},{"n":"Radhika Mittal","u":"https://www.mushairakvsdubai.org/galorg/281120231237211mittal.jpg"}]},{"year":2022,"catid":19,"poets":[{"n":"Jauhar Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/271220210437411Jauhar%20Kanpuri.jpg"},{"n":"Dr. Suman Dubey","u":"https://www.mushairakvsdubai.org/galorg/271220210440471Dr.%20Suman%20Dubey.png"},{"n":"Dr. Akhilesh Mishra","u":"https://www.mushairakvsdubai.org/galorg/271220210442011Dr.%20Akhilesh%20Mishra.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/271220210445321Dr.%20Kalim%20Qaiser%20%282%29.jpg"},{"n":"Dr. Zubair Farooq","u":"https://www.mushairakvsdubai.org/galorg/271220210447071Dr.%20Zubair%20Farooq.jpg"},{"n":"Dr. Nayyer Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/271220210448541Dr.%20Nayyer%20Jalalpuri.jpg"},{"n":"Hashim Ferozabadi","u":"https://www.mushairakvsdubai.org/galorg/271220210451381Hashim%20Ferozabadi.jpg"},{"n":"Shambhu Shikhar","u":"https://www.mushairakvsdubai.org/galorg/271220210452511Shambhu%20Shikhar.jpg"},{"n":"Rakesh Toofan","u":"https://www.mushairakvsdubai.org/galorg/271220210455041Rakesh%20Toofan%20%282%29.jpg"},{"n":"Ekta Bharti","u":"https://www.mushairakvsdubai.org/galorg/271220210457181Ekta%20Bharti.jpg"}]},{"year":2019,"catid":18,"poets":[{"n":"Dr. Uday Pratap Singh","u":"https://www.mushairakvsdubai.org/galorg/1112201811215411.jpg"},{"n":"Prof. Waseem Barelvi","u":"https://www.mushairakvsdubai.org/galorg/1112201811221012.jpg"},{"n":"Dr. Rahat Indori","u":"https://www.mushairakvsdubai.org/galorg/1112201811222313.jpg"},{"n":"Dr. Nawaz Deobandi","u":"https://www.mushairakvsdubai.org/galorg/301220180229581asdf.png"},{"n":"Dr. Hari Om","u":"https://www.mushairakvsdubai.org/galorg/301220180244021ZXCX.png"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/3012201802442611112201811225015.jpg.png"},{"n":"Gauri Mishra","u":"https://www.mushairakvsdubai.org/galorg/301220180223041gauri.jpg"},{"n":"Shabana Shabnam","u":"https://www.mushairakvsdubai.org/galorg/1112201811232918.jpg"},{"n":"Sharaf Nanparvi","u":"https://www.mushairakvsdubai.org/galorg/1112201811234719.jpg"},{"n":"Pawan Agri","u":"https://www.mushairakvsdubai.org/galorg/11122018112359110.jpg"},{"n":"Afzal Khan","u":"https://www.mushairakvsdubai.org/galorg/301220180233511DFDD.png"},{"n":"Shaharyar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/301220180233321ZA.png"},{"n":"Zubair Farooq","u":"https://www.mushairakvsdubai.org/galorg/301220180231421ZUBAIR.jpg"},{"n":"Shamsh Allahabadi","u":"https://www.mushairakvsdubai.org/galorg/301220180232041SDFDDSA.png"}]},{"year":2018,"catid":17,"poets":[{"n":"Dr. Uday Pratap Singh","u":"https://www.mushairakvsdubai.org/galorg/040120180359441udai.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/271220170513361kalim.jpg"},{"n":"Dr. Akhilesh Kumar Mishra","u":"https://www.mushairakvsdubai.org/galorg/040120180402171akhilesh.jpg"},{"n":"Jauhar Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/040120180403051kanpuri.jpg"},{"n":"Charan Singh Bashar","u":"https://www.mushairakvsdubai.org/galorg/040120180408431maxresdefault.jpg"},{"n":"Anjum Rehbar","u":"https://www.mushairakvsdubai.org/galorg/040120180407421ANJUM-RAHBAR-1.jpg"},{"n":"Hashim Firozabadi","u":"https://www.mushairakvsdubai.org/galorg/040120180409181Hashim_Firozabadi.jpg"},{"n":"Malikzada Javed","u":"https://www.mushairakvsdubai.org/galorg/040120180411521aaaa.jpg"},{"n":"Tariq Sabzwari","u":"https://www.mushairakvsdubai.org/galorg/040120180413331dfd.jpg"},{"n":"Tariq Farooq","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Zakia Gazal","u":"https://www.mushairakvsdubai.org/galorg/040120180416051asdsad.jpg"},{"n":"Anshu Priya","u":"https://www.mushairakvsdubai.org/galorg/040120180418571dfjgdf.jpg"},{"n":"Anjali Ada","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Dr. Mansi Diwedi","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"}]},{"year":2017,"catid":16,"poets":[{"n":"Dr. Uday Pratap Singh","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Dr. Pirzada Qasim","u":"https://www.mushairakvsdubai.org/galorg/160120170357201122.jpg"},{"n":"Anwar Jalapuri","u":"https://www.mushairakvsdubai.org/galorg/1601201703580511323.jpg"},{"n":"Dr. Sagar Tripathi","u":"https://www.mushairakvsdubai.org/galorg/160120170358471123.jpg"},{"n":"Mamta Sharma","u":"https://www.mushairakvsdubai.org/galorg/160120170359331124.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/160120170400361125.jpg"},{"n":"Dr. Majid Dewbandi","u":"https://www.mushairakvsdubai.org/galorg/160120170401171122.jpg"},{"n":"Dr. Nusrat Mehdi","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Sarvesh Asthana","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Rahi Bastavi","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Ana Dehlvi","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Altamash Abbas","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"},{"n":"Shahzad Ahmed","u":"https://www.mushairakvsdubai.org/galorg/blank_face.gif"}]},{"year":2016,"catid":15,"poets":[{"n":"Prof. Waseem Barelvi","u":"https://www.mushairakvsdubai.org/galorg/060120160541231Waseem%20Barelvi.jpg"},{"n":"Col. V.P. Singh","u":"https://www.mushairakvsdubai.org/galorg/060120160544291Col.%20V.P.%20Singh.jpg"},{"n":"Hashim Ferozabadi","u":"https://www.mushairakvsdubai.org/galorg/060120160553451Hashim%20Ferozabadi.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/060120160604491131220150444161Kalim%20Qaiser.jpg"},{"n":"Dr. Peerzadz Qasim","u":"https://www.mushairakvsdubai.org/galorg/060120160605551Dr.%20Peerzadz%20Qasim.jpg"},{"n":"Rajesh Reddy","u":"https://www.mushairakvsdubai.org/galorg/060120160615051rajesh%20reddy.jpg"},{"n":"Usman Minai","u":"https://www.mushairakvsdubai.org/galorg/060120160619421Usman%20Minai.jpg"},{"n":"Lata Haya","u":"https://www.mushairakvsdubai.org/galorg/060120160626551Lata%20Haya.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/060120160630211Anwar%20Jalalpuri.jpg"},{"n":"Saba Balrampuri","u":"https://www.mushairakvsdubai.org/galorg/070120161243421Saba%20Balrampuri.png"},{"n":"Deepak Gupta","u":"https://www.mushairakvsdubai.org/galorg/070120161244241Deepak%20Gupta.JPG"},{"n":"Mahek Bharti","u":"https://www.mushairakvsdubai.org/galorg/070120161247311Mahek%20Bharti.jpg"}]},{"year":2015,"catid":14,"poets":[{"n":"Prof. Waseem Barelvi","u":"https://www.mushairakvsdubai.org/galorg/131220150116061Waseem%20Barelvi.jpg"},{"n":"Naeem Akhtar","u":"https://www.mushairakvsdubai.org/galorg/131220150115531Naeem%20Akhtar.jpg"},{"n":"Anamika Ambar","u":"https://www.mushairakvsdubai.org/galorg/131220150115201Anamika%20Ambar.jpg"},{"n":"Anjum Rahber","u":"https://www.mushairakvsdubai.org/galorg/131220150115071Anjum%20Rahbar.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/131220150114521Kalim%20Qaiser.jpg"},{"n":"Ashok Sundarani","u":"https://www.mushairakvsdubai.org/galorg/131220150113581Sundrani.jpg"},{"n":"Mansoor Usmani","u":"https://www.mushairakvsdubai.org/galorg/131220150112581Mansoor%20Umani.jpg"},{"n":"Ambreen Ambar","u":"https://www.mushairakvsdubai.org/galorg/131220150112311Ambreen.jpg"},{"n":"Jauhar Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/131220151249141Jauhar%20Kanpuri.jpg"},{"n":"Shola Tandwi","u":"https://www.mushairakvsdubai.org/galorg/131220151245171Shola%20Tandvi.jpg"},{"n":"Farooque Adil","u":"https://www.mushairakvsdubai.org/galorg/131220151231381Farooq%20Adil.jpg"},{"n":"Nadeem Shad","u":"https://www.mushairakvsdubai.org/galorg/131220151231541Nadeem%20Shad.jpg"}]},{"year":2014,"catid":13,"poets":[{"n":"Professor Wasim Barailvi","u":"https://www.mushairakvsdubai.org/galorg/151220131042221waseem.jpg"},{"n":"Dr. Akhilesh Mishra","u":"https://www.mushairakvsdubai.org/galorg/131220150120061Akilash%20Mishra.jpg"},{"n":"Amjad Islam Amjad","u":"https://www.mushairakvsdubai.org/galorg/151220131046361amjad%20islam.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/151220131047181kaleem%20kaisar.JPG"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/151220131047441anwar%20jalalpuri.jpg"},{"n":"Dr. Manish Shukla","u":"https://www.mushairakvsdubai.org/galorg/151220131051321manish%20shukla.jpg"},{"n":"Dr. Majid Deobandi","u":"https://www.mushairakvsdubai.org/galorg/151220131055361majid%20deobandi.jpg"},{"n":"Azm Shakri","u":"https://www.mushairakvsdubai.org/galorg/151220131058521azm%20shakri.jpg"},{"n":"Pragya Vikas","u":"https://www.mushairakvsdubai.org/galorg/151220131101141pragya%20vikas.jpg"},{"n":"Dr. Nusrat Mehdi","u":"https://www.mushairakvsdubai.org/galorg/151220131103451nusrat%20mehdi.jpg"},{"n":"Imran Pratapgarhi","u":"https://www.mushairakvsdubai.org/galorg/151220131106181imran%20pratapgarhi.jpg"},{"n":"Malik Zada Javed","u":"https://www.mushairakvsdubai.org/galorg/151220131108131malikzada%20javed.jpg"},{"n":"Hilal Rana","u":"https://www.mushairakvsdubai.org/galorg/151220131111301hilal%20rana.jpg"},{"n":"Dr. P K Dhut","u":"https://www.mushairakvsdubai.org/galorg/151220131115211pk%20dhutt.jpg"}]},{"year":2013,"catid":12,"poets":[{"n":"Waseem Barielvy","u":"https://www.mushairakvsdubai.org/galorg/260220130130511Prof.%20Waseem%20Barielvy.jpg"},{"n":"Ashok Sundrani","u":"https://www.mushairakvsdubai.org/galorg/131220150222381Ashok%20Sundrani.jpg"},{"n":"Gauhar Raza","u":"https://www.mushairakvsdubai.org/galorg/131220150222251Gauhar%20Raza.jpg"},{"n":"Manzar Bhopali","u":"https://www.mushairakvsdubai.org/galorg/260220130128071Mr.%20Manzar%20Bhopali.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/260220130127331Dr.%20Kaleem%20Qaiser.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/260220130126591Mr.%20Anowar%20Jalalpuri.jpg"},{"n":"Rahi Bastavi","u":"https://www.mushairakvsdubai.org/galorg/131220150222111Rahi%20Bastavi.jpg"},{"n":"Nikhat Amrohvi","u":"https://www.mushairakvsdubai.org/galorg/260220130125341nikhat%20amrohi.JPG"},{"n":"Imran Partapgarhi","u":"https://www.mushairakvsdubai.org/galorg/131220150221551Imran.jpg"},{"n":"Dr. A. Abdullah","u":"https://www.mushairakvsdubai.org/galorg/131220150221421Dr%20Abdullah.jpg"},{"n":"Tarik Sabzwari","u":"https://www.mushairakvsdubai.org/galorg/131220150221241Tariq%20Sabwari%20III.jpg"},{"n":"Kaleem Samar","u":"https://www.mushairakvsdubai.org/galorg/131220150221091Kaleem%20Samar.jpg"},{"n":"Deval Ashish","u":"https://www.mushairakvsdubai.org/galorg/131220150220491Deval%20Ashish.jpg"},{"n":"Fartash Saiyed","u":"https://www.mushairakvsdubai.org/galorg/131220150220351Fartash%20Syed.jpg"}]},{"year":2012,"catid":11,"poets":[{"n":"Gulzar Delhvi","u":"https://www.mushairakvsdubai.org/galorg/131220150320311Gulzar%20Dehlvi.jpg"},{"n":"Santosh Anand","u":"https://www.mushairakvsdubai.org/galorg/131220150320161Santosh%20Anand.jpg"},{"n":"Jauhar Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150239261Jauhar%20Kanpuri.jpg"},{"n":"Dr. Kaleem Qaisar","u":"https://www.mushairakvsdubai.org/galorg/131220150234081Kalim%20Qaiser.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150319501Anwar%20Jalalpuri.jpg"},{"n":"Farook Sheikh","u":"https://www.mushairakvsdubai.org/galorg/farook.jpg"},{"n":"Hilal Rana","u":"https://www.mushairakvsdubai.org/galorg/131220150319181Hilal%20Rana.jpg"},{"n":"Dr. Peerzada Qasim","u":"https://www.mushairakvsdubai.org/galorg/131220150316011qasim%20Raza.jpg"},{"n":"Anis Ansari","u":"https://www.mushairakvsdubai.org/galorg/131220150315181Anis%20Ansari.jpg"},{"n":"Azm Shakri","u":"https://www.mushairakvsdubai.org/galorg/131220150314561azm%20shakri.jpg"},{"n":"Nusrat Mehdi","u":"https://www.mushairakvsdubai.org/galorg/131220150314431Nusrat%20Mehdi.jpg"},{"n":"Ramendra Mohan Tripathi","u":"https://www.mushairakvsdubai.org/galorg/131220150314281Ramendra%20Mohan.jpg"},{"n":"Poplar Meerathi","u":"https://www.mushairakvsdubai.org/galorg/131220150312571Popular%20Meeruthi.jpg"},{"n":"Wasim Bareilvy","u":"https://www.mushairakvsdubai.org/galorg/131220150233371Waseem%20Barelvi.jpg"}]},{"year":2011,"catid":10,"poets":[]},{"year":2010,"catid":8,"poets":[{"n":"Dr. Rahat Indoori","u":"https://www.mushairakvsdubai.org/galorg/131220150406511Rahat%20Indori.jpg"},{"n":"Manzar Bhopali","u":"https://www.mushairakvsdubai.org/galorg/131220150406391manzar-bhopali.jpg"},{"n":"Ramendera Mohan Triphati","u":"https://www.mushairakvsdubai.org/galorg/131220150338411Ramendra%20Mohan.jpg"},{"n":"Dr. Manju lata","u":"https://www.mushairakvsdubai.org/galorg/131220150406241Manju%20Lata.jpg"},{"n":"Azam Shakri","u":"https://www.mushairakvsdubai.org/galorg/131220150337461azm%20shakri.jpg"},{"n":"Shabeena Adeeb","u":"https://www.mushairakvsdubai.org/galorg/131220150406111Shabina%20Adeeb.jpg"},{"n":"Jauhar Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150337331Jauhar%20Kanpuri.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/131220150337001Kalim%20Qaiser.jpg"},{"n":"Surinder Singh Shajar","u":"https://www.mushairakvsdubai.org/galorg/131220150405551Surender%20Singh.jpg"},{"n":"Nadeem Farrukh","u":"https://www.mushairakvsdubai.org/galorg/131220150404391Nadeem%20Farroukh.jpg"},{"n":"Alok Shrivastva","u":"https://www.mushairakvsdubai.org/galorg/131220150404271Alok%20Shrivastava.jpg"},{"n":"Shalini Sargam","u":"https://www.mushairakvsdubai.org/galorg/131220150404151Salim%20Sargam.jpg"},{"n":"Saleem kauser","u":"https://www.mushairakvsdubai.org/galorg/131220150402561Saleem%20Kausar.jpg"},{"n":"Sikandar Hayat Garbar","u":"https://www.mushairakvsdubai.org/galorg/131220150402411Sikandar.jpg"},{"n":"Jaleej Nizami","u":"https://www.mushairakvsdubai.org/galorg/131220150402231Jaleel%20Nizami.jpg"}]},{"year":2009,"catid":7,"poets":[{"n":"Afzal Manglori","u":"https://www.mushairakvsdubai.org/galorg/131220150424431Afzal%20Manglori.jpg"},{"n":"Dr. Nawaz Deobandi","u":"https://www.mushairakvsdubai.org/galorg/131220150424551Nawaz.jpg"},{"n":"Prof. Inayat Ali Khan","u":"https://www.mushairakvsdubai.org/galorg/131220150425081Prof%20Inayat.jpg"},{"n":"Nikhat Amrohvi","u":"https://www.mushairakvsdubai.org/galorg/131220150425201Nikhat.jpg"},{"n":"Dr. Kumar Biswas","u":"https://www.mushairakvsdubai.org/galorg/131220150425331Dr%20Kumar%20Vishvas.jpg"},{"n":"Dr. Kalim Qaisar","u":"https://www.mushairakvsdubai.org/galorg/131220150409011Kalim%20Qaiser.jpg"},{"n":"Dr. Mehdi Jafri","u":"https://www.mushairakvsdubai.org/galorg/131220150425451Mehdi%20Jafri.jpg"},{"n":"Gulzar Dehlvi","u":"https://www.mushairakvsdubai.org/galorg/131220150408371Gulzar%20Dehlvi.jpg"},{"n":"Ram Prakash Bekudh","u":"https://www.mushairakvsdubai.org/galorg/131220150425581Ram%20Prakash.jpg"},{"n":"Charan Singh Bashar","u":"https://www.mushairakvsdubai.org/galorg/131220150426531Charan%20Singh.jpg"},{"n":"Javed Arshi","u":"https://www.mushairakvsdubai.org/galorg/131220150427051Javed%20Arshi.jpg"},{"n":"Shadab Bedhadak","u":"https://www.mushairakvsdubai.org/galorg/131220150430371Shadab%20Bedhadak.jpg"},{"n":"Naeem Akhtar","u":"https://www.mushairakvsdubai.org/galorg/131220150408211Naeem%20Akhtar.jpg"},{"n":"Shola Tandvi","u":"https://www.mushairakvsdubai.org/galorg/131220150407571Shola%20Tandvi.jpg"},{"n":"Sarita Sharma","u":"https://www.mushairakvsdubai.org/galorg/131220150441311Sarita.jpg"}]},{"year":2008,"catid":6,"poets":[{"n":"Anjum Barabankvi","u":"https://www.mushairakvsdubai.org/galorg/131220150506271Anjum%20Baranbankvi.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150444491Anwar%20Jalalpuri.jpg"},{"n":"Bhal chand Tirpathi","u":"https://www.mushairakvsdubai.org/galorg/131220150506391Bhal%20Chandra%20Tripathi.jpg"},{"n":"Budhinath Mishra","u":"https://www.mushairakvsdubai.org/galorg/131220150506511Budhinath%20Misra.jpg"},{"n":"Dr. Abdullah","u":"https://www.mushairakvsdubai.org/galorg/131220150444311Dr%20Abdullah.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/131220150444161Kalim%20Qaiser.jpg"},{"n":"Dr. Raoof","u":"https://www.mushairakvsdubai.org/galorg/131220150507041Dr%20Raoof.jpg"},{"n":"Popular Meruthi","u":"https://www.mushairakvsdubai.org/galorg/131220150443291Popular%20Meeruthi.jpg"},{"n":"Shyama Singh Saba","u":"https://www.mushairakvsdubai.org/galorg/131220150507261Shyama%20Saba.jpg"},{"n":"Taher Fraz","u":"https://www.mushairakvsdubai.org/galorg/131220150507551Tahir%20Fraz.jpg"},{"n":"Tariq Subzwari","u":"https://www.mushairakvsdubai.org/galorg/131220150443111Tariq%20Sabwari%20III.jpg"},{"n":"Waseem Barailwi","u":"https://www.mushairakvsdubai.org/galorg/131220150442461Waseem%20Barelvi.jpg"}]},{"year":2007,"catid":5,"poets":[{"n":"Azm Shakri","u":"https://www.mushairakvsdubai.org/galorg/131220150526041azm%20shakri.jpg"},{"n":"Ajmal Sultanpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150620431Ajmal.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150524311Anwar%20Jalalpuri.jpg"},{"n":"Altaf Zia","u":"https://www.mushairakvsdubai.org/galorg/131220150620531Altaf%20Zia.jpg"},{"n":"Dr. Kaleem Qaisar","u":"https://www.mushairakvsdubai.org/galorg/131220150524141Kalim%20Qaiser.jpg"},{"n":"Charan Singh Bashar","u":"https://www.mushairakvsdubai.org/galorg/131220150523481Charan%20Singh.jpg"},{"n":"Tarik Qamar","u":"https://www.mushairakvsdubai.org/galorg/131220150621071Tarig%20Qamar.jpg"},{"n":"Nikhat Amrohvi","u":"https://www.mushairakvsdubai.org/galorg/131220150525101Nikhat.jpg"},{"n":"Akhilesh Mishra","u":"https://www.mushairakvsdubai.org/galorg/131220150621191Akhilesh%20Mishra.jpg"},{"n":"Amjad Islam Amjad","u":"https://www.mushairakvsdubai.org/galorg/131220150621301Amjad%20Islam.jpg"},{"n":"Vishnu Dayal Saxena","u":"https://www.mushairakvsdubai.org/galorg/131220150621531Vishnu%20Saxena.jpg"},{"n":"Tarannum Kanpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150622051Taran%20Kanpuri.jpg"},{"n":"Santosh Anand","u":"https://www.mushairakvsdubai.org/galorg/131220150523181Santosh%20Anand.jpg"},{"n":"Noor Amrohvi","u":"https://www.mushairakvsdubai.org/galorg/131220150622261Noor%20Amrhovi.jpg"}]},{"year":2006,"catid":4,"poets":[{"n":"Aslam Allahabadi","u":"https://www.mushairakvsdubai.org/galorg/141220150112491Aslam%20Allhabadi.jpg"},{"n":"Dipti Misra","u":"https://www.mushairakvsdubai.org/galorg/141220150113171Dipti%20Mishra.jpg"},{"n":"Dr. Malikzada Manzoor","u":"https://www.mushairakvsdubai.org/galorg/141220150113301Malikzada%20Mansoor.jpg"},{"n":"Dr. Kalim Qaisar","u":"https://www.mushairakvsdubai.org/galorg/131220150626171Kalim%20Qaiser.jpg"},{"n":"Girgit Ahmadabadi","u":"https://www.mushairakvsdubai.org/galorg/141220150113451Girgit%20Ahmadabadi.jpg"},{"n":"Hasan Kazmi","u":"https://www.mushairakvsdubai.org/galorg/141220150113581Hasan%20Kazmi.jpg"},{"n":"Kumar Vishvas","u":"https://www.mushairakvsdubai.org/galorg/131220150625561Dr%20Kumar%20Vishvas.jpg"},{"n":"Kunwar Baichain","u":"https://www.mushairakvsdubai.org/galorg/141220150114101Kunwar%20Bechain.jpg"},{"n":"Madan Mohan Danish","u":"https://www.mushairakvsdubai.org/galorg/141220150114231Madan%20Mohan%20Danish.jpg"},{"n":"Meraj Faizabadi","u":"https://www.mushairakvsdubai.org/galorg/141220150114361meral-faizabadi.jpg"},{"n":"Munawwar Rana","u":"https://www.mushairakvsdubai.org/galorg/141220150114531munawwar-rana.jpg"},{"n":"Naeem Akhtar","u":"https://www.mushairakvsdubai.org/galorg/131220150625081Naeem%20Akhtar.jpg"},{"n":"Suman Dubey","u":"https://www.mushairakvsdubai.org/galorg/141220150115051Suman%20Dubay.jpg"},{"n":"Urfi Faizabadi","u":"https://www.mushairakvsdubai.org/galorg/141220150115191Urfi%20Faizabadi.jpg"},{"n":"Zakia Gazal","u":"https://www.mushairakvsdubai.org/galorg/141220150115311Zakia%20Ghazal.jpg"}]},{"year":2005,"catid":3,"poets":[{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/131220150629041Anwar%20Jalalpuri.jpg"},{"n":"Dr. Malikzada Manzoor","u":"https://www.mushairakvsdubai.org/galorg/141220150116451Malikzada%20Mansoor.jpg"},{"n":"Dr. Kalim Qaiser","u":"https://www.mushairakvsdubai.org/galorg/131220150628451Kalim%20Qaiser.jpg"},{"n":"Haque Kanpur","u":"https://www.mushairakvsdubai.org/galorg/141220150123221HAq%20Kanpuri.jpg"},{"n":"Hasan Kazmi","u":"https://www.mushairakvsdubai.org/galorg/141220150116301Hasan%20Kazmi.jpg"},{"n":"Nawaz Dewbandi","u":"https://www.mushairakvsdubai.org/galorg/141220150123501Nawaz.jpg"},{"n":"Rehana Shaheen","u":"https://www.mushairakvsdubai.org/galorg/141220150124031Rehana%20Shaheen.jpg"},{"n":"Sardar Panchi","u":"https://www.mushairakvsdubai.org/galorg/141220150124381Sardar%20Panchi.jpg"},{"n":"Shabina Adeeb","u":"https://www.mushairakvsdubai.org/galorg/131220150628161Shabina%20Adeeb.jpg"},{"n":"Shyama Singh Saba","u":"https://www.mushairakvsdubai.org/galorg/131220150628001Shyama%20Saba.jpg"},{"n":"Som Thakur","u":"https://www.mushairakvsdubai.org/galorg/141220150124501Som%20Thakur.jpg"},{"n":"Sunil Kumar Tang","u":"https://www.mushairakvsdubai.org/galorg/141220150126251Sunil%20Kumar%20Tanf.jpg"},{"n":"Waseem Barailwi","u":"https://www.mushairakvsdubai.org/galorg/131220150627441Waseem%20Barelvi.jpg"},{"n":"Bekal Utsahi","u":"https://www.mushairakvsdubai.org/galorg/141220150125211Bekal_Utsahi11.jpg"}]},{"year":2004,"catid":2,"poets":[{"n":"Ajmal Sultanpuri","u":"https://www.mushairakvsdubai.org/galorg/141220150128301Ajmal.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/141220150128161Anwar%20Jalalpuri.jpg"},{"n":"Ana Dehlvi","u":"https://www.mushairakvsdubai.org/galorg/141220150231001Ana%20Delhavi.jpg"},{"n":"Adil Lakhnawi","u":"https://www.mushairakvsdubai.org/galorg/141220150231301adil-lakhnavi.png"},{"n":"Uzbak Charkharvi","u":"https://www.mushairakvsdubai.org/galorg/141220150231411Ujbak%20Charkarvi.jpg"},{"n":"Dr. Kirti Kale","u":"https://www.mushairakvsdubai.org/galorg/141220150231541Kirti%20Kale.jpg"},{"n":"Kaleem Qaisar","u":"https://www.mushairakvsdubai.org/galorg/141220150127461Kalim%20Qaiser.jpg"},{"n":"Bhalchand Tripathi","u":"https://www.mushairakvsdubai.org/galorg/141220150232051Balchand%20Tripathi.jpg"},{"n":"Raju Raj","u":"https://www.mushairakvsdubai.org/galorg/141220150232161Raju%20Raj.jpg"},{"n":"Rahat Indori","u":"https://www.mushairakvsdubai.org/galorg/141220150128481Rahat%20Indori.jpg"},{"n":"Vishnu Dayal","u":"https://www.mushairakvsdubai.org/galorg/141220150232271Vishnu%20Dayal.jpg"},{"n":"Santosh Anand","u":"https://www.mushairakvsdubai.org/galorg/141220150127221Santosh%20Anand.jpg"},{"n":"Suman Dubey","u":"https://www.mushairakvsdubai.org/galorg/141220150127081Suman%20Dubay.jpg"},{"n":"Hamid Bahraichi","u":"https://www.mushairakvsdubai.org/galorg/141220150232401Hamid%20Baraichi.jpg"}]},{"year":2003,"catid":1,"poets":[{"n":"Nadeem Nayyar","u":"https://www.mushairakvsdubai.org/galorg/141220150240321Nadeem%20Nayyer.jpg"},{"n":"Waseem Barelvi","u":"https://www.mushairakvsdubai.org/galorg/141220150236321Waseem%20Barelvi.jpg"},{"n":"Kunwar Bechain","u":"https://www.mushairakvsdubai.org/galorg/141220150236191Kunwar%20Bechain.jpg"},{"n":"Munawwar Rana","u":"https://www.mushairakvsdubai.org/galorg/141220150236051munawwar-rana.jpg"},{"n":"Charan Singh Bashar","u":"https://www.mushairakvsdubai.org/galorg/141220150235521Charan%20Singh.jpg"},{"n":"Shola Tandvi","u":"https://www.mushairakvsdubai.org/galorg/141220150235251Shola%20Tandvi.jpg"},{"n":"Kaleem Qaisar","u":"https://www.mushairakvsdubai.org/galorg/141220150235101Kalim%20Qaiser.jpg"},{"n":"Dr. Kirti Kale","u":"https://www.mushairakvsdubai.org/galorg/141220150234551Kirti%20Kale.jpg"},{"n":"Shabeena Adeeb","u":"https://www.mushairakvsdubai.org/galorg/141220150234271Shabina%20Adeeb.jpg"},{"n":"Sangya Tiwari","u":"https://www.mushairakvsdubai.org/galorg/141220150240461Sangya%20Tiwari.jpg"},{"n":"Naseem Nikhat","u":"https://www.mushairakvsdubai.org/galorg/141220150240581NAseem%20Nikat.jpg"},{"n":"Tahir Faraz","u":"https://www.mushairakvsdubai.org/galorg/141220150233591Tahir%20Fraz.jpg"},{"n":"Vikal Saketi","u":"https://www.mushairakvsdubai.org/galorg/141220150241081Vikal%20Sakita.jpg"},{"n":"Dr. Nawaz Devbandi","u":"https://www.mushairakvsdubai.org/galorg/141220150233411Nawaz.jpg"},{"n":"Anwar Jalalpuri","u":"https://www.mushairakvsdubai.org/galorg/141220150233161Anwar%20Jalalpuri.jpg"},{"n":"Dr. Raoof","u":"https://www.mushairakvsdubai.org/galorg/141220150233041Dr%20Raoof.jpg"}]}];
+
+  var host=document.getElementById('ptHost');
+  var yearsEl=document.getElementById('ptYears');
+  var searchEl=document.getElementById('ptSearch');
+  var metaEl=document.getElementById('ptMeta');
+  var crumbEl=document.getElementById('ptCrumb');
+  var titleEl=document.getElementById('ptTitle');
+  var zoomIco='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
+
+  /* Build cross-edition lookup by normalized poet name */
+  function normKey(name){
+    return name.toLowerCase().replace(/\b(dr|prof|pro|proff|mr|mrs|ms|col|ustad)\.?\s*/g,'').replace(/[^a-z]+/g,' ').trim();
+  }
+  var appearancesByKey={};
+  function rebuildAppearances(){
+    appearancesByKey={};
+    EDITIONS.forEach(function(ed){
+      var lbl=ed.menu_name||String(ed.year);
+      (ed.poets||[]).forEach(function(p){
+        var k=normKey(p.n);
+        if(!appearancesByKey[k])appearancesByKey[k]=[];
+        if(appearancesByKey[k].indexOf(lbl)===-1)appearancesByKey[k].push(lbl);
+      });
+    });
+  }
+  EDITIONS.forEach(function(ed){
+    ed.slug=String(ed.year);
+    ed.menu_name='Poets '+ed.year;
+    ed.title='Poets '+ed.year;
+  });
+  rebuildAppearances();
+
+  function initials(name){
+    return name.replace(/\b(Dr|Prof|Mr|Col)\.?\s*/gi,'').split(/\s+/).filter(Boolean).slice(0,2).map(function(w){return w[0].toUpperCase()}).join('')||'P';
+  }
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  var params=new URLSearchParams(window.location.search);
+  var urlKey=params.get('edition')||params.get('year');
+  function resolveEditionKey(key){
+    if(key==='all')return 'all';
+    if(key){
+      var found=EDITIONS.find(function(e){return String(e.slug)===String(key)||String(e.year)===String(key)});
+      if(found)return String(found.slug);
+    }
+    return EDITIONS.length?String(EDITIONS[0].slug):'all';
+  }
+  var activeYear=resolveEditionKey(urlKey);
+  var flatVisible=[];
+
+  function buildYearButtons(){
+    yearsEl.innerHTML='';
+    var allBtn=document.createElement('button');
+    allBtn.type='button';
+    allBtn.className='pt-yr all-btn'+(activeYear==='all'?' active':'');
+    allBtn.textContent='All Editions';
+    allBtn.setAttribute('aria-pressed',activeYear==='all'?'true':'false');
+    allBtn.addEventListener('click',function(){selectYear('all')});
+    yearsEl.appendChild(allBtn);
+
+    EDITIONS.forEach(function(ed){
+      var key=String(ed.slug);
+      var b=document.createElement('button');
+      b.type='button';
+      b.className='pt-yr'+(activeYear===key?' active':'');
+      b.textContent=ed.year&&ed.menu_name==='Poets '+ed.year?String(ed.year):ed.menu_name;
+      b.setAttribute('aria-pressed',activeYear===key?'true':'false');
+      b.addEventListener('click',function(){selectYear(key)});
+      yearsEl.appendChild(b);
+    });
+  }
+
+  function selectYear(yr){
+    activeYear=yr;
+    searchEl.value='';
+    if(window.history&&window.history.replaceState){
+      window.history.replaceState(null,'',yr==='all'?'poets.html?year=all':'poets.html?edition='+encodeURIComponent(yr));
+    }
+    render();
+  }
+
+  function makeCard(poet,edLabel,flatIdx){
+    var li=document.createElement('li');
+    li.className='pt-card';
+    li.setAttribute('tabindex','0');
+    li.setAttribute('role','button');
+    li.setAttribute('aria-label','View portrait of '+poet.n+' ('+edLabel+')');
+    var src=poet.l||poet.u||'';
+    li.innerHTML=
+      '<div class="pt-photo">'+
+        '<span class="pt-ini" aria-hidden="true">'+esc(initials(poet.n))+'</span>'+
+        (src?'<img src="'+src+'" alt="'+esc(poet.n)+' — '+esc(edLabel)+'" loading="lazy" decoding="async">':'')+
+        '<span class="pt-zoom" aria-hidden="true">'+zoomIco+'</span>'+
+      '</div>'+
+      '<div class="pt-info">'+
+        '<h3>'+esc(poet.n)+'</h3>'+
+        '<span>'+esc(poet.role||edLabel)+'</span>'+
+      '</div>';
+    var img=li.querySelector('img');
+    if(img){
+      img.addEventListener('error',function(){
+        if(poet.l&&poet.u&&this.src.indexOf(poet.u)===-1){this.src=poet.u;}
+        else{this.remove();}
+      });
+    }
+    li.addEventListener('click',function(){openLb(flatIdx)});
+    li.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(flatIdx)}});
+    return li;
+  }
+
+  function render(){
+    buildYearButtons();
+    host.innerHTML='';
+    flatVisible=[];
+    var q=searchEl.value.trim().toLowerCase();
+
+    if(q){
+      crumbEl.textContent='Search Results';
+      titleEl.textContent='List of Poets';
+      var matchedGroups=[];
+      EDITIONS.forEach(function(ed){
+        var hits=(ed.poets||[]).filter(function(p){
+          return p.n.toLowerCase().indexOf(q)!==-1||(p.role&&p.role.toLowerCase().indexOf(q)!==-1);
+        });
+        if(hits.length)matchedGroups.push({ed:ed,poets:hits});
+      });
+      if(!matchedGroups.length){
+        metaEl.textContent='0 matches for "'+searchEl.value.trim()+'"';
+        host.innerHTML='<div class="pt-empty"><h3>No Poets Found</h3><p>No poets matched "'+esc(searchEl.value.trim())+'" across the archive.</p><button type="button" id="ptClearBtn">Reset Search</button></div>';
+        document.getElementById('ptClearBtn').addEventListener('click',function(){searchEl.value='';render();searchEl.focus()});
+        return;
+      }
+      var totalHits=0;
+      matchedGroups.forEach(function(g){
+        totalHits+=g.poets.length;
+        var sec=document.createElement('div');sec.className='pt-group';
+        sec.innerHTML='<div class="pt-ghead"><h2>'+esc(g.ed.menu_name)+'</h2><small>'+g.poets.length+(g.poets.length===1?' Poet':' Poets')+'</small></div>';
+        var ul=document.createElement('ul');ul.className='pt-grid';
+        g.poets.forEach(function(p){
+          var idx=flatVisible.length;
+          flatVisible.push({poet:p,edLabel:g.ed.menu_name});
+          ul.appendChild(makeCard(p,g.ed.menu_name,idx));
+        });
+        sec.appendChild(ul);
+        host.appendChild(sec);
+      });
+      metaEl.textContent='Found '+totalHits+(totalHits===1?' match':' matches')+' across '+matchedGroups.length+(matchedGroups.length===1?' edition':' editions');
+      return;
+    }
+
+    var selected=activeYear==='all'?EDITIONS:EDITIONS.filter(function(e){return String(e.slug)===activeYear});
+    var totalCount=EDITIONS.reduce(function(acc,e){return acc+(e.poets?e.poets.length:0)},0);
+    if(activeYear==='all'){
+      crumbEl.textContent='All Editions';
+      titleEl.textContent='List of Poets';
+      metaEl.textContent='Showing all '+totalCount+' poet appearances across '+EDITIONS.length+' editions';
+    }else{
+      var curEd=selected[0];
+      var lbl=curEd?curEd.menu_name:activeYear;
+      crumbEl.textContent=lbl;
+      titleEl.textContent=(curEd&&curEd.title)?curEd.title:lbl;
+      var cnt=curEd&&curEd.poets?curEd.poets.length:0;
+      metaEl.textContent=lbl+' · '+cnt+(cnt===1?' Poet':' Poets');
+    }
+
+    selected.forEach(function(ed){
+      if(!ed.poets||!ed.poets.length){
+        if(activeYear!=='all'){
+          host.innerHTML='<div class="pt-empty"><h3>'+esc(ed.title||ed.menu_name)+'</h3><p>No poets are currently listed in '+esc(ed.menu_name)+'.</p><button type="button" id="ptBackAll">View All Editions</button></div>';
+          document.getElementById('ptBackAll').addEventListener('click',function(){selectYear('all')});
+        }
+        return;
+      }
+      var sec=document.createElement('div');sec.className='pt-group';
+      sec.innerHTML='<div class="pt-ghead"><h2>'+esc(ed.title||ed.menu_name)+'</h2><small>'+ed.poets.length+(ed.poets.length===1?' Poet':' Poets')+'</small></div>';
+      var ul=document.createElement('ul');ul.className='pt-grid';
+      ed.poets.forEach(function(p){
+        var idx=flatVisible.length;
+        flatVisible.push({poet:p,edLabel:ed.menu_name});
+        ul.appendChild(makeCard(p,ed.menu_name,idx));
+      });
+      sec.appendChild(ul);
+      host.appendChild(sec);
+    });
+  }
+
+  /* Lightbox */
+  var lb=document.getElementById('ptLb');
+  var lbImg=document.getElementById('lbImg');
+  var lbName=document.getElementById('lbName');
+  var lbYear=document.getElementById('lbYear');
+  var lbAlso=document.getElementById('lbAlso');
+  var cur=0;
+
+  function showLb(i){
+    if(!flatVisible.length)return;
+    cur=(i+flatVisible.length)%flatVisible.length;
+    var item=flatVisible[cur];
+    var p=item.poet;
+    lbImg.onerror=function(){if(p.l&&p.u&&this.src.indexOf(p.u)===-1){this.src=p.u;}};
+    lbImg.src=p.l||p.u||'';
+    lbImg.alt=p.n+' — '+item.edLabel;
+    lbName.textContent=p.n;
+    lbYear.textContent=(p.role?p.role+' · ':'')+item.edLabel;
+    var yrs=appearancesByKey[normKey(p.n)]||[item.edLabel];
+    lbAlso.textContent=p.bio?p.bio:(yrs.length>1?('Featured Editions: '+yrs.join(', ')):('Poet '+(cur+1)+' of '+flatVisible.length));
+  }
+  function openLb(i){
+    showLb(i);
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  document.getElementById('lbPrev').addEventListener('click',function(){showLb(cur-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){showLb(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')closeLb();
+    if(e.key==='ArrowLeft')showLb(cur-1);
+    if(e.key==='ArrowRight')showLb(cur+1);
+  });
+
+  searchEl.addEventListener('input',render);
+  render();
+
+  /* Live sync from Admin Portal MySQL database */
+  var apiBase=(window.MUSHAIRA_GALLERY_API||'').replace(/\/+$/,'');
+  fetch(apiBase+'/api/public/poets?_ts='+Date.now(),{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error();return r.json();})
+    .then(function(data){
+      if(!data||!Array.isArray(data.editions)||!data.editions.length)return;
+      EDITIONS=data.editions.map(function(ed){
+        return {
+          slug:String(ed.slug||ed.year||ed.id),
+          menu_name:ed.menu_name||('Poets '+ed.year),
+          year:ed.year,
+          title:ed.title||ed.menu_name,
+          description:ed.description||'',
+          poets:(ed.poets||[]).map(function(p){
+            return {n:p.name,u:p.photo||'',role:p.role||'',bio:p.bio||''};
+          })
+        };
+      });
+      rebuildAppearances();
+      activeYear=resolveEditionKey(urlKey);
+      render();
+      if(window.MushairaGallerySync&&window.MushairaGallerySync.syncPoetsMenu){
+        window.MushairaGallerySync.syncPoetsMenu(data.editions);
+      }
+    })
+    .catch(function(){/* Keep static fallback if server is offline */});
+})();
+</script>
+
+<!-- ===================== SEC-FOOTER ===================== -->
+<div id="sec-footer">
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <section class="about" aria-labelledby="f-about">
+        <h3 id="f-about">About Us</h3>
+        <p>India has been a great nation since ages. The reason for this is our rich culture and ethics. India is the Country which has welcomed and honoured civilizations irrespective of caste, religion and creed. Our nation is the best example of “UNITY IN DIVERSITY” for the entire world and human kind. This inherited characteristic results in acceptance of Indians in all the nations throughout the globe.</p>
+        <a class="pill" href="about-us.html">Read More</a>
+      </section>
+
+      <section class="events" aria-labelledby="f-events">
+        <h3 id="f-events">Recent Events</h3>
+        <ul>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=3">Indian Republic Day Kavi Sammelan and Mushaira 2026</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=2">ETV Urdu across 92 countries on Saturday, 2nd of March at 7:55 p.m (UAE) and 9:55 p.m (India)</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=1">DUBAI – To celebrate the Indian Republic Day…</a></li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="f-contact">
+        <h3 id="f-contact">Contact Details</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.500 2.200v.2L12 12.600l7.500-5.200v-.2zM4 9.800V17h16V9.800l-8 5.500z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg><span>Dubai, UAE</span></li>
+        </ul>
+      </section>
+
+      <section class="news" aria-labelledby="f-news">
+        <h3 id="f-news">Newsletter</h3>
+        <p>Stay connected with our latest news.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'">
+          <input type="email" placeholder="Your Email Address" aria-label="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="rule"><div class="wrap">
+    <div class="social">
+      <a href="https://www.facebook.com/irdksm/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.500 21v-7.500h2.600l.4-3h-3V8.600c0-.9.300-1.500 1.500-1.500h1.600V4.400c-.3 0-1.200-.1-2.300-.1-2.300 0-3.800 1.400-3.800 3.900v2.300H8V13.500h2.500V21z"/></svg></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900a3.100 3.100 0 1 1 0-6.200 3.100 3.100 0 0 1 0 6.200zM17.200 6a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM12 3c-2.400 0-2.700 0-3.700.1-1 0-1.600.2-2.200.4a4.400 4.400 0 0 0-1.600 1 4.400 4.400 0 0 0-1 1.600c-.2.600-.4 1.200-.4 2.200C3 9.300 3 9.600 3 12s0 2.700.1 3.700c0 1 .2 1.600.4 2.200.2.600.5 1.100 1 1.600s1 .8 1.600 1c.6.200 1.200.4 2.200.4 1 .1 1.300.1 3.700.1s2.700 0 3.700-.1c1 0 1.600-.2 2.200-.4a4.400 4.400 0 0 0 1.600-1 4.400 4.400 0 0 0 1-1.600c.2-.6.400-1.200.4-2.200.1-1 .1-1.300.1-3.700s0-2.700-.1-3.700c0-1-.2-1.600-.4-2.200a4.400 4.400 0 0 0-1-1.600 4.400 4.400 0 0 0-1.600-1c-.6-.2-1.200-.4-2.200-.4C14.700 3 14.400 3 12 3zm0 1.600c2.400 0 2.600 0 3.600.1.900 0 1.400.2 1.700.3.400.2.700.4 1 .7.300.3.500.6.700 1 .1.300.3.800.3 1.700.1 1 .1 1.200.1 3.600s0 2.600-.1 3.600c0 .9-.2 1.400-.3 1.700-.2.400-.4.700-.7 1-.3.300-.6.500-1 .7-.3.100-.8.300-1.700.3-1 .1-1.200.1-3.600.1s-2.600 0-3.600-.1c-.9 0-1.400-.2-1.700-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.700-.1-1-.1-1.200-.1-3.600s0-2.600.1-3.600c0-.9.2-1.400.3-1.700.2-.4.400-.7.700-1 .3-.3.600-.5 1-.7.3-.1.800-.3 1.700-.3 1-.1 1.200-.1 3.600-.1z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5.200 9h3v10h-3zM6.700 4.300a1.800 1.800 0 1 1 0 3.600 1.800 1.800 0 0 1 0-3.600zM10.200 9h2.900v1.400c.4-.8 1.400-1.600 3-1.600 3.100 0 3.700 2 3.700 4.700V19h-3v-5c0-1.200 0-2.700-1.700-2.700s-1.900 1.300-1.900 2.600V19h-3z"/></svg></a>
+    </div>
+
+    <div class="bottom">
+      <span>© Copyright <span id="yr">2026</span>. Mushairah Kavisammelan in Dubai. Developed with <span style="color: #e25555;">♥</span> by <a href="https://infobahn.ae/" target="_blank" rel="noopener noreferrer">Infobahn </a>.</span>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About</a></li>
+        <li><a href="poets.html" aria-current="page">Poets</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="memories.html">Memories</a></li>
+        <li><a href="our-sponsors.html">Sponsor</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+    </div>
+  </div></div>
+
+  <button class="top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <svg class="flag" viewBox="0 -45 1440 215" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="ftr-sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ff9933"/><stop offset="1" stop-color="#d9700f"/></linearGradient>
+      <linearGradient id="ftr-wh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient>
+      <linearGradient id="ftr-gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c9b12"/><stop offset=".5" stop-color="#138808"/><stop offset="1" stop-color="#0b5a05"/></linearGradient>
+    </defs>
+    <g fill="none" stroke-linecap="butt">
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-sf)" stroke-width="30"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-wh)" stroke-width="30" transform="translate(0,28)"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-gr)" stroke-width="30" transform="translate(0,56)"/>
+    </g>
+    <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30 L1470 260 L-30 260Z" fill="#fff" transform="translate(0,70)"/>
+  </svg>
+</footer>
+</div>
+<script>
+(function(){
+document.getElementById('yr').textContent=new Date().getFullYear()
+})();
+</script>
+<script src="gallery-sync.js"></script>
+</body>
+</html>

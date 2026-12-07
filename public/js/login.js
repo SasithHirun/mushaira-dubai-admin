@@ -25,7 +25,7 @@
   // Redirect immediately if already signed in
   fetch('/api/auth/me', { credentials: 'same-origin' })
     .then((r) => {
-      if (r.ok) window.location.replace('/');
+      if (r.ok) window.location.replace('/admin');
     })
     .catch(() => {});
 
@@ -60,7 +60,7 @@
         label.textContent = prevText;
         return;
       }
-      window.location.replace('/');
+      window.location.replace('/admin');
     } catch (err) {
       showError('Unable to reach the server right now. Please try again in a moment.');
       btn.disabled = false;

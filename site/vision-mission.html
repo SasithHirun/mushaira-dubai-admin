@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vision &amp; Mission | Mushaira &amp; Kavi Sammelan Dubai</title>
+<meta name="description" content="The vision and mission behind the Indian Republic Day Kavi Sammelan and Mushaira, Dubai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Global reset only. Every block below is scoped to its own #sec-* wrapper. */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--font-sans:'Inter',"Segoe UI",system-ui,sans-serif;--font-display:"Playfair Display",Georgia,serif;--font-nav:'Poppins','Inter',system-ui,sans-serif}
+body{font-family:var(--font-sans);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== sec-header ===== */
+#sec-header{--navy:#0f1f3d;--orange:#f26a1b;--green:#0b6b2f;--line:#d9dee8}
+#sec-header{font-family:var(--font-nav);background:#fff;color:#13244a;overflow:visible}
+#sec-header a{text-decoration:none;color:inherit}
+#sec-header .topbar{background:var(--navy);color:#fff;font-size:14px;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:10}
+#sec-header .topbar .l,#sec-header .topbar .r{display:flex;align-items:center;gap:22px}
+#sec-header .topbar .sep{width:1px;height:16px;background:#ffffff40}
+#sec-header .topbar svg{width:16px;height:16px;fill:#fff;vertical-align:middle;margin-right:8px}
+#sec-header .topbar .soc{display:flex;align-items:center;gap:16px}
+#sec-header .topbar .soc a{display:inline-flex;align-items:center;justify-content:center;transition:transform .2s,opacity .2s;line-height:1}
+#sec-header .topbar .soc a:hover{transform:translateY(-2px);opacity:.8}
+#sec-header .topbar .soc img{width:18px;height:18px;object-fit:contain;display:block}
+#sec-header .donate{background:var(--orange);color:#fff;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px;border-radius:22px;padding:8px 24px;transition:transform .2s,filter .2s}
+#sec-header .donate:hover{transform:translateY(-1px);filter:brightness(1.05)}
+#sec-header header{background:#fff;height:108px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,8%,134px);position:relative;z-index:20;box-shadow:0 2px 10px #0000000d}
+#sec-header .logo{position:absolute;left:clamp(16px,8%,134px);top:0;background:#fff0;border-radius:0 0 90px 90px;padding:10px 48px 14px 0;height:132px;display:flex;align-items:center}
+#sec-header .logo img{width:162px;height:auto;display:block}
+#sec-header nav{margin-left:auto;display:flex;align-items:center;gap:34px;font-weight:600;font-size:16px;color:#1b2a4a}
+#sec-header nav a{position:relative;padding:8px 0;transition:color .2s}
+#sec-header nav a.active{color:var(--navy)}
+#sec-header nav a.active::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--orange);border-radius:2px}
+#sec-header nav .dd::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px}
+#sec-header .menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:42px;height:42px;padding:10px 8px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer;z-index:105;transition:background .2s}
+#sec-header .menu-toggle:hover{background:#e2e8f0}
+#sec-header .menu-toggle .bar{width:100%;height:2.5px;background-color:var(--navy);border-radius:2px;transition:transform .3s ease,opacity .3s ease}
+#sec-header .menu-toggle.open .bar:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#sec-header .menu-toggle.open .bar:nth-child(2){opacity:0}
+#sec-header .menu-toggle.open .bar:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media (max-width:1300px){#sec-header nav{gap:20px;font-size:14.5px}}
+@media (max-width:1024px){#sec-header .topbar{padding:0 20px}
+#sec-header header{height:84px;padding:0 20px}
+#sec-header .logo{position:static;height:auto;padding:0}
+#sec-header .logo img{width:140px}
+#sec-header .menu-toggle{display:flex}
+#sec-header nav{
+    position:fixed;top:84px;left:0;right:0;bottom:0;
+    background:rgba(255,255,255,.98);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    flex-direction:column;align-items:stretch;padding:24px 20px 48px;gap:0;overflow-y:auto;
+    transform:translateX(100%);opacity:0;visibility:hidden;
+    transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .32s ease,visibility .32s;
+    z-index:99;box-shadow:0 20px 40px rgba(0,0,0,.15);
+  }
+#sec-header nav.open{transform:translateX(0);opacity:1;visibility:visible}
+#sec-header nav a{font-size:16.5px;font-weight:600;color:#13244a;padding:14px 6px;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;justify-content:space-between}
+#sec-header nav a.active{color:var(--orange)}
+#sec-header nav a.active::after{display:none}}
+@media (max-width:768px){#sec-header .topbar{height:auto;padding:8px 16px}
+#sec-header .topbar .l .hide{display:none}
+#sec-header .topbar .sep{display:none}
+#sec-header .topbar .l,#sec-header .topbar .r{gap:12px}
+#sec-header .donate{padding:6px 18px;font-size:13px}
+#sec-header header{height:72px;padding:0 16px}
+#sec-header nav{top:72px}
+#sec-header .logo img{width:130px}}
+@media (max-width:480px){#sec-header .topbar{flex-direction:column;gap:8px;text-align:center}
+#sec-header .topbar .l,#sec-header .topbar .r{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){#sec-header nav{transition:none}}
+/* dropdown */
+#sec-header .has-sub{position:relative;display:flex;align-items:center}
+#sec-header .has-sub>a.current{color:var(--orange)}
+#sec-header .sub-toggle{display:none}
+#sec-header .sub{list-style:none;position:absolute;left:-18px;top:calc(100% + 10px);min-width:250px;background:#fff;border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(15,31,61,.18),0 2px 6px rgba(15,31,61,.08);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;z-index:60}
+#sec-header .sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+#sec-header .sub::after{content:"";position:absolute;left:34px;top:-6px;width:12px;height:12px;background:#fff;transform:rotate(45deg)}
+#sec-header .has-sub:hover .sub,#sec-header .has-sub:focus-within .sub,#sec-header .has-sub.open .sub{opacity:1;visibility:visible;transform:none}
+#sec-header .sub a{display:block;padding:11px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#1b2a4a;white-space:nowrap}
+#sec-header .sub a:hover,#sec-header .sub a[aria-current="page"]{background:#fff3e8;color:var(--orange)}
+#sec-header .sub.mega{left:50%;transform:translate(-50%,8px);width:min(540px,calc(100vw - 32px));display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px;padding:14px}
+#sec-header .sub.mega::after{left:50%;margin-left:-6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:translate(-50%,0)}
+#sec-header .sub.mega .sub-head{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:4px 10px 10px;margin-bottom:6px;border-bottom:1px solid #eef1f6;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#64708a}
+#sec-header .sub.mega .sub-head a{display:inline;padding:0;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:none;color:var(--orange)}
+#sec-header .sub.mega .sub-head a:hover{background:none;text-decoration:underline}
+#sec-header .sub.mega a{padding:8px 11px;font-size:14px}
+@media (max-width:1024px){
+#sec-header .has-sub{flex-wrap:wrap;align-items:stretch;border-bottom:1px solid #f1f5f9}
+#sec-header .has-sub>a{flex:1;border-bottom:0}
+#sec-header .has-sub>a.dd::after{display:none}
+#sec-header .sub-toggle{display:flex;align-items:center;justify-content:center;width:52px;border:0;background:none;cursor:pointer}
+#sec-header .sub-toggle::before{content:"";width:8px;height:8px;border-right:2px solid #13244a;border-bottom:2px solid #13244a;transform:rotate(45deg);transition:transform .2s}
+#sec-header .has-sub.open .sub-toggle::before{transform:rotate(-135deg)}
+#sec-header .sub{position:static;flex-basis:100%;min-width:0;box-shadow:none;background:#f8fafc;border-radius:10px;padding:0 6px;margin:0;opacity:1;visibility:visible;transform:none;max-height:0;overflow:hidden;transition:max-height .3s ease}
+#sec-header .sub::before,#sec-header .sub::after{display:none}
+#sec-header .has-sub.open .sub{max-height:260px;padding:6px;margin-bottom:8px}
+#sec-header .sub a{border-bottom:0;font-size:15.5px;padding:12px}
+#sec-header .sub.mega{left:auto;transform:none;width:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:2px 6px}
+#sec-header .has-sub:hover .sub.mega,#sec-header .has-sub:focus-within .sub.mega,#sec-header .has-sub.open .sub.mega{transform:none}
+#sec-header .has-sub.open .sub.mega{max-height:560px;padding:8px;margin-bottom:8px}
+#sec-header .sub.mega .sub-head{padding:6px 8px 8px}
+}
+
+/* ===== sec-page ===== */
+#sec-page{--navy:#0f1b3d;--orange:#f26a1b;--orange2:#e8690b;--green:#0f6a17;--muted:#4d536b;--serif:var(--font-display);--sans:var(--font-sans);font-family:var(--sans);color:var(--navy);background:#fff}
+#sec-page :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+#sec-page .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+#sec-page .ph{position:relative;overflow:hidden;isolation:isolate;color:#fff;min-height:360px;padding:48px 0;display:flex;align-items:center;background:radial-gradient(40% 90% at 88% 40%,rgba(242,106,27,.3),transparent 70%),radial-gradient(30% 60% at 10% 100%,rgba(19,136,8,.25),transparent 70%),linear-gradient(105deg,#080f2b,#0f1b45 60%,#16275e)}
+#sec-page .ph .wrap{width:100%}
+#sec-page .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#ff9933 33.3%,#fff 33.3% 66.6%,#138808 66.6%)}
+#sec-page .crumbs{font-size:14px;color:#c6cbe6}
+#sec-page .crumbs a{color:#fff;text-decoration:none}
+#sec-page .crumbs a:hover{text-decoration:underline}
+#sec-page .crumbs i{font-style:normal;margin:0 9px;opacity:.55}
+#sec-page .ph h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5vw,58px);line-height:1.1;margin-top:14px}
+#sec-page .ph h1 em{font-style:italic;color:#ffb35c}
+#sec-page .lede{margin-top:16px;max-width:40em;font-size:18px;line-height:1.65;color:#d4d8ee}
+#sec-page .tabs{background:#fff;border-bottom:1px solid #eee3d8}
+#sec-page .tabs ul{list-style:none;display:flex;gap:10px;overflow-x:auto;padding:14px 0;scrollbar-width:none}
+#sec-page .tabs ul::-webkit-scrollbar{display:none}
+#sec-page .tabs a{display:block;white-space:nowrap;padding:10px 20px;border-radius:999px;background:#f5f1ec;color:#2a2f45;text-decoration:none;font-weight:600;font-size:14.5px;transition:background .2s}
+#sec-page .tabs a:hover{background:#ffe9d3}
+#sec-page .tabs a[aria-current="page"]{background:linear-gradient(180deg,#16294f,#0b1a38);color:#fff}
+#sec-page .sec{padding:64px 0}
+#sec-page .alt{background:linear-gradient(180deg,#fdfaf6,#fbf3ea)}
+#sec-page h2{font-family:var(--sans);font-weight:800;font-size:clamp(28px,3.3vw,40px);line-height:1.18;letter-spacing:-.015em}
+#sec-page h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:12px;background:linear-gradient(90deg,#ff9933 50%,#138808 50%)}
+#sec-page h3{font-size:20px;font-weight:700;line-height:1.3}
+#sec-page .prose p{margin-top:18px;font-size:17px;line-height:1.85;color:#2f354e;max-width:46em}
+#sec-page .prose h2+p{margin-top:24px}
+#sec-page .two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+#sec-page .frame{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,#16275e,#0f1b45 60%,#f26a1b);box-shadow:0 18px 40px rgba(60,40,20,.22);display:grid;place-items:center}
+#sec-page .frame .wm{color:rgba(255,255,255,.85);font:600 clamp(22px,3vw,34px) var(--serif);text-align:center;padding:20px}
+#sec-page .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#sec-page .pull{margin-top:32px;border-left:4px solid var(--orange);padding:4px 0 4px 24px;font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.4vw,28px);line-height:1.5;color:var(--navy);max-width:34em}
+#sec-page .pull small{display:block;margin-top:10px;font:600 13px var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--orange2)}
+#sec-page .band{color:#fff;padding:46px 0;background:radial-gradient(40% 120% at 50% 0%,rgba(60,170,60,.5),transparent 70%),linear-gradient(90deg,#0a4d12,#127a1f 50%,#0a4d12)}
+#sec-page .band ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+#sec-page .band b{display:block;font-size:clamp(34px,4.2vw,50px);font-weight:800;line-height:1.1}
+#sec-page .band span{font-size:14.5px;color:#e8f5e8}
+#sec-page .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px;list-style:none}
+#sec-page .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:34px;list-style:none}
+#sec-page .card{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:16px;background:linear-gradient(180deg,#fff,#faf6f1);box-shadow:0 10px 28px rgba(90,70,40,.13),0 1px 3px rgba(90,70,40,.08);color:inherit;text-decoration:none}
+#sec-page a.card{transition:transform .25s,box-shadow .25s}
+#sec-page a.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(90,70,40,.2)}
+#sec-page .card p{font-size:15.5px;line-height:1.7;color:var(--muted)}
+#sec-page .ico{width:50px;height:50px;border-radius:12px;display:grid;place-items:center;background:var(--orange);margin-bottom:6px}
+#sec-page .ico.g{background:var(--green)}
+#sec-page .ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#sec-page .more{margin-top:auto;padding-top:6px;color:var(--green);font-weight:700;font-size:14.5px}
+#sec-page .person{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:start}
+#sec-page .portrait{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#e7d3bd,#9e8062);box-shadow:0 18px 40px rgba(60,40,20,.25)}
+#sec-page .portrait svg{position:absolute;left:50%;bottom:-6%;width:70%;transform:translateX(-50%);fill:rgba(255,255,255,.5)}
+#sec-page .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#sec-page .role{margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange2)}
+#sec-page .person h2{margin-top:6px}
+#sec-page .contact{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#sec-page .contact a{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;background:#fff;box-shadow:0 4px 14px rgba(90,70,40,.15);color:var(--navy);text-decoration:none;font-weight:600;font-size:14.5px}
+#sec-page .contact a:hover{background:#ffe9d3}
+#sec-page .contact svg{width:18px;height:18px;fill:var(--orange)}
+#sec-page .msg{position:relative}
+#sec-page .msg .qm{font:700 140px/0.7 Georgia,serif;color:#f7a23a;height:64px;user-select:none}
+#sec-page .sign{margin-top:30px;padding-top:20px;border-top:1px solid #eadfd2}
+#sec-page .sign b{display:block;font-family:var(--serif);font-size:26px;font-style:italic}
+#sec-page .sign span{font-size:14px;font-weight:600;color:var(--orange2);letter-spacing:.08em;text-transform:uppercase}
+/* Executive Vision & Mission Architectural Layout */
+#sec-page .vm-sec{background:#f7f6f3;padding:72px 0}
+#sec-page .vm-stack{display:flex;flex-direction:column;gap:28px}
+#sec-page .vm-panel{display:grid;grid-template-columns:330px 1fr;background:#fff;border:1px solid #e4e6ec;border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(15,27,61,.05)}
+
+#sec-page .vm-aside{position:relative;padding:42px 36px;background:#0e1b3d;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+#sec-page .vm-aside::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--orange)}
+#sec-page .vm-panel.is-mission .vm-aside{background:#0d2c22}
+#sec-page .vm-panel.is-mission .vm-aside::before{background:#18863d}
+
+#sec-page .vm-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#ffb47a}
+#sec-page .vm-panel.is-mission .vm-eyebrow{color:#7cdba0}
+#sec-page .vm-eyebrow svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#sec-page .vm-aside h2{margin-top:14px;font-family:var(--sans);font-size:clamp(28px,3vw,34px);font-weight:800;color:#fff;line-height:1.18;letter-spacing:-.015em}
+#sec-page .vm-aside h2::after{content:"";display:block;width:40px;height:2px;margin-top:16px;background:rgba(255,255,255,.3);border-radius:2px}
+#sec-page .vm-summary{font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.6;color:rgba(255,255,255,.78);padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+
+#sec-page .vm-body{padding:44px 52px;display:flex;flex-direction:column;justify-content:center}
+#sec-page .vm-body p{font-size:16.5px;line-height:1.85;color:#2c3448;max-width:64ch}
+#sec-page .vm-body p+p{margin-top:20px}
+
+/* Architectural Principles Grid ("What we stand for") */
+#sec-page .pillars-sec{background:#fff;padding:72px 0;border-top:1px solid #eceef2}
+#sec-page .pillars-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+#sec-page .pillars-kicker{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange2);margin-bottom:10px}
+#sec-page .pillars-head p.lead{font-size:16px;line-height:1.7;color:#525b70;max-width:34em}
+
+#sec-page .pillars{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e4e6ec;border:1px solid #e4e6ec;border-radius:12px;overflow:hidden}
+#sec-page .pillars li{position:relative;background:#fff;padding:34px 32px;display:flex;flex-direction:column;gap:12px;transition:background .2s ease}
+#sec-page .pillars li::before{content:"";position:absolute;left:0;right:0;top:0;height:2.5px;background:var(--orange);opacity:0;transition:opacity .2s ease}
+#sec-page .pillars li:nth-child(even)::before{background:var(--green)}
+#sec-page .pillars li:hover{background:#fbfaf7}
+#sec-page .pillars li:hover::before{opacity:1}
+#sec-page .pillars .p-num{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--orange2)}
+#sec-page .pillars li:nth-child(even) .p-num{color:var(--green)}
+#sec-page .pillars .p-num::after{content:"";width:22px;height:1.5px;background:currentColor;opacity:.45}
+#sec-page .pillars h3{font-family:var(--sans);font-size:18.5px;font-weight:700;color:var(--navy);line-height:1.3;letter-spacing:-.01em}
+#sec-page .pillars p{font-size:15px;line-height:1.7;color:#4f586d}
+
+@media (max-width:960px){
+  #sec-page .vm-panel{grid-template-columns:1fr}
+  #sec-page .vm-aside{padding:32px 28px;gap:18px}
+  #sec-page .vm-body{padding:32px 28px}
+  #sec-page .pillars{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  #sec-page .vm-sec,#sec-page .pillars-sec{padding:48px 0}
+  #sec-page .vm-aside,#sec-page .vm-body{padding:26px 22px}
+  #sec-page .pillars{grid-template-columns:1fr}
+  #sec-page .pillars li{padding:26px 22px}
+}
+#sec-page .cta{position:relative;overflow:hidden;isolation:isolate;text-align:center;padding:60px 24px;background:radial-gradient(22% 55% at 10% 22%,rgba(255,236,170,.9),transparent 70%),linear-gradient(90deg,#f7ae2c,#f69a1c 55%,#f4a05a)}
+#sec-page .cta h2{font-family:var(--serif);font-style:italic;color:#10162f}
+#sec-page .cta h2::after{margin-left:auto;margin-right:auto}
+#sec-page .cta p{margin:18px auto 0;max-width:38em;font-size:17px;font-weight:500;line-height:1.6;color:#2a2418}
+#sec-page .cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+#sec-page .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:14px;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .2s}
+#sec-page .btn:hover{transform:translateY(-2px)}
+#sec-page .btn.w{background:#fff;color:var(--orange2);box-shadow:0 10px 22px rgba(160,70,0,.28)}
+#sec-page .btn.d{background:#10162f;color:#fff}
+@media (max-width:900px){
+#sec-page .two,#sec-page .person,#sec-page .vm,#sec-page .grid3,#sec-page .grid2,#sec-page .goals{grid-template-columns:1fr}
+#sec-page .person{gap:32px}#sec-page .portrait{max-width:300px}
+#sec-page .band ul{grid-template-columns:repeat(2,1fr);gap:28px 12px}
+#sec-page .sec{padding:48px 0}#sec-page .ph{min-height:260px;padding:40px 0}
+}
+@media (prefers-reduced-motion:reduce){#sec-page a.card,#sec-page .btn,#sec-page .tabs a,#sec-page .pillars li,#sec-page .pillars li::before{transition:none}}
+
+/* ===== sec-footer ===== */
+#sec-footer{--bg:#222;--orange:#f26d0f;--orange2:#e85d04;--text:#e9e9e9;--sans:var(--font-sans)}
+#sec-footer{font-family:var(--sans);background:#fff}
+#sec-footer :focus-visible{outline:3px solid #ffb27a;outline-offset:3px}
+#sec-footer footer{position:relative;background:var(--bg);color:var(--text);border-top:2px solid #6b3a12}
+#sec-footer .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,3.5vw,44px)}
+#sec-footer .cols{display:grid;grid-template-columns:1.2fr 1.1fr .95fr .8fr;gap:clamp(24px,4vw,56px);padding-top:38px;padding-bottom:30px}
+#sec-footer h3{font-size:21px;font-weight:700;color:#fff;margin-bottom:16px}
+#sec-footer .about p{font-size:13.5px;line-height:1.85;color:#e2e2e2;max-width:26em}
+#sec-footer .pill{display:inline-block;background:linear-gradient(180deg,#ff7e1d,var(--orange2));color:#fff;font-weight:700;font-size:13px;text-decoration:none;padding:8px 18px;border-radius:8px;box-shadow:0 4px 10px rgba(232,93,4,.35);transition:transform .2s}
+#sec-footer .pill:hover{transform:translateY(-2px)}
+#sec-footer .about .pill{margin-top:14px}
+#sec-footer .events ul{list-style:none;display:grid;gap:14px}
+#sec-footer .events li{position:relative;padding-left:24px;font-size:14px;line-height:1.55}
+#sec-footer .events li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg)}
+#sec-footer .events a{color:var(--text);text-decoration:none}
+#sec-footer .events a:hover{color:#fff;text-decoration:underline}
+#sec-footer .contact ul{list-style:none;display:grid;gap:17px}
+#sec-footer .contact li{display:flex;align-items:center;gap:14px;font-size:14px}
+#sec-footer .contact svg{width:22px;height:22px;flex:none;fill:var(--orange)}
+#sec-footer .contact a{color:var(--text);text-decoration:none}
+#sec-footer .contact a:hover{text-decoration:underline}
+#sec-footer .news p{font-size:14px;margin-bottom:10px}
+#sec-footer .news form{display:grid;gap:12px;justify-items:end}
+#sec-footer .news input{width:100%;padding:13px 16px;border:0;border-radius:10px;font:15px var(--sans);background:#fff;color:#222}
+#sec-footer .news input::placeholder{color:#9aa0a6}
+#sec-footer .news button{border:0;cursor:pointer;font:700 15px var(--sans);color:#fff;padding:12px 30px;border-radius:999px;background:linear-gradient(180deg,#ff7e1d,var(--orange2));box-shadow:0 5px 12px rgba(232,93,4,.35)}
+#sec-footer .rule{border-top:1px solid #444}
+#sec-footer .social{display:flex;justify-content:flex-end;gap:14px;padding-top:12px}
+#sec-footer .social a{width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#1170d8,#0a58b5);display:grid;place-items:center;transition:transform .2s}
+#sec-footer .social a:hover{transform:translateY(-3px)}
+#sec-footer .social svg{width:21px;height:21px;fill:#fff}
+#sec-footer .bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 0 26px;font-size:13.5px}
+#sec-footer .bottom .heart{color:#ff3b1d}
+#sec-footer .links{list-style:none;display:flex;flex-wrap:wrap;margin-right:76px}
+#sec-footer .links li+li::before{content:"|";color:#888;margin:0 12px}
+#sec-footer .links a{color:#fff;text-decoration:none;font-weight:500}
+#sec-footer .links a:hover{color:#ffb27a}
+#sec-footer .top{position:absolute;right:clamp(14px,3vw,44px);bottom:52px;z-index:3;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:linear-gradient(180deg,#ff8a2b,var(--orange2));box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#sec-footer .top svg{width:22px;height:22px;stroke:#fff;stroke-width:3;fill:none}
+#sec-footer .flag{display:block;width:100%;height:clamp(90px,12vw,170px);margin-top:-6px}
+@media (max-width:980px){#sec-footer .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#sec-footer .cols{grid-template-columns:1fr}
+#sec-footer .social{justify-content:center}
+#sec-footer .bottom{flex-direction:column;align-items:flex-start}
+#sec-footer .links{margin-right:0}
+#sec-footer .links li+li::before{margin:0 8px}
+#sec-footer .top{bottom:auto;top:-27px}
+#sec-footer .news form{justify-items:stretch}
+#sec-footer .news button{justify-self:end}}
+@media (prefers-reduced-motion:reduce){#sec-footer .pill,#sec-footer .social a{transition:none}
+html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- ===================== SEC-HEADER ===================== -->
+<div id="sec-header">
+<!-- ============ TOP BAR ============ -->
+<div class="topbar" id="top">
+  <div class="l">
+    <span><svg viewBox="0 0 24 24"><path d="M3 5h18v2l-9 6-9-6V5zm0 4.5l9 6 9-6V19H3V9.5z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></span>
+    <i class="sep hide"></i>
+    <span class="hide"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.72 11.72 0 0 0 3.67.59 1 1 0 0 1 1 1v3.5a1 1 0 0 1-1 1A16 16 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.72 11.72 0 0 0 .59 3.67 1 1 0 0 1-.24 1.02l-2.23 2.1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></span>
+  </div>
+  <div class="r">
+    <span class="soc">
+      <a href="https://www.facebook.com/irdksm/" target="_blank" rel="noopener" aria-label="Facebook"><img src="Sponsors/Social/facebook-app-symbol.png" alt="Facebook" /></a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><img src="Sponsors/Social/twitter.png" alt="Twitter" /></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" target="_blank" rel="noopener" aria-label="YouTube"><img src="Sponsors/Social/youtube.png" alt="YouTube" /></a>
+    </span>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <a class="logo" href="index.html" aria-label="Mushaira home"><img src="Logo.png" alt="Mushaira – Kavisammelan Dubai"></a>
+
+  <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <div class="has-sub">
+      <a class="dd current" href="about-us.html" aria-haspopup="true">About Us</a>
+      <button type="button" class="sub-toggle" aria-label="Show About Us pages" aria-expanded="false"></button>
+      <ul class="sub">
+        <li><a href="organizing-committee.html">Organizing Committee</a></li>
+        <li><a href="chairman-message.html">Chairman Message</a></li>
+        <li><a href="vision-mission.html" aria-current="page">Vision &amp; Mission</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd" href="poets.html" aria-haspopup="true">List of Poets</a>
+      <button type="button" class="sub-toggle" aria-label="Show Poets by year" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Poets by Year (2003–2026)</span><a href="poets.html?year=all">All Editions &rarr;</a></li>
+        <li><a href="poets.html?year=2026">Poets 2026</a></li>
+        <li><a href="poets.html?year=2025">Poets 2025</a></li>
+        <li><a href="poets.html?year=2022">Poets 2022</a></li>
+        <li><a href="poets.html?year=2019">Poets 2019</a></li>
+        <li><a href="poets.html?year=2018">Poets 2018</a></li>
+        <li><a href="poets.html?year=2017">Poets 2017</a></li>
+        <li><a href="poets.html?year=2016">Poets 2016</a></li>
+        <li><a href="poets.html?year=2015">Poets 2015</a></li>
+        <li><a href="poets.html?year=2014">Poets 2014</a></li>
+        <li><a href="poets.html?year=2013">Poets 2013</a></li>
+        <li><a href="poets.html?year=2012">Poets 2012</a></li>
+        <li><a href="poets.html?year=2011">Poets 2011</a></li>
+        <li><a href="poets.html?year=2010">Poets 2010</a></li>
+        <li><a href="poets.html?year=2009">Poets 2009</a></li>
+        <li><a href="poets.html?year=2008">Poets 2008</a></li>
+        <li><a href="poets.html?year=2007">Poets 2007</a></li>
+        <li><a href="poets.html?year=2006">Poets 2006</a></li>
+        <li><a href="poets.html?year=2005">Poets 2005</a></li>
+        <li><a href="poets.html?year=2004">Poets 2004</a></li>
+        <li><a href="poets.html?year=2003">Poets 2003</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a class="dd" href="gallery.html" aria-haspopup="true">Gallery</a>
+      <button type="button" class="sub-toggle" aria-label="Show Gallery years" aria-expanded="false"></button>
+      <ul class="sub mega">
+        <li class="sub-head"><span>Photo Gallery by Year</span><a href="gallery.html">All Photos &rarr;</a></li>
+        <li><a href="gallery.html?year=2021">Gallery 2021</a></li>
+        <li><a href="gallery.html?year=2018">Gallery 2018</a></li>
+        <li><a href="gallery.html?year=2017">Gallery 2017</a></li>
+        <li><a href="gallery.html?year=2016">Gallery 2016</a></li>
+        <li><a href="gallery.html?year=2015">Gallery 2015</a></li>
+        <li><a href="gallery.html?year=2014">Gallery 2014</a></li>
+        <li><a href="gallery.html?year=2013">Gallery 2013</a></li>
+        <li><a href="gallery.html?year=2012">Gallery 2012</a></li>
+        <li><a href="gallery.html?year=2011">Gallery 2011</a></li>
+        <li><a href="gallery.html?year=2010">Gallery 2010</a></li>
+        <li><a href="gallery.html?year=2009">Gallery 2009</a></li>
+        <li><a href="gallery.html?year=2008">Gallery 2008</a></li>
+        <li><a href="gallery.html?year=2007">Gallery 2007</a></li>
+        <li><a href="gallery.html?year=2006">Gallery 2006</a></li>
+        <li><a href="gallery.html?year=2005">Gallery 2005</a></li>
+        <li><a href="gallery.html?year=2004">Gallery 2004</a></li>
+        <li><a href="gallery.html?year=2003">Gallery 2003</a></li>
+      </ul>
+    </div>
+    <a href="our-sponsors.html">Our Sponsor</a>
+    <a href="memories.html">Memories</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact-us.html">Contact Us</a>
+  </nav>
+</header>
+</div>
+<script>
+(function(){
+
+(function() {
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function() {
+    var isOpen = nav.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (window.innerWidth <= 1024) {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+})();
+
+})();
+</script>
+<script>
+(function(){
+document.querySelectorAll('#sec-header .sub-toggle').forEach(function(b){
+  b.addEventListener('click',function(){var li=b.parentNode,o=li.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('#sec-header .has-sub.open').forEach(function(li){li.classList.remove('open')})}});
+})();
+</script>
+
+<!-- ===================== SEC-PAGE ===================== -->
+<div id="sec-page">
+<main>
+<div class="ph"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a><i>/</i><a href="about-us.html">About Us</a><i>/</i><span aria-current="page">Vision &amp; Mission</span></div>
+  <h1>Vision &amp; Mission</h1>
+  <p class="lede">Why we celebrate Republic Day with poetry, and what we work towards every year.</p>
+</div></div>
+<nav class="tabs" aria-label="About Us pages"><div class="wrap"><ul><li><a href="about-us.html">About Us</a></li><li><a href="organizing-committee.html">Organizing Committee</a></li><li><a href="chairman-message.html">Chairman Message</a></li><li><a href="vision-mission.html" aria-current="page">Vision &amp; Mission</a></li></ul></div></nav>
+
+<section class="vm-sec" aria-label="Vision and Mission"><div class="wrap vm-stack">
+  <article class="vm-panel" aria-labelledby="vm1">
+    <div class="vm-aside">
+      <div>
+        <span class="vm-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>01 &mdash; Vision</span>
+        <h2 id="vm1">Our Vision</h2>
+      </div>
+      <p class="vm-summary">Celebrating India’s Republic Day overseas through the unifying power of live Urdu and Hindi poetry.</p>
+    </div>
+    <div class="vm-body">
+      <p>Poetry is that genre of literature which cascades down to the inner core of the heart effortlessly and is capable of bringing about sea changes in the human psyche. Poetry is at its best when recited live before an audience; that is why Mushaira and Kavi Sammelan together were chosen to be organized annually, and that too on the eve of 26th January, the Republic Day of India, when the constitution was adopted, whose preamble itself envisages secular credentials, inter alia.</p>
+      <p>The bottom line of organizing such an event is simply to promote the cause of Urdu and Hindi languages overseas, to bring people together irrespective of caste, creed and religion, imbued with nationalism, secularism, harmony and peace, as well as to present glimpses of Indian ethos the world over through the extensive coverage imparted by electronic media.</p>
+    </div>
+  </article>
+
+  <article class="vm-panel is-mission" aria-labelledby="vm-mission">
+    <div class="vm-aside">
+      <div>
+        <span class="vm-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>02 &mdash; Mission</span>
+        <h2 id="vm-mission">Our Mission</h2>
+      </div>
+      <p class="vm-summary">Elevating Urdu and Hindi on the international stage and inspiring peace, harmony, and brotherhood.</p>
+    </div>
+    <div class="vm-body">
+      <p>Despite teething troubles it has come a long way, and the missionary zeal of the people associated with the event has succeeded to a great extent, if not to the hilt. The auditorium, full to capacity and decked with flowers and flags, epitomizes Indian unity in diversity. Poets getting an enthusiastic encore from the audience is the testimony of the immense pleasure they derive. Spell-bound and enthralled by Urdu and Hindi couplets, people remember it for the rest of the year and look forward to coming again in the context of 26th January.</p>
+      <p>The sole motivation behind the event is to give a fillip to Urdu and Hindi languages at the international level and to enthuse people with feelings of peace and sanity, love and brotherhood. The purpose is being served massively because of the overwhelming support from the international community, particularly from the Gulf, as a result of which, in the pantheon of Mushaira and Kavi Sammelans overseas, it has already occupied the highest pedestal. But it is a relentless pursuit. May God help us to persist with this endeavour.</p>
+    </div>
+  </article>
+</div></section>
+
+<section class="pillars-sec" aria-labelledby="vm2"><div class="wrap">
+  <div class="pillars-head">
+    <div>
+      <p class="pillars-kicker">Core Principles</p>
+      <h2 id="vm2">What we stand for</h2>
+    </div>
+    <p class="lead">The enduring values that guide our organizing committee, our poets, and every Republic Day celebration in Dubai.</p>
+  </div>
+  <ul class="pillars">
+    <li>
+      <span class="p-num">01</span>
+      <h3>Language Heritage</h3>
+      <p>Promoting the cause of Urdu and Hindi languages overseas.</p>
+    </li>
+    <li>
+      <span class="p-num">02</span>
+      <h3>Inclusive Community</h3>
+      <p>Bringing people together irrespective of caste, creed and religion.</p>
+    </li>
+    <li>
+      <span class="p-num">03</span>
+      <h3>Secular Ethos</h3>
+      <p>Nationalism, secularism, harmony and peace.</p>
+    </li>
+    <li>
+      <span class="p-num">04</span>
+      <h3>Global Outreach</h3>
+      <p>Presenting glimpses of Indian ethos to the world through the media.</p>
+    </li>
+    <li>
+      <span class="p-num">05</span>
+      <h3>International Elevation</h3>
+      <p>Giving a fillip to Urdu and Hindi at the international level.</p>
+    </li>
+    <li>
+      <span class="p-num">06</span>
+      <h3>Peace &amp; Brotherhood</h3>
+      <p>Enthusing people with peace, sanity, love and brotherhood.</p>
+    </li>
+  </ul>
+</div></section>
+<section class="cta" aria-labelledby="cta-t">
+  <h2 id="cta-t">Join us at Mushaira Dubai 2026</h2>
+  <p>Saturday, 31st January 2026 &middot; 7:00 PM &middot; Movenpick Grand Al Bustan Dubai (near Dubai International Airport). Call to reserve your entry.</p>
+  <div class="btns"><a class="btn w" href="tel:+971506506811">Reserve Your Seat</a><a class="btn d" href="mailto:info@mushairakvsdubai.org">Email the Organizers</a></div>
+</section>
+</main>
+</div>
+<script>
+(function(){
+document.querySelectorAll('#sec-page img[data-fallback]').forEach(function(im){var t=false;
+  function bad(){if(!t){t=true;im.src=im.dataset.fallback}else{im.remove()}}
+  im.addEventListener('error',bad);if(im.complete&&im.naturalWidth===0)bad();});
+
+})();
+</script>
+
+<!-- ===================== SEC-FOOTER ===================== -->
+<div id="sec-footer">
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <section class="about" aria-labelledby="f-about">
+        <h3 id="f-about">About Us</h3>
+        <p>India has been a great nation since ages. The reason for this is our rich culture and ethics. India is the Country which has welcomed and honoured civilizations irrespective of caste, religion and creed. Our nation is the best example of “UNITY IN DIVERSITY” for the entire world and human kind. This inherited characteristic results in acceptance of Indians in all the nations throughout the globe.</p>
+        <a class="pill" href="about-us.html">Read More</a>
+      </section>
+
+      <section class="events" aria-labelledby="f-events">
+        <h3 id="f-events">Recent Events</h3>
+        <ul>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=3">Indian Republic Day Kavi Sammelan and Mushaira 2026</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=2">ETV Urdu across 92 countries on Saturday, 2nd of March at 7:55 p.m (UAE) and 9:55 p.m (India)</a></li>
+          <li><a href="http://www.mushairakvsdubai.org/NewsDetail.aspx?id=1">DUBAI – To celebrate the Indian Republic Day…</a></li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="f-contact">
+        <h3 id="f-contact">Contact Details</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg><a href="tel:+971506506811">+971 50 650 6811</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.500 2.200v.2L12 12.600l7.500-5.200v-.2zM4 9.800V17h16V9.800l-8 5.500z"/></svg><a href="mailto:info@mushairakvsdubai.org">info@mushairakvsdubai.org</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg><span>Dubai, UAE</span></li>
+        </ul>
+      </section>
+
+      <section class="news" aria-labelledby="f-news">
+        <h3 id="f-news">Newsletter</h3>
+        <p>Stay connected with our latest news.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'">
+          <input type="email" placeholder="Your Email Address" aria-label="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="rule"><div class="wrap">
+    <div class="social">
+      <a href="https://www.facebook.com/irdksm/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.500 21v-7.500h2.600l.4-3h-3V8.600c0-.9.300-1.500 1.500-1.500h1.600V4.400c-.3 0-1.200-.1-2.300-.1-2.300 0-3.800 1.400-3.800 3.900v2.300H8V13.500h2.500V21z"/></svg></a>
+      <a href="https://www.youtube.com/@indianrepublicdaymushairadubai" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900a3.100 3.100 0 1 1 0-6.200 3.100 3.100 0 0 1 0 6.200zM17.200 6a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM12 3c-2.400 0-2.700 0-3.700.1-1 0-1.600.2-2.200.4a4.400 4.400 0 0 0-1.600 1 4.400 4.400 0 0 0-1 1.600c-.2.600-.4 1.200-.4 2.200C3 9.300 3 9.600 3 12s0 2.700.1 3.700c0 1 .2 1.600.4 2.200.2.600.5 1.100 1 1.600s1 .8 1.600 1c.6.200 1.200.4 2.200.4 1 .1 1.300.1 3.700.1s2.700 0 3.700-.1c1 0 1.600-.2 2.200-.4a4.400 4.400 0 0 0 1.600-1 4.400 4.400 0 0 0 1-1.600c.2-.6.400-1.200.4-2.200.1-1 .1-1.300.1-3.700s0-2.700-.1-3.700c0-1-.2-1.600-.4-2.200a4.400 4.400 0 0 0-1-1.600 4.400 4.400 0 0 0-1.600-1c-.6-.2-1.200-.4-2.200-.4C14.700 3 14.400 3 12 3zm0 1.600c2.400 0 2.600 0 3.600.1.900 0 1.400.2 1.700.3.400.2.700.4 1 .7.300.3.500.6.700 1 .1.300.3.800.3 1.700.1 1 .1 1.200.1 3.600s0 2.600-.1 3.600c0 .9-.2 1.400-.3 1.700-.2.400-.4.700-.7 1-.3.300-.6.500-1 .7-.3.100-.8.300-1.700.3-1 .1-1.200.1-3.600.1s-2.600 0-3.600-.1c-.9 0-1.400-.2-1.700-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.700-.1-1-.1-1.200-.1-3.600s0-2.600.1-3.600c0-.9.2-1.400.3-1.700.2-.4.400-.7.700-1 .3-.3.600-.5 1-.7.3-.1.800-.3 1.700-.3 1-.1 1.200-.1 3.600-.1z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5.200 9h3v10h-3zM6.700 4.300a1.800 1.800 0 1 1 0 3.600 1.800 1.800 0 0 1 0-3.600zM10.200 9h2.900v1.400c.4-.8 1.400-1.600 3-1.600 3.100 0 3.700 2 3.700 4.700V19h-3v-5c0-1.200 0-2.700-1.700-2.700s-1.900 1.300-1.900 2.600V19h-3z"/></svg></a>
+    </div>
+
+    <div class="bottom">
+      <span>© Copyright <span id="yr">2026</span>. Mushairah Kavisammelan in Dubai. Developed with <span style="color: #e25555;">♥</span> by <a href="https://infobahn.ae/" target="_blank" rel="noopener noreferrer">Infobahn </a>.</span>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="our-sponsors.html">Sponsor</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+    </div>
+  </div></div>
+
+  <button class="top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <!-- Indian flag wave -->
+  <svg class="flag" viewBox="0 -45 1440 215" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="ftr-sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ff9933"/><stop offset="1" stop-color="#d9700f"/></linearGradient>
+      <linearGradient id="ftr-wh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient>
+      <linearGradient id="ftr-gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c9b12"/><stop offset=".5" stop-color="#138808"/><stop offset="1" stop-color="#0b5a05"/></linearGradient>
+    </defs>
+    <g fill="none" stroke-linecap="butt">
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-sf)" stroke-width="30"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-wh)" stroke-width="30" transform="translate(0,28)"/>
+      <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30" stroke="url(#ftr-gr)" stroke-width="30" transform="translate(0,56)"/>
+    </g>
+    <path d="M-30 38 C300 95 700 125 1000 82 C1200 54 1350 5 1470 -30 L1470 260 L-30 260Z" fill="#fff" transform="translate(0,70)"/>
+  </svg>
+</footer>
+</div>
+<script>
+(function(){
+document.getElementById('yr').textContent=new Date().getFullYear()
+})();
+</script>
+<script src="gallery-sync.js"></script>
+</body>
+</html>

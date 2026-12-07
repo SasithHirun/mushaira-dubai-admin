@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin Login | Mushaira &amp; Kavi Sammelan Dubai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+<div class="login-page">
+  <section class="login-brand" aria-label="Brand overview">
+    <div class="brand-logo-wrap">
+      <div class="brand-logo-box">
+        <img src="/assets/Logo.png" alt="Mushaira & Kavi Sammelan Dubai">
+      </div>
+    </div>
+
+    <div class="login-hero">
+      <p class="brand-kicker">Official Admin Portal</p>
+      <h1>Celebrating Over <em>25 Years</em> of Poetry &amp; Heritage</h1>
+      <p>Welcome to the official administration portal for the Indian Republic Day Kavi Sammelan &amp; Mushaira, Dubai—honouring India’s literary legacy and the spirit of Unity in Diversity across the UAE.</p>
+      <ul class="brand-features">
+        <li><span class="dot" aria-hidden="true"></span><span>Preserve cherished event albums and historic stage moments</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span>Showcase celebrated Hindi kavis and acclaimed Urdu shayars</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span>Share official announcements, cultural stories, and event highlights</span></li>
+      </ul>
+    </div>
+
+    <div class="login-brand-foot">
+      Indian Republic Day Kavi Sammelan &amp; Mushaira · Dubai, UAE
+    </div>
+  </section>
+
+  <main class="login-main">
+    <div class="login-card">
+      <h2>Admin Sign In</h2>
+      <p class="sub">Enter your administrator credentials to manage your website content.</p>
+
+      <form class="login-form" id="loginForm" novalidate>
+        <div class="alert alert-error" id="loginError" hidden></div>
+
+        <div class="field">
+          <label for="email">Admin Email</label>
+          <input type="email" id="email" name="email" placeholder="admin@mushairakvsdubai.org" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required style="padding-right:44px">
+            <button type="button" class="pw-toggle" id="pwToggle" aria-label="Show password">
+              <svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary login-submit" id="loginBtn">
+          <span>Sign In to Dashboard</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </main>
+</div>
+
+<script src="/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "mushaira-dubai-admin-railway",
+  "version": "1.0.0",
+  "description": "Railway-ready Node.js + Express + MySQL Admin Portal for Indian Republic Day Kavi Sammelan & Mushaira Dubai",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node src/db/init.js",
+    "db:seed": "node src/db/seed.js && node src/db/seed_poets_blogs.js",
+    "db:setup": "node src/db/init.js && node src/db/seed.js && node src/db/seed_poets_blogs.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.12.0"
+  }
+}
